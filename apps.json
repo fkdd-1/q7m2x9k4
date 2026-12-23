@@ -1,7 +1,7 @@
 {
   "name": "热门应用源",
   "subtitle": "按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 365 个，按更新时间倒序排列。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 356 个，按更新时间倒序排列。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.fkdd1.source",
   "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/icon.png",
   "headerURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/header.png",
@@ -737,6 +737,54 @@
           "buildVersion": "12-23",
           "buildNumber": "12-23"
         }
+      ]
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "53.2M · 多源短剧与视频聚合播放器",
+      "localizedDescription": "i短剧 是一款免费开源的 iOS 聚合播放器，一个 App 里看短剧、视频、漫画，也能浏览 Telegram 频道内容。SwiftUI 编写，通过 QuickJS 插件沙箱接入各类内容源，播放内核为 AetherEngine（自带 FFmpeg、dav1d 等解码组件）。项目以 GPL-3.0 开源，作者明确禁止任何形式的付费分发与售卖。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
+      "tintColor": "#8E2DB7",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.38",
+          "date": "2026-12-23",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+          "size": 55813536,
+          "localizedDescription": "### 更新内容\n\n- **iOS 播放与弹幕稳定性修复**：\n  - 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n  - 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 `didBecomeActive` 非后台早退与 400ms 过早清理 `restoringPiP`，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n- **Android 播放预缓冲稳定性修复**：\n  - 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n  - 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 `stop()` 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n- **桌面端验证与体验优化**：\n  - 开放非登录态 / Cloudflare 插件的 Cookie 导入入口并优化验证引导（#156）。\n\n---\n- **iOS**：包内版本 1.0.38 build 39（IPA 未签名，最低 iOS",
+          "minOSVersion": "16.0",
+          "buildVersion": "12-23",
+          "buildNumber": "12-23"
+        },
+        {
+          "version": "1.0.37",
+          "date": "2026-12-21",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+          "size": 55802529,
+          "localizedDescription": "### 更新内容\n\n- **新增 RSS 阅读与工具平台能力（Android / PC Desktop）**：\n  - 支持订阅 RSS / Atom 源、导入导出 OPML 及 `idj1` 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n  - 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n- **Android 核心能力与体验升级**：\n  - 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n  - 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n- **iOS 体验与稳定性修复**：\n  - 支持本地批量多选导入 `.idjplugin` / `.m3u` 插件（自动按插件 ID 去重取新版本并隔离坏文件）（#152）。\n  - 修复红果云端收藏在本地清空后手动同步无法恢复的问题，并在收藏页",
+          "minOSVersion": "16.0",
+          "buildVersion": "38",
+          "buildNumber": "38"
+        },
+        {
+          "version": "1.0.36",
+          "date": "2026-12-16",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
+          "size": 55789135,
+          "localizedDescription": "### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/01-home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/02-channels.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/04-detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/05-player.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/07-danmaku.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/08-plugins.webp"
       ]
     },
     {
@@ -4374,52 +4422,6 @@
       ]
     },
     {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "53.2M · 多源短剧与视频聚合播放器",
-      "localizedDescription": "i短剧 是一款免费开源的 iOS 聚合播放器，一个 App 里看短剧、视频、漫画，也能浏览 Telegram 频道内容。SwiftUI 编写，通过 QuickJS 插件沙箱接入各类内容源，播放内核为 AetherEngine（自带 FFmpeg、dav1d 等解码组件）。项目以 GPL-3.0 开源，作者明确禁止任何形式的付费分发与售卖。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
-      "tintColor": "#8E2DB7",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.0.37",
-          "buildVersion": "12-21",
-          "date": "2026-12-21",
-          "localizedDescription": "### 更新内容\n\n- **新增 RSS 阅读与工具平台能力（Android / PC Desktop）**：\n  - 支持订阅 RSS / Atom 源、导入导出 OPML 及 `idj1` 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n  - 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n- **Android 核心能力与体验升级**：\n  - 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n  - 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n- **iOS 体验与稳定性修复**：\n  - 支持本地批量多选导入 `.idjplugin` / `.m3u` 插件（自动按插件 ID 去重取新版本并隔离坏文件）（#152）。\n  - 修复红果云端收藏在本地清空后手动同步无法恢复的问题，并在收藏页",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-          "size": 55802529,
-          "minOSVersion": "16.0",
-          "buildNumber": "12-21"
-        },
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16",
-          "localizedDescription": "### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-          "size": 55789135,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.35",
-          "date": "2026-12-16",
-          "localizedDescription": "### 更新内容\n\n- **全三端原生支持 `type: \"live\"` 直播插件（iOS / Android 含 TV / Desktop）**：\n  - 将已启用的 `type: \"live\"` 插件纳入首页来源、发现/分类、搜索及 Android TV 片源与分组，同时排除出点播「换源」流程。\n  - 兼容带完整 `detail` 频道列表与省略 `detail` 直出播放的直播插件；播放直播插件时自动进入直播态（锁定 `1.0×` 倍速、禁用自动连播队列/跳过片头/断点续播与进度条，保留频道抽屉与线路切换）。\n- **三端滑动卡顿专项优化与 iOS 26/27 底栏返回修复**：\n  - 修复 iOS 26/27 滚动收起原生液态玻璃底栏后进入二级页返回、底栏展开卡死不再随滚动收起的问题（返回稳定后与首次触控自动重装 `tabBarMinimizeBehavior` 并重绑纵向 `UIScrollView`）。\n  - iOS 隔离 `HomeView` 顶栏收起状态、修复 KVO 异步回弹竞态、拆分后台听书/歌词时钟避免打断根树、移除短剧切集主线程 `drawHierarchy` 与重复 `AVAudioSession` IPC、限制插件封面反条纹并发；Android 消除双层全屏离屏玻璃捕获并补齐 Coil 磁盘缓存、反条纹下采样与 Compose 稳定模型配置；PC ",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
-          "size": 55745077,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/01-home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/02-channels.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/04-detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/05-player.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/07-danmaku.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/08-plugins.webp"
-      ]
-    },
-    {
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
       "developerName": "Predidit",
@@ -5695,28 +5697,6 @@
       ]
     },
     {
-      "name": "noise",
-      "bundleIdentifier": "com.nails808.noise",
-      "developerName": "nails808",
-      "subtitle": "10.2M · 音乐采样素材管理",
-      "localizedDescription": "开源离线采样素材管理器：记录素材来源与授权、用量追踪、重复检测与批量处理，数据只在本机。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/nails808?size=256",
-      "tintColor": "#CF8C2F",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "12-20",
-          "date": "2026-12-20",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/nails808/noise-ios/releases/download/v1.0.0/noise-ios-unsigned.ipa",
-          "size": 10726481,
-          "minOSVersion": "13.0",
-          "buildNumber": "12-20"
-        }
-      ]
-    },
-    {
       "name": "PiPixiv",
       "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
       "developerName": "darriousliu",
@@ -5965,28 +5945,6 @@
       }
     },
     {
-      "name": "WyGram",
-      "bundleIdentifier": "xyz.nextalone.nagram",
-      "developerName": "Wyatt323",
-      "subtitle": "85.1M · Telegram 增强客户端",
-      "localizedDescription": "基于 Nagram/Telegram 源码的第三方增强版：幽灵模式、消息与照片保留、复读、转发分享等，面向中文用户。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/Wyatt323?size=256",
-      "tintColor": "#309BC9",
-      "category": "social",
-      "versions": [
-        {
-          "version": "1.1.19",
-          "buildVersion": "12-20",
-          "date": "2026-12-20",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Wyatt323/WyGram/releases/download/v1.1.19-b41/WyGram.1.1.19.ipa",
-          "size": 89216592,
-          "minOSVersion": "15.0",
-          "buildNumber": "12-20"
-        }
-      ]
-    },
-    {
       "name": "YT Music Ultimate",
       "bundleIdentifier": "com.google.ios.youtubemusic",
       "developerName": "dayanch96",
@@ -6217,39 +6175,6 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      }
-    },
-    {
-      "name": "BCD",
-      "bundleIdentifier": "com.thebcd69.bcd",
-      "developerName": "thebcd69",
-      "subtitle": "254.6M · Windows 游戏启动器",
-      "localizedDescription": "面向手柄优化的快速启动器，在 iOS 与 iPadOS 上通过 Wine、FEX 与 Metal（DXMT）运行 Windows 游戏，内置 Steam 与 GOG 支持。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.1023/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#30CEAC",
-      "category": "games",
-      "versions": [
-        {
-          "version": "0.1.1023",
-          "buildVersion": "12-19",
-          "date": "2026-12-19",
-          "localizedDescription": "# BCD 0.1.1023 (Beta)\n\n> **Updating from an earlier build:** Your installed games (local, Steam, Epic, GOG, itch.io, EA), `Documents`, saves, and per-game settings carry over automatically—no reinstall or prefix reset is required. If you previously added manual tweaks for a game that failed on an older build, try **Reset to Recommended** with **Auto-tune** enabled. **LocalDevVPN** remains the primary JIT method; WireGuard stays available if you do not have LocalDevVPN.\n\nThis update covers the changes since **0.1.1014**. It upgrades BCD's runtime to **Wine 12.0-rc2**, **FEX 2612.1**, and **Meta",
-          "downloadURL": "https://gh-proxy.com/https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
-          "size": 266956739,
-          "minOSVersion": "18.0",
-          "buildNumber": "12-19"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.developer.kernel.extended-virtual-addressing",
-          "com.apple.developer.kernel.increased-memory-limit",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "BCD uses the local network to pair with this device for JIT, without a computer, and, if you turn it on in Settings, to download Steam games from a PC on this network or to send the live log to your own devices on this Wi-Fi.",
-          "NSPhotoLibraryAddUsageDescription": "BCD saves the screenshots you take in a game to your photo library. It never reads your photos."
-        }
       }
     },
     {
@@ -6610,50 +6535,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/wedfkewn/tamio-app/releases/download/v0.10.1/TamioMobile-v0.10.1.ipa",
           "size": 37035115,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "尽欢",
-      "bundleIdentifier": "com.jinhuan.nativeapp",
-      "developerName": "Voun8",
-      "subtitle": "6.5M · 原生社区客户端",
-      "localizedDescription": "为 52dmeme.com 打造的纯原生 SwiftUI 客户端，零 WebView，液态玻璃与折射波纹动效。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/Voun8?size=256",
-      "tintColor": "#B59630",
-      "category": "social",
-      "versions": [
-        {
-          "version": "1.3.0",
-          "buildVersion": "12-19",
-          "date": "2026-12-19",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Voun8/jinhuan-native/releases/download/v1.3.0/jinhuan-native-ios-unsigned.ipa",
-          "size": 6800936,
-          "minOSVersion": "17.0",
-          "buildNumber": "12-19"
-        }
-      ]
-    },
-    {
-      "name": "网络测速",
-      "bundleIdentifier": "com.yehaoge.speedtest",
-      "developerName": "yehaoge",
-      "subtitle": "1.8M · 网速延迟丢包检测",
-      "localizedDescription": "简洁的 iOS 网络测速工具：下载、上传、延迟、抖动与丢包检测，带指南针与 IP 归属地查询。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/yehaoge?size=256",
-      "tintColor": "#228FBD",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.4.2",
-          "buildVersion": "12-19",
-          "date": "2026-12-19",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/yehaoge/speedtest-iOS/releases/download/1.4.2/SpeedTest_v1.4.2.ipa",
-          "size": 1934208,
-          "minOSVersion": "15.0",
-          "buildNumber": "12-19"
         }
       ]
     },
@@ -7253,28 +7134,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/ggjff/zhijian/releases/download/v1.1.37/Zhijian.ipa",
           "size": 1490631,
           "minOSVersion": "18.4"
-        }
-      ]
-    },
-    {
-      "name": "红旗LINK",
-      "bundleIdentifier": "com.hqlink.ios",
-      "developerName": "WhyWhySeeYa",
-      "subtitle": "8.4M · 红旗车主客户端",
-      "localizedDescription": "非官方红旗车主 iOS 客户端（WKWebView 移植）。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WhyWhySeeYa/HQLINK-iOS/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#25CA51",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.0.0.31",
-          "buildVersion": "12-18",
-          "date": "2026-12-18",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.31/HongqiLINK-0.0.0.31-unsigned.ipa",
-          "size": 8796075,
-          "minOSVersion": "15.0",
-          "buildNumber": "12-18"
         }
       ]
     },
@@ -9250,32 +9109,6 @@
       }
     },
     {
-      "name": "INSAV",
-      "bundleIdentifier": "com.ios151.insav",
-      "developerName": "ios151",
-      "subtitle": "1.6M · 四站点聚合的原生影视客户端",
-      "localizedDescription": "INSAV 的第三方原生客户端，SwiftUI 编写，iPhone / iPad 通用。适配主站、无码站、动漫站与 4K 站，支持浏览搜索、系统原生播放器（画中画 / AirPlay）、调用外部播放器、整部下载离线观看，以及登录、收藏与订阅。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/ios151/Insav-releases/v1.3.2-7/icon.png",
-      "tintColor": "#91C930",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.3.2",
-          "buildVersion": "12-10",
-          "date": "2026-12-10",
-          "localizedDescription": "1.3.2 (build 7)\n\n- 连不上时的提示更清楚了：「安全连接失败（证书）」现在会说明是哪种原因、该怎么办，比如手机系统里的证书名单太旧、需要更新 iOS，或者是代理 / 抓包工具在解密。提示末尾带一个诊断码（形如 -1202），截图发给作者就能看出是哪种\n- 修复：手机系统的证书名单太旧时，原来会误弹「检测到抓包」，让人去关脚本，其实关了也没用；现在不再弹，改成告诉你更新 iOS\n- 其余功能同 1.3.1 (6)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ios151/Insav-releases/releases/download/v1.3.2-7/Insav-unsigned.ipa",
-          "size": 1641977,
-          "minOSVersion": "16.0",
-          "buildNumber": "12-10"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
       "name": "iReloc",
       "bundleIdentifier": "com.ireloc.ios",
       "developerName": "copymuse",
@@ -10786,27 +10619,6 @@
       ]
     },
     {
-      "name": "Reloc",
-      "bundleIdentifier": "dev.reloc.ios",
-      "developerName": "Reukix",
-      "subtitle": "4.3M · 位置模拟工具",
-      "localizedDescription": "Reloc：位置模拟工具。项目开源，IPA 从 GitHub Release 自动跟进版本。来源：公众号软件获取地址在线表。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Reukix/Reloc/HEAD/Reloc/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "#3CCCB4",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0",
-          "buildVersion": "11-26",
-          "date": "2026-11-26",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Reukix/Reloc/releases/download/v1.0.0/Reloc.ipa",
-          "size": 4500835,
-          "minOSVersion": "17.0",
-          "buildNumber": "11-26"
-        }
-      ]
-    },
-    {
       "name": "scrcpy-mobile",
       "bundleIdentifier": "com.mobile.scrcpy-ios",
       "developerName": "wsvn53",
@@ -11702,28 +11514,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/files.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/settings.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/tweaks.webp"
-      ]
-    },
-    {
-      "name": "追客",
-      "bundleIdentifier": "com.github.u5151561.trackr",
-      "developerName": "5151561",
-      "subtitle": "35.8M · 实时公交到站查询与在途车辆…",
-      "localizedDescription": "用 Kotlin Multiplatform 写的实时公交查询工具，可按线路、站点、车牌搜索，查看车辆实时位置、预计到站时间与在途车辆列表；站点页聚合途经线路与换乘信息，常坐的线路和整个站点都能收藏。Android 与 iOS 共用一套 Compose 界面，支持浅色与深色主题、大字体与无障碍读屏。界面里的地图与定位由高德提供，需要自备 Key。",
-      "iconURL": "https://steep-dream-64fbaltsource-private-proxy.86039657.workers.dev/19682de475c1e0f65dc6954442e63941fc55ad76b7627646/app-trackr.png",
-      "tintColor": "#CB722E",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1.12",
-          "buildVersion": "11-12",
-          "date": "2026-11-12",
-          "localizedDescription": "新增收藏整个站点；从路线规划 / 路线详情点线路进入线路页时，按上车站自动定站与方向；修复大字体下首页城市名被挤成竖排、三键导航栏遮挡底部按钮。iOS 包未签名，重签时主 App 与 TrackrWidgets 需配置同一个 App Group。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/5151561/Trackr/releases/download/v0.1.12/trackr-0.1.12-unsigned.ipa",
-          "size": 37580402,
-          "minOSVersion": "17.0",
-          "buildNumber": "11-12"
-        }
       ]
     },
     {
