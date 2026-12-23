@@ -435,6 +435,57 @@
       ]
     },
     {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "6.9M · MobileGestalt 工具箱中文版",
+      "localizedDescription": "Erosion 工具箱的简体中文本地化版本，针对 iOS 与 iPadOS 27.x 强化了写入与备份流程，部分支持 26.x。重签名时至少需要一个 App Group 权限。",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
+      "tintColor": "#D54133",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.12",
+          "buildVersion": "12-23",
+          "date": "2026-12-23",
+          "localizedDescription": "## Erosion-CN v1.0.12 (Build 37)\n\n> [!IMPORTANT]\n> **系统兼容与签名提示 / Compatibility & Signing Notes**\n> - 支持系统范围扩展至 `iOS / iPadOS 26.0 - 27.4 beta`（`27.0 - 27.2.1` 与 `27.3 beta 1` 保持 `worse_query` 通道，`27.3 beta 2+`、`27.3`、`27.4 beta` 及 `26.7.3+` 自动切换至 `Splork (hotd0g)` 兼容通道）。\n> - 侧载签名仅需保留至少一个有效 `App Group` 权限（SideStore / AltStore / Feather 默认支持；在 `27.3+` 的 `LiveContainer` 内运行需额外配置一个空备用 `App Group`）。\n> - 国行 `CH/A` 设备在 `27.3+` 仍受本地 `eligibilityd` 策略限制，看重海外 Apple 智能体验仍建议停留在 `27.2.1`。\n> - Supported on `iOS / iPadOS 26.0 - 27.4 beta`. Keep at least one valid `App Group` entitlement when signing (`LiveCo",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+          "size": 7186804,
+          "minOSVersion": "26.0",
+          "sha256": "3c847b12482136fb53f97ef56bc3c6c5a20baca252b68f50ae99e7bf280c90c6",
+          "buildNumber": "12-23"
+        },
+        {
+          "version": "1.0.11",
+          "buildVersion": "36",
+          "date": "2026-12-16",
+          "localizedDescription": "## Erosion-CN v1.0.11 (Build 36)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题** *(Thanks to [@undef1ned-dev0](https://github.com/undef1ned-dev0) in [#107](https://github.com/Kianuni/Erosion-CN/issues/107))*\n   - **Trimmed V",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594,
+          "minOSVersion": "26.0",
+          "sha256": "9cc5a40ef1ea7752cb54d08cc3ec2109b3c871985d997233ba9e406211e93a6c",
+          "buildNumber": "36"
+        },
+        {
+          "version": "1.0.10",
+          "buildVersion": "35",
+          "date": "2026-12-15",
+          "localizedDescription": "## Erosion-CN v1.0.10 (Build 35)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issue",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+          "size": 7106333,
+          "minOSVersion": "26.0",
+          "sha256": "18e6a48f83df28460c5fa6b8111f90d596559f0204c9764311abf58bfe00b18c",
+          "buildNumber": "35"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      }
+    },
+    {
       "name": "GDecrypted",
       "bundleIdentifier": "com.5gokturk.gdecrypted",
       "developerName": "404turkh",
@@ -5805,27 +5856,11 @@
           "version": "32.5",
           "buildVersion": "12-20",
           "date": "2026-12-20",
-          "localizedDescription": "## What's New\n\n**Fix for the app not responding after deleting a chat message.** On some phones an invisible pop-up could stay over the screen and catch every tap. It no longer catches taps, and it closes by itself.\n\n**Deleted messages stand out.** With Keep Deleted Messages on, a message a moderator deletes now gets a red highlight, and so do the messages of someone who gets timed out or banned. The grey note saying what happened is still there. Moderators with Twitch's own setting on Detailed get the red behind Twitch's crossed-out text, and no grey note, since Twitch already says who did it",
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38-no-plugins.ipa",
-          "size": 189386052,
+          "localizedDescription": "What's New\n\nHighlight Replies and Mentions (Chat settings, off by default). Messages that reply to you or @mention you get a green highlight, so you can spot them in a busy chat.\n\nNew deleted message style: Red and Crossed Out. Deleted Message Style has a third choice that shows the red highlight and a line through the text, so deleted messages stand out from other highlights.\n\nHide Followers-Only and Unique Chat Bar (Declutter: Chat, off by default). Removes the bar above the chat box that says chat is in followers-only or unique chat mode, giving that space back to chat. If a message can't b",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.39/tv.twitch-32.5-TwitchAdBlock-0.1.39-no-plugins.ipa",
+          "size": 189401634,
           "minOSVersion": "16.4",
           "buildNumber": "12-20"
-        },
-        {
-          "version": "32.4",
-          "date": "2026-12-16",
-          "localizedDescription": "## What's New\r\n\r\n**New Belarus server with full quality.** The built-in servers are now Portugal and Belarus (both up to 1080p), with Russia and Serbia kept as backups. This already reached your app through the server list.\r\n\r\n**Server menu shows which servers are capped at 720p.** Twitch only offers up to 720p through some servers (Russia and Serbia); they're now marked \"up to 720p\" in the country menu.\r\n\r\n**Faster server picked when you open a stream.** The app could stay on a server that had become much slower than the others (for example one it picked before it had finished checking them a",
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.35/tv.twitch-32.4-TwitchAdBlock-0.1.35-no-plugins.ipa",
-          "size": 188716432,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "32.3",
-          "date": "2026-12-06",
-          "localizedDescription": "## What's New\r\n\r\n**Settings in pages.** TwitchMods settings now open on a short list: Ad Blocking, Chat, Playback, Past Broadcasts, Declutter and General. Tap one to see its settings. Chat is grouped into Emotes, Messages and Channel Points, and Community Highlights has its own page under Declutter.\r\n\r\n**Crash opening some channels.** With Default Quality set, channels that stream in both landscape and portrait (like FoxieKT and F1NN5TER) crashed the app as soon as the stream opened. They open normally now.\r\n\r\n**Animated emotes in sync.** When the same animated 7TV, BTTV or FFZ emote is in cha",
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.31/tv.twitch-32.3-TwitchAdBlock-0.1.31-no-plugins.ipa",
-          "size": 187050211,
-          "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
@@ -7557,57 +7592,6 @@
           "minOSVersion": "16.0"
         }
       ]
-    },
-    {
-      "name": "Erosion-CN",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "Kianuni",
-      "subtitle": "6.8M · MobileGestalt 工具箱中文版",
-      "localizedDescription": "Erosion 工具箱的简体中文本地化版本，针对 iOS 与 iPadOS 27.x 强化了写入与备份流程，部分支持 26.x。重签名时至少需要一个 App Group 权限。",
-      "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "tintColor": "#D54133",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.11",
-          "buildVersion": "12-16",
-          "date": "2026-12-16",
-          "localizedDescription": "## Erosion-CN v1.0.11 (Build 36)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题** *(Thanks to [@undef1ned-dev0](https://github.com/undef1ned-dev0) in [#107](https://github.com/Kianuni/Erosion-CN/issues/107))*\n   - **Trimmed V",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-          "size": 7104594,
-          "minOSVersion": "26.0",
-          "sha256": "9cc5a40ef1ea7752cb54d08cc3ec2109b3c871985d997233ba9e406211e93a6c",
-          "buildNumber": "12-16"
-        },
-        {
-          "version": "1.0.10",
-          "buildVersion": "35",
-          "date": "2026-12-15",
-          "localizedDescription": "## Erosion-CN v1.0.10 (Build 35)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issue",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-          "size": 7106333,
-          "minOSVersion": "26.0",
-          "sha256": "18e6a48f83df28460c5fa6b8111f90d596559f0204c9764311abf58bfe00b18c",
-          "buildNumber": "35"
-        },
-        {
-          "version": "1.0.9",
-          "buildVersion": "34",
-          "date": "2026-12-12",
-          "localizedDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-          "size": 7088180,
-          "minOSVersion": "26.0",
-          "sha256": "0614285675c195d256c0c9b0a2f6390fb6a4571ceee4d6e2cb8f3afb6848e3fe",
-          "buildNumber": "34"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {}
-      }
     },
     {
       "name": "iRAM+",
