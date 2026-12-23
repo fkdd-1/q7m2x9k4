@@ -593,7 +593,7 @@
       "developerName": "twobirdsfly",
       "subtitle": "20.0M · 图集与视频聚合客户端",
       "localizedDescription": "跨平台内容聚合客户端，把图集、视频、音声、小说等资源集中到一处，支持聚合搜索、排行榜、订阅追更与离线下载。内容面向成年人，请自行确认所在地法律法规与年龄限制。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/twobirdsfly/Hentai-Park@main/assets/branding/app_icon.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#38AFD0",
       "category": "entertainment",
       "versions": [
@@ -745,47 +745,25 @@
       "developerName": "my-name-is-alan",
       "subtitle": "53.2M · 多源短剧与视频聚合播放器",
       "localizedDescription": "i短剧 是一款免费开源的 iOS 聚合播放器，一个 App 里看短剧、视频、漫画，也能浏览 Telegram 频道内容。SwiftUI 编写，通过 QuickJS 插件沙箱接入各类内容源，播放内核为 AetherEngine（自带 FFmpeg、dav1d 等解码组件）。项目以 GPL-3.0 开源，作者明确禁止任何形式的付费分发与售卖。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/my-name-is-alan?size=460",
       "tintColor": "#8E2DB7",
       "category": "entertainment",
       "versions": [
         {
           "version": "1.0.38",
+          "buildVersion": "12-23",
           "date": "2026-12-23",
+          "localizedDescription": "更新内容\n\n- iOS 播放与弹幕稳定性修复：\n  - 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n  - 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 didBecomeActive 非后台早退与 400ms 过早清理 restoringPiP，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n- Android 播放预缓冲稳定性修复：\n  - 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n  - 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 stop() 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n- 桌面端验证与体验优化：\n  - 开放非登录态 / Cloudflare 插件的 Cookie 导入入口并优化验证引导（#156）。\n\n---\n- iOS：包内版本 1.0.38 build 39（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- Android：包",
           "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
           "size": 55813536,
-          "localizedDescription": "### 更新内容\n\n- **iOS 播放与弹幕稳定性修复**：\n  - 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n  - 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 `didBecomeActive` 非后台早退与 400ms 过早清理 `restoringPiP`，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n- **Android 播放预缓冲稳定性修复**：\n  - 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n  - 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 `stop()` 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n- **桌面端验证与体验优化**：\n  - 开放非登录态 / Cloudflare 插件的 Cookie 导入入口并优化验证引导（#156）。\n\n---\n- **iOS**：包内版本 1.0.38 build 39（IPA 未签名，最低 iOS",
           "minOSVersion": "16.0",
-          "buildVersion": "12-23",
           "buildNumber": "12-23"
-        },
-        {
-          "version": "1.0.37",
-          "date": "2026-12-21",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-          "size": 55802529,
-          "localizedDescription": "### 更新内容\n\n- **新增 RSS 阅读与工具平台能力（Android / PC Desktop）**：\n  - 支持订阅 RSS / Atom 源、导入导出 OPML 及 `idj1` 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n  - 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n- **Android 核心能力与体验升级**：\n  - 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n  - 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n- **iOS 体验与稳定性修复**：\n  - 支持本地批量多选导入 `.idjplugin` / `.m3u` 插件（自动按插件 ID 去重取新版本并隔离坏文件）（#152）。\n  - 修复红果云端收藏在本地清空后手动同步无法恢复的问题，并在收藏页",
-          "minOSVersion": "16.0",
-          "buildVersion": "38",
-          "buildNumber": "38"
-        },
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-          "size": 55789135,
-          "localizedDescription": "### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。",
-          "minOSVersion": "16.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/01-home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/02-channels.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/04-detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/05-player.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/07-danmaku.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/08-plugins.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "Jellume",
@@ -2016,7 +1994,7 @@
       "developerName": "twoyi 团队",
       "subtitle": "584.6M · iOS 上的 Android 容器…",
       "localizedDescription": "两仪（twoyi）是一款轻量 Android 容器，可在 iOS/iPadOS 上运行 Android 应用。iOS 版为自签名 IPA（约 613 MB，下载请注意流量），需 iOS 15 及以上，用 AltStore / SideStore / TrollStore 或自己的证书签名安装。官网 https://twoyi.app 提供直链，版本由源自动监控官网下载页跟进。",
-      "iconURL": "https://steep-dream-64fbaltsource-private-proxy.86039657.workers.dev/19682de475c1e0f65dc6954442e63941fc55ad76b7627646/app-twoyi.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/app-twoyi.png",
       "tintColor": "#BC2D72",
       "category": "utilities",
       "versions": [
@@ -2911,7 +2889,7 @@
       "developerName": "Gnoix 团队",
       "subtitle": "18.9M · 全能 iOS 生态聚合 · 播放 /…",
       "localizedDescription": "全能型 iOS 生态聚合工具：流媒体点播与电视直播、Legado 小说阅读、端内无电脑自签，以及免名额的应用容器（多开）。 所有内容由使用者自行导入第三方源，软件本身不提供或托管任何音视频、图文与小说内容。支持视频、音乐、小说、容器四种形态，深色界面与自定义主题。",
-      "iconURL": "https://steep-dream-64fbaltsource-private-proxy.86039657.workers.dev/19682de475c1e0f65dc6954442e63941fc55ad76b7627646/app-gnoix.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/app-gnoix.png",
       "tintColor": "#B62F79",
       "category": "utilities",
       "versions": [
@@ -6054,7 +6032,7 @@
       "developerName": "whykang",
       "subtitle": "16.3M · 聚合听书 · 插件源 / 网盘 /…",
       "localizedDescription": "「随身听书」是一个只做播放器的聚合听书工具，本身不含任何内容。听书源通过 zip 插件包导入，支持一键启用停用、排序与调试；也可挂载夸克、百度、阿里云盘、115、天翼云盘与 WebDAV，或直接朗读手机里的 txt / epub。支持后台播放与锁屏耳机控制、每集独立断点续播、0.5–3 倍速、音量最高 1000%、离线下载与自动预缓存、书签与坚果云同步。iOS 版最低支持 iOS 16。",
-      "iconURL": "https://steep-dream-64fbaltsource-private-proxy.86039657.workers.dev/19682de475c1e0f65dc6954442e63941fc55ad76b7627646/app-ssts.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/app-ssts.png",
       "tintColor": "#B82CB8",
       "category": "books",
       "versions": [
@@ -8235,7 +8213,7 @@
       "developerName": "O96u",
       "subtitle": "5.7M · 开源快递管理 · 取件码 / 物流…",
       "localizedDescription": "用 SwiftUI 写的开源 iPhone 快递管理工具，整理取件码、运单号、驿站和物流轨迹，按待取 / 在途 / 签收 / 已取分类管理。支持淘宝、京东、菜鸟、拼多多、丰巢、小米等平台的订单与物流同步（需在设置里自行登录授权，且不保证所有订单都能读到），复制取件短信后打开 App 可确认导入。提供取件统计、常用驿站、灵动岛与锁屏实时活动、主屏小组件，前台同步发现派送/到站/签收时发本地通知。数据默认只存本机沙盒，换 Bundle ID 或卸载前请备份。",
-      "iconURL": "https://steep-dream-64fbaltsource-private-proxy.86039657.workers.dev/19682de475c1e0f65dc6954442e63941fc55ad76b7627646/app-parcelhelper.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/app-parcelhelper.png",
       "tintColor": "#5CCE2B",
       "category": "utilities",
       "versions": [
@@ -9540,7 +9518,7 @@
       "developerName": "EduAlexxis",
       "subtitle": "15.7M · 音乐管理器",
       "localizedDescription": "ByeTunes：音乐管理器。项目开源，IPA 从 GitHub Release 自动跟进版本。来源：公众号软件获取地址在线表。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/EduAlexxis/ByeTunes/HEAD/MusicManager/Assets.xcassets/AppIcon.appiconset/Icon-iOS-Default-1024x1024@1x.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/EduAlexxis/ByeTunes/HEAD/MusicManager/Assets.xcassets/AppIconImage.imageset/AppIconImage.png",
       "tintColor": "#BBBE2C",
       "category": "entertainment",
       "versions": [
@@ -10624,7 +10602,7 @@
       "developerName": "wsvn53",
       "subtitle": "28.6M · scrcpy 移动端 · 屏幕镜像与…",
       "localizedDescription": "scrcpy-mobile：scrcpy 移动端 · 屏幕镜像与控制。项目开源，IPA 从 GitHub Release 自动跟进版本。来源：公众号软件获取地址在线表。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/wsvn53/scrcpy-mobile/HEAD/scrcpy-app/Scrcpy Remote/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024 1.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/wsvn53/scrcpy-mobile/HEAD/scrcpy-ios/scrcpy-ios/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "#335FC6",
       "category": "utilities",
       "versions": [
@@ -11474,7 +11452,7 @@
       "developerName": "awoaixxx",
       "subtitle": "257K · iOS 微信聊天记录迁移工具",
       "localizedDescription": "微信迁移（WQMove）是一款 iOS 微信聊天记录迁移工具，界面用 SwiftUI 编写。要求 iOS 26 及以上。IPA 体积很小（约 257 KB），从 GitHub Release 自动跟进版本。注意：bundle id 用了 com.example 占位前缀，是作者原始配置，未做修改。",
-      "iconURL": "https://steep-dream-64fbaltsource-private-proxy.86039657.workers.dev/19682de475c1e0f65dc6954442e63941fc55ad76b7627646/app-wqmove.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/app-wqmove.png",
       "tintColor": "#C95E30",
       "category": "utilities",
       "versions": [
@@ -12284,7 +12262,7 @@
       "developerName": "infinityf4p",
       "subtitle": "8.9M · 原生贴吧客户端",
       "localizedDescription": "原生 SwiftUI 构建的非官方贴吧客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。这里是国内镜像加速版。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/TiebaPure/icon.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/master/apps/TiebaPure/icon.webp",
       "tintColor": "#5533C6",
       "category": "social",
       "versions": [
