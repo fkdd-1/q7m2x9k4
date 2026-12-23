@@ -759,32 +759,12 @@
         {
           "version": "1.30.3",
           "date": "2026-12-23",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altr",
           "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.3%2B159-gc0a2a6ddf55e/Jellume-1.30.3-ios-unsigned.ipa",
           "size": 21913004,
+          "minOSVersion": "15.0",
           "buildVersion": "12-23",
-          "buildNumber": "12-23",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altr",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.30.2",
-          "date": "2026-12-21",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.2%2B158-gbb724577137e/Jellume-1.30.2-ios-unsigned.ipa",
-          "size": 21904553,
-          "buildVersion": "158",
-          "buildNumber": "158",
-          "localizedDescription": "## Android 应用内更新修复\n\n* 修复 Android 9 上读取更新包签名失败，导致无法启动安装程序的问题。此修复适用于 Direct 版手机、平板和电视。\n* Android 电视缺少单独的应用授权页时，Jellume 会检查全局安装开关，并尝试打开安装来源列表、电视安全设置或系统设置首页。可用入口取决于电视固件。\n\n如果旧版无法启动安装程序，请下载与设备架构匹配的 Direct APK，直接覆盖安装，无需卸载旧版。安装时仍需在系统界面确认。\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/compare/direct-v1.30.1+157-gcb0ba2691577...direct-v1.30.2+158-gbb724577137e",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.30.1",
-          "date": "2026-12-19",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.1%2B157-gcb0ba2691577/Jellume-1.30.1-ios-unsigned.ipa",
-          "size": 21904389,
-          "buildVersion": "157",
-          "buildNumber": "157",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altr",
-          "minOSVersion": "15.0"
+          "buildNumber": "12-23"
         }
       ],
       "screenshots": [
@@ -1593,6 +1573,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.5",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.5/StarScout-iOS-1.0.5.ipa",
+          "size": 4332500,
+          "localizedDescription": "## 1.0.5\r\n\r\n- 发现页「筛选」直接打开搜索抽屉，本地筛选面板彻底删掉，筛选只剩一个入口\r\n- 分类横条改成右侧渐隐 + 与筛选按钮留 10px 间距，筛选按钮不再压住「开发」「AI」等分类\r\n- 平台筛选改为只用 release 安装包判定：去掉「快速预判」，没有对应平台安装包的仓库不再出现\r\n- 不选平台就完全不按平台分结果；选了平台才逐个核对，保留真有安装包的项目\r\n- 核对结果缓存，待查项可点「核对安装包 · 待查 N 个」继续\r\n\r\n安装：未签名 IPA，需侧载（Sideloadly / AltStore 等）",
+          "minOSVersion": "15.6",
+          "buildVersion": "12-23",
+          "buildNumber": "12-23"
+        },
+        {
           "version": "1.0.4",
           "date": "2026-12-23",
           "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.4/StarScout-iOS-1.0.4.ipa",
@@ -1608,14 +1598,6 @@
           "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.3/StarScout-iOS-1.0.3.ipa",
           "size": 4327728,
           "localizedDescription": "## 搜索全面改为 GitHub 实时联网搜索\r\n\r\n- 筛选（更新时间 / 星标数）不再在本机池子里筛，而是转成 GitHub 限定符（如 pushed:>=2026-12-16、stars:>=1000）直连 /search/repositories，结果标记为「GitHub 实时 · 已加载 N 个」。\r\n- 移除 Windows / Linux / iOS / 源码 这类本地猜测的平台筛选；平台能力保留在详情页按真实 release 资产判定。\r\n- 中文范围词会做概念扩展：如「影音」自动拆成 video / audio / media / player / music / stream / ffmpeg / subtitle / podcast 等多路查询，中英文项目都能搜到，再按名称/描述/主题命中度 + 星标人气 + 更新时间排序。\r\n- 排序默认改为相关度（相关度 / 星标最多 / 最近更新 / 按名称 循环切换）。\r\n- GitHub 未认证搜索限流（10 次/分钟）下改为串行请求 + 自动退避重试，命中部分结果会在提示里注明。\r\n\r\n安装：下载下方 IPA，用侧载工具（如 AltStore / Sideloadly）安装，未签名包需重签。",
-          "minOSVersion": "15.6"
-        },
-        {
-          "version": "1.0.2",
-          "date": "2026-12-23",
-          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.2/StarScout-iOS-1.0.2.ipa",
-          "size": 4323313,
-          "localizedDescription": "## StarScout 1.0.2（build 2）\r\n\r\n### 发现\r\n- 「热门 / 最新 / 最近更新 / 新星」四个榜单各自独立拉取 GitHub，不再共用同一个池；每榜首屏 30 条，「加载更多」继续翻页（热门共 87 万+，不再只显示固定 30 个）。\r\n- 新增「更新」时间档：不限 / 天 / 周 / 月 / 年。\r\n- 星标门槛改为可选档位（不限 / 100+ / 1k+），默认不设硬门槛。\r\n- 修复「新星」原先把 50 星以下小仓库当新星的问题，现在是近半年内创建、已有真实星标的年轻项目。\r\n\r\n### 搜索\r\n- 删除「语言」筛选（对普通用户太专业），换成时间档 + 星标档 + 平台 + 隐藏已看。\r\n- 搜索不再把本地池当结果全量铺开（原先会显示 54 个、收藏后变 57 个的假结果），空输入时只给建议。\r\n- 支持模糊搜索：中文关键词自动扩英文别名（下载 → download/downloader），结果太少时再按 name/description/readme 兜底检索；拼错会给「你是不是要找」建议。\r\n- 结果计数改成「GitHub 实时 · 已加载 N 个」，支持「加载更多」翻页。\r\n- 最近搜索每条右侧有 ✕ 可单条删除，旁边「清空」一键清空；建议里还有基于收藏项目话题的「猜你想搜」。\r\n- 搜索结果与发现页的时间/星标筛选会写进 localS",
           "minOSVersion": "15.6"
         }
       ]
