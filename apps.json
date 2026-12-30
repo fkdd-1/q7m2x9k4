@@ -1,7 +1,7 @@
 {
   "name": "热门应用源",
   "subtitle": "按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 448 个，按更新时间倒序排列。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 449 个，按更新时间倒序排列。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.fkdd1.source",
   "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/icon.png",
   "headerURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/header.png",
@@ -89,18 +89,18 @@
       "developerName": "open-ani",
       "subtitle": "47.6M · 找番追番看番一体",
       "localizedDescription": "集找番、追番、看番于一体的弹幕追番平台，支持 Bangumi 云收藏同步、离线缓存、BitTorrent 下载与弹幕云过滤。基于 Kotlin 与 Compose Multiplatform 实现。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/open-ani/animeko/v6.5.1/app/ios/Animeko/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
       "tintColor": "#7CD533",
       "category": "entertainment",
       "versions": [
         {
           "version": "6.5.1",
-          "buildVersion": "12-30",
           "date": "2026-12-30",
           "localizedDescription": "- 修复 macOS 13.3 至 15.3 系统上无法播放视频的问题\n\n----\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.5.0...v6.5.1\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-macos-aarch64.dmg\n\n[github-android]",
           "downloadURL": "https://gh-proxy.com/https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
           "size": 49913460,
-          "minOSVersion": "16.0",
+          "minOSVersion": "14.0",
+          "buildVersion": "12-30",
           "buildNumber": "12-30"
         },
         {
@@ -109,7 +109,7 @@
           "localizedDescription": "- 支持 DLNA 投屏到局域网电视，覆盖 Android 手机和平板、iOS 与桌面端，可遥控播放、自动切集，并在兼容设备上开启电视弹幕\n- 搜索支持关键词、番剧编号及番剧或剧集链接，并优化搜索建议 (#3503 by @rinnein)\n- Jellyfin 支持串流与转码播放，全平台支持外挂字幕并记住字幕选择 (#3726 by @chisaato)\n- 新增评论详情页和回复通知，可查看完整回复、从通知定位回复，并删除自己发布的评论\n- 新增弹幕质量筛选，可按评分切换弹幕档位，电视端支持使用遥控器调整 (#3774 by @GeneralK1ng)\n- 改进资源自动搜索与匹配，支持识别数据源使用的不同译名，以及收录在正篇页面中的 OVA\n\n----\n\n- 评论编辑器支持选中文字设置格式、批量上传图片和粘贴识别链接，图片以独立图片块显示，上传失败时可重试\n- 弹幕优先加载经过过滤的内容，各来源的弹幕加载完成后即可显示，减少等待 (#3754 by @GeneralK1ng)\n- 直接下载的视频文件在完成前增加可播放性检查，并明确提示无法播放的文件\n- 人物和角色详情支持复制姓名与基本信息，简介可选中文字，通过「显示更多」展开\n- 人物详情的参与作品支持显示配音作品与配音身份\n- 完善繁体中文台湾地区翻译 (#3670 by @monarchsofchaos004-gif)\n- ",
           "downloadURL": "https://gh-proxy.com/https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
           "size": 49912940,
-          "minOSVersion": "16.0"
+          "minOSVersion": "14.0"
         },
         {
           "version": "6.4.1",
@@ -117,13 +117,14 @@
           "localizedDescription": "- 安全性修复，请桌面端用户立刻更新\r\n\r\n----\r\n\r\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.0...v6.4.1\r\n\r\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\r\n\r\n[//]: # (注意: api server 依赖这个特殊分隔符)\r\n\r\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\r\n\r\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-x86_64.zip\r\n\r\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-aarch64.zip\r\n\r\n[github-mac-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-x86_64.dmg\r\n\r\n[github-mac-aarch64]",
           "downloadURL": "https://gh-proxy.com/https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
           "size": 48615556,
-          "minOSVersion": "16.0"
+          "minOSVersion": "14.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/subject-details.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/episode.webp"
+      ]
     },
     {
       "name": "APK Lab",
@@ -255,6 +256,27 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/settings.webp"
+      ]
+    },
+    {
+      "name": "Cyanide Terminus",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "kolbicz",
+      "subtitle": "7.6M · iOS 27 系统级 tweak 与功能…",
+      "localizedDescription": "面向 iOS 27 的早期测试版系统定制工具，支持 live tweaks、CarPlay 免 Siri、Powercuff、App Decrypt、Carrier Alias 等，最低 iOS 17.0。仍属 Beta，部分 tweak 可能导致崩溃或重启，请先备份。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kolbicz/Cyanide-terminus/main/Cyanide/Assets.xcassets/AppIcon.appiconset/icon-ios-1024x1024.png",
+      "tintColor": "#3154C7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.9",
+          "buildVersion": "12-30",
+          "date": "2026-12-30",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
+          "size": 7961073,
+          "minOSVersion": "17.0",
+          "buildNumber": "12-30"
+        }
       ]
     },
     {
@@ -547,8 +569,8 @@
       "name": "HGhubX",
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
-      "subtitle": "20.9M · 按需接入第三方插件与站点订…",
-      "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
+      "subtitle": "20.9M · 沉浸式竖屏播放客户端",
+      "localizedDescription": "HGhubX 是沉浸式竖屏视频播放客户端，为全屏刷视频场景优化，支持手势切换、自动连播与后台播放。",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
       "tintColor": "#B92746",
       "category": "entertainment",
@@ -562,6 +584,22 @@
           "minOSVersion": "15.0",
           "buildVersion": "12-30",
           "buildNumber": "12-30"
+        },
+        {
+          "version": "3.10.2",
+          "date": "2026-12-30",
+          "localizedDescription": "# HGhubX v3.10.2\n\n本版是标准版继 `v3.10.0` 后的首次正式发布，整合跨平台原生播放引擎统一、液态玻璃视觉重构与分离式搜索底栏、跨源聚合搜索以及跨端局域网弹幕/代理同步：桌面端与 iOS 随包内置 LGPL 播放内核、HarmonyOS 接入原生播放器，移动端底栏升级为独立圆形搜索球与底部变形搜索栏并回归晶透液态玻璃与圆润胶囊几何，同时支持局域网加密双向同步弹幕服务器、网络代理与扩展播放偏好；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 `tv-v3.10.2`）。\n\n## 新增与优化\n1. **跨端局域网加密同步弹幕、代理与扩展播放偏好（#800）**：在「设置 → 局域网互联」新增弹幕服务器与配置、可选网络代理（默认关闭、显式勾选才传输）以及跳过片头/片尾、HLS 去广告与自动连播的双向加密同步；同步升级扫码推送网页，支持免装客户端直推弹幕与代理给 TV 端。\n2. **液态玻璃 2.0 材质、圆润胶囊几何与设置页彩色语义图标回归（#798）**：统一全端圆润胶囊圆角与晶透液态玻璃表面，恢复移动端悬浮底栏斜向折射高光与发光选中液滴、顶栏切源与个人页双联毛玻璃胶囊、设置页 8 色语义图标底托与卡片分层、以及分类主视觉氛围光晕，同时维持视频上方与滚动列表零额外模糊开销。\n3. **直板移动端分离式搜索球与底部变形搜索栏（",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.2/HGhubX_3.10.2_ios.ipa",
+          "size": 21892661,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.10.0",
+          "date": "2026-12-27",
+          "localizedDescription": "# HGhubX v3.10.0\n\n本版围绕视觉重塑、播放体验升级与流畅度优化全面更新：带来全新影院曜石配色与晶透液态玻璃界面、分类页跨频道焦点轮播、播放定时关闭、最高 5× 倍速记忆、直播 HTTP-FLV 支持以及多项启动与滑动性能优化；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 `tv-v3.10.0`）。\n\n## 新增与优化\n1. **全新影院曜石视觉与液态玻璃界面（#739、#740、#741、#743、#746）**：重塑经典风格配色、海报卡片比例、详情背景与自适应选集；Android 默认采用经典视觉，移动端底栏支持晶透液态玻璃质感与向下滚动自动折叠收纳，桌面端同步优化侧栏与播放控件层次。\n2. **分类页跨频道焦点轮播与去重整理（#743、#757）**：分类页顶部新增立体卡片轮播，按多频道轮询混排焦点推荐；自动去除快捷入口与频道列表中的重复分类项。\n3. **「我的」页继续观看横栏与设置聚类重组（#741、#745）**：在「我的」页新增横向滑动「继续观看」卡片栏；将「设置」页入口移入个人页并按功能分组展示，常见操作一步直达。\n4. **视频源站点图标缓存与快切默认分组（#747、#749）**：自动缓存并展示视频源站点图标，辨识更直观；打开「切换视频源」时默认定位到当前使用源所在分组并自动居中，无需每次从「全部」重新翻找。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+          "size": 8290643,
+          "minOSVersion": "15.0"
         }
       ],
       "screenshots": [
@@ -616,18 +654,18 @@
       "developerName": "ResistanceTo",
       "subtitle": "4.8M · 充电功率与温度监控",
       "localizedDescription": "基于 Apple 私有接口的电池与充电监控工具：显示充电器的实际瓦数、真正进入电池的部分、其余转成热量的比例，以及机身每一个温度传感器。全程不联网。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/icon.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
       "tintColor": "#C5349C",
-      "category": "books",
+      "category": "utilities",
       "versions": [
         {
           "version": "1.9.0",
-          "buildVersion": "12-30",
           "date": "2026-12-30",
           "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **精确电池读数（可选，默认关闭）。** 在 设置 → 精确电池读数 导入 [idevice_pair](https://github.com/jkcoxson/idevice_pair) 为本机导出的配对文件后，MiniWatts 可以读到 iOS 平时不给 App 的电量计数据：剩余电量（mAh）、健康度和循环次数。放电功率改用电量计的电流计算，不再靠电量百分比估算；充电预计时间按 mAh 的变化计算；无线充电时也能显示输入功率。感谢 @zhiqiang02 实现。(#42)\n  - **Lockdown 文件**：通过本机 Wi-Fi 直连，不需要 VPN。需要打开无线调试，并连接有 IPv4 的 Wi-Fi，只有蜂窝网络时不能用。\n  - **Remote Pairing 文件**：需要回环 VPN 或局域网网关，端口会自动查找。\n- **充电时在后台保持运行（可选，默认关闭）。** 在 设置 → 记录 打开后，MiniWatts 会播放静音，让读数和充电记录在后台或锁屏时继续。连接充电器后需要打开一次 MiniWatts",
           "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
           "size": 5053770,
           "minOSVersion": "17.0",
+          "buildVersion": "12-30",
           "buildNumber": "12-30"
         },
         {
@@ -647,14 +685,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
       "screenshots": [
-        "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/screenshots/history.jpg",
-        "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/screenshots/power.jpg",
-        "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/screenshots/thermal.jpg"
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/power.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/thermal.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/adapter.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/history.webp"
       ]
     },
     {
@@ -670,9 +705,9 @@
         {
           "version": "0.13.0",
           "date": "2026-12-30",
+          "localizedDescription": "MOM 0.13.0 更新内容：\n1. 修复 LTX 封面显示灰色占位图的问题，封面加载更稳定、更清晰。\n2. 优化 LTX 详情页链接获取，打开详情后更快拿到磁力 / ed2k 链接。\n3. 修复 51吃瓜分类按钮颜色异常，恢复默认深浅色样式。\n4. 优化 LTX 详情页「115 云播」按钮排版，图标、标题与说明文字更整齐。",
           "downloadURL": "https://gh-proxy.com/https://github.com/daiyurong666/Momo/releases/download/v0.13.0/MOM-0.13.0.ipa",
           "size": 23415079,
-          "localizedDescription": "MOM 0.13.0 更新内容：\n1. 修复 LTX 封面显示灰色占位图的问题，封面加载更稳定、更清晰。\n2. 优化 LTX 详情页链接获取，打开详情后更快拿到磁力 / ed2k 链接。\n3. 修复 51吃瓜分类按钮颜色异常，恢复默认深浅色样式。\n4. 优化 LTX 详情页「115 云播」按钮排版，图标、标题与说明文字更整齐。",
           "minOSVersion": "15.0",
           "buildVersion": "12-30",
           "buildNumber": "12-30"
@@ -680,17 +715,17 @@
         {
           "version": "0.12.9",
           "date": "2026-12-29",
+          "localizedDescription": "MOM 0.12.9 更新内容：\n1. 修复动态背景偶尔静止不动的问题，页面切换更自然。\n2. 优化详情页播放按钮刷新频率，减少无意义耗电与卡顿。\n3. 新增 123AV-FC2 作品列表，支持本机与云端自动获取和播放。\n4. MOM-Cloud 云服务改为默认开启，可在设置中随时关闭。\n5. 云端 LTX 账号池支持自动轮换，链接领取不再受单账号每日额度限制。",
           "downloadURL": "https://gh-proxy.com/https://github.com/daiyurong666/Momo/releases/download/v0.12.9/MOM-0.12.9.ipa",
           "size": 23414109,
-          "localizedDescription": "MOM 0.12.9 更新内容：\n1. 修复动态背景偶尔静止不动的问题，页面切换更自然。\n2. 优化详情页播放按钮刷新频率，减少无意义耗电与卡顿。\n3. 新增 123AV-FC2 作品列表，支持本机与云端自动获取和播放。\n4. MOM-Cloud 云服务改为默认开启，可在设置中随时关闭。\n5. 云端 LTX 账号池支持自动轮换，链接领取不再受单账号每日额度限制。",
           "minOSVersion": "15.0"
         },
         {
           "version": "0.12.8",
           "date": "2026-12-29",
+          "localizedDescription": "MOM 0.12.8 更新内容：\n1. 移除 SupJav 与 MissAV 相关播放入口、快捷入口和云端解析，恢复原有播放线路。\n2. 快闪每次打开和刷新都会随机换一批视频，并自动排除重复内容。\n3. 优化云端 LTX 资源链接领取等待，提升刷新稳定性。",
           "downloadURL": "https://gh-proxy.com/https://github.com/daiyurong666/Momo/releases/download/v0.12.8/MOM-0.12.8.ipa",
           "size": 23200313,
-          "localizedDescription": "MOM 0.12.8 更新内容：\n1. 移除 SupJav 与 MissAV 相关播放入口、快捷入口和云端解析，恢复原有播放线路。\n2. 快闪每次打开和刷新都会随机换一批视频，并自动排除重复内容。\n3. 优化云端 LTX 资源链接领取等待，提升刷新稳定性。",
           "minOSVersion": "15.0"
         }
       ]
@@ -757,8 +792,8 @@
       "name": "Polaris",
       "bundleIdentifier": "app.polaris.ios",
       "developerName": "capbeard",
-      "subtitle": "1.9M · Open-source app & sideload…",
-      "localizedDescription": "Search curated open-source apps, custom AltSource/TeleStore feeds, and GitHub Releases, then hand off to LCSign, Feather, SideStore, AltStore, or TrollStore. Update tracking stays local; no account or backend is required.",
+      "subtitle": "1.9M · 开源应用与侧载雷达",
+      "localizedDescription": "开源应用与侧载雷达，聚合 GitHub 上的开源 iOS 应用与可侧载项目，方便发现和追踪新应用与新版。未签名 IPA，需签名后安装。",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Polaris/icon.webp",
       "tintColor": "#33C18A",
       "category": "utilities",
@@ -772,6 +807,22 @@
           "minOSVersion": "16.0",
           "buildVersion": "12-30",
           "buildNumber": "12-30"
+        },
+        {
+          "version": "0.7.1",
+          "date": "2026-12-30",
+          "localizedDescription": "### 新增与升级\n- **软件源升级为横向立体轮播与全尺寸应用流**：已订阅软件源采用类似 Apple Wallet 的横向景深卡片轮播，左右滑动、点按露边卡片或分页圆点即可流畅切换并即时展开下方全尺寸应用卡片；轮播下方配有液态玻璃控制组（添加源、刷新当前源、更多管理），上滑浏览时顶部自动浮现极薄玻璃图标微条，单手即可快速切源。\n- **深浅双色光学玻璃与黑曜石镜面质感**：深色模式全面沉黑至纯黑基底，常规按钮收敛为深炭镜面胶囊配暖金文字，待更新按钮呈现液态鎏金质感；浅色模式底栏与独立工具按钮统一升级为高透水晶液态玻璃，待更新按钮焕新为黑曜石镜面胶囊，主次层次更清晰；全站图标同步收细，顶栏去除冗余横线与厚重模糊。\n- **新增自定义安装器（URL Scheme 模板）**：可在「设置 → 默认签名工具」底部按需添加自定义安装器名称与协议模板，兼容更多第三方签名与安装工具，并随本地备份与云端同步自动保留。\n- **云端同步令牌自动复用提额**：开启 GitHub Gist 云端同步后，应用更新核对与 GitHub 搜索将自动复用同步令牌，直接享有每小时 5,000 次公开接口配额，无需重复填写；仍支持单独配置只读令牌覆盖。\n\n### 优化与修复\n- **收藏页宽屏布局与清爽提醒**：桌面宽屏下「有新版本」区域升级为与下方一致的双列卡片，展开更新说明互不撑高；移除易造成延迟打扰的本地",
+          "downloadURL": "https://gh-proxy.com/https://github.com/capbeard/polaris/releases/download/ipa-v0.7.1/polaris-v0.7.1-unsigned.ipa",
+          "size": 2032607,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-12-29",
+          "localizedDescription": "## 本次变更（Polaris v0.7.0）\n\n- **新增第 6 款内置安装器 LiveContainer**：支持将安装包一键拉起至 LiveContainer 免安装容器运行，轻松突破免费 Apple ID 的 3 应用数量限制；应用卡片、待更新清单与设置页默认签名工具均自动支持切换并记住上次使用偏好。\n- **私有 GitHub Gist 一键跨设备同步**：在设置页新增零后端云端同步入口，点按即可跳转 GitHub 自动勾选最小权限生成同步令牌，无需填写任何备份编号即可自动查找或新建私有 Gist；支持收藏夹、自定义软件源与个人偏好的双向无损合并，并提供云端合并恢复、本机覆盖云端与断开同步等安全操作，同步令牌仅保存在本机、绝不写入云端或导出文件。\n- **双端开源库 100% 中文简介**：全部 iOS 与安卓收录应用均已补齐自然精炼的中文简介，快速浏览和筛选好应用一目了然。\n- **本地搜索支持意图同义词识别**：搜「漫画」「听歌」「播放器」「去广告」「自签」等中文场景词可直接命中对应的英文开源应用，搜英文关键词也能精准关联中文简介，找应用更顺手。\n- **自定义软件源健康度状态点与延迟提示**：软件源列表新增绿、黄、红三态健康度指示点与实时响应耗时，源站临时波动或刷新失败时自动保留上次缓存列表兜底不白屏。\n- **界面精简与体验打磨**：卡片采用更轻盈的无框三微标与",
+          "downloadURL": "https://gh-proxy.com/https://github.com/capbeard/polaris/releases/download/ipa-v0.7.0/polaris-v0.7.0-unsigned.ipa",
+          "size": 2026353,
+          "minOSVersion": "16.0"
         }
       ],
       "screenshots": [
@@ -944,21 +995,21 @@
         {
           "version": "2.0.0",
           "date": "2026-12-30",
+          "localizedDescription": "### Vela v2.0.0 — Major Playback & YouTube-Authentic UI Overhaul\n\n- **Guaranteed Playback Engine**: Fixed InnerTube client headers, added `visitorData` priming, per-client `User-Agent` matching, HTTP 200 stream probing, and a seamless **Ad-Free Web Embed Player** fallback with JS bridge for SponsorBlock, speed, seek, mute, loop, chapters, and history.\n- **Authentic YouTube UI**: Edge-to-edge 16:9 thumbnails, horizontal category chips (`All`, `Music`, `Live`, `Gaming`, `Tech`, `Podcasts`, `News`, `Movies`, `Sports`, `Science`, `Comedy`), docked mini player, 4-tab layout (**Home / Shorts / Subs ",
           "downloadURL": "https://gh-proxy.com/https://github.com/alexbutcher624/Vela/releases/download/v2.0.0/Vela-unsigned.ipa",
           "size": 8848522,
-          "localizedDescription": "### Vela v2.0.0 — Major Playback & YouTube-Authentic UI Overhaul\n\n- **Guaranteed Playback Engine**: Fixed InnerTube client headers, added `visitorData` priming, per-client `User-Agent` matching, HTTP 200 stream probing, and a seamless **Ad-Free Web Embed Player** fallback with JS bridge for SponsorBlock, speed, seek, mute, loop, chapters, and history.\n- **Authentic YouTube UI**: Edge-to-edge 16:9 thumbnails, horizontal category chips (`All`, `Music`, `Live`, `Gaming`, `Tech`, `Podcasts`, `News`, `Movies`, `Sports`, `Science`, `Comedy`), docked mini player, 4-tab layout (**Home / Shorts / Subs ",
           "minOSVersion": "16.0",
           "buildVersion": "12-30",
           "buildNumber": "12-30"
         },
         {
           "version": "1.0.0",
+          "buildVersion": "1",
           "date": "2026-12-30",
+          "localizedDescription": "### Vela — Native SwiftUI iOS YouTube Client (iOS 16+, iPhone & iPad)\n\n- **Vela-unsigned.ipa**: Ready to sign & install with **AltStore**, **SideStore**, **LiveContainer**, **eSign**, or **Xcode**.\n- **Vela-source.zip**: Complete Xcode project (`Vela.xcodeproj` + `project.yml`) and full Swift source code.\n\nSee the [README](https://github.com/alexbutcher624/Vela#sideloading-guide) for full installation instructions.",
           "downloadURL": "https://gh-proxy.com/https://github.com/alexbutcher624/Vela/releases/download/v1.0.0/Vela-unsigned.ipa",
           "size": 8751020,
-          "localizedDescription": "### Vela — Native SwiftUI iOS YouTube Client (iOS 16+, iPhone & iPad)\n\n- **Vela-unsigned.ipa**: Ready to sign & install with **AltStore**, **SideStore**, **LiveContainer**, **eSign**, or **Xcode**.\n- **Vela-source.zip**: Complete Xcode project (`Vela.xcodeproj` + `project.yml`) and full Swift source code.\n\nSee the [README](https://github.com/alexbutcher624/Vela#sideloading-guide) for full installation instructions.",
           "minOSVersion": "16.0",
-          "buildVersion": "1",
           "buildNumber": "1"
         }
       ]
@@ -976,9 +1027,9 @@
         {
           "version": "2.0.0",
           "date": "2026-12-30",
+          "localizedDescription": "**Full Changelog**: https://github.com/alexbutcher624/WireLens/compare/v1.0.0-build.3...v2.0.0-build.5",
           "downloadURL": "https://gh-proxy.com/https://github.com/alexbutcher624/WireLens/releases/download/v2.0.0-build.5/WireLens-Full-unsigned.ipa",
           "size": 4702476,
-          "localizedDescription": "**Full Changelog**: https://github.com/alexbutcher624/WireLens/compare/v1.0.0-build.3...v2.0.0-build.5",
           "minOSVersion": "16.0",
           "buildVersion": "12-30",
           "buildNumber": "12-30"
@@ -986,9 +1037,9 @@
         {
           "version": "1.0.0",
           "date": "2026-12-30",
+          "localizedDescription": "**Full Changelog**: https://github.com/alexbutcher624/WireLens/commits/v1.0.0-build.3",
           "downloadURL": "https://gh-proxy.com/https://github.com/alexbutcher624/WireLens/releases/download/v1.0.0-build.3/WireLens-Full-unsigned.ipa",
           "size": 4351156,
-          "localizedDescription": "**Full Changelog**: https://github.com/alexbutcher624/WireLens/commits/v1.0.0-build.3",
           "minOSVersion": "16.0"
         }
       ]
@@ -1080,28 +1131,28 @@
       "category": "books",
       "versions": [
         {
-          "version": "0.8.52",
+          "version": "0.8.55",
           "date": "2026-12-30",
-          "downloadURL": "https://gh-proxy.com/https://github.com/youringer/fengyue/releases/download/v0.8.52/Fengyue.ipa",
-          "size": 2335486,
+          "downloadURL": "https://gh-proxy.com/https://github.com/youringer/fengyue/releases/download/v0.8.55/Fengyue.ipa",
+          "size": 2341093,
           "localizedDescription": "枫阅是一款面向小说阅读场景的第三方客户端，主要围绕番茄小说内容提供移动端阅读入口。应用定位为概念验证，整体设计以轻量、简洁为主，方便读者在手机上集中浏览和阅读小说内容，适合希望体验第三方小说客户端的用户。它不作复杂扩展，重点放在基础阅读体验上，对喜欢网络文学、习惯使用轻量阅读工具的人群较为友好。应用默认直连官方接口，账号与云同步默认关闭，可在官方接口限频时按需开启体验优化。支持 iOS 6.0 - 9.3.6。",
           "minOSVersion": "6.0",
           "buildVersion": "12-30",
           "buildNumber": "12-30"
         },
         {
-          "version": "0.8.48",
+          "version": "0.8.53",
           "date": "2026-12-30",
-          "downloadURL": "https://gh-proxy.com/https://github.com/youringer/fengyue/releases/download/v0.8.48/Fengyue.ipa",
-          "size": 2322411,
+          "downloadURL": "https://gh-proxy.com/https://github.com/youringer/fengyue/releases/download/v0.8.53/Fengyue.ipa",
+          "size": 2336327,
           "localizedDescription": "枫阅是一款面向小说阅读场景的第三方客户端，主要围绕番茄小说内容提供移动端阅读入口。应用定位为概念验证，整体设计以轻量、简洁为主，方便读者在手机上集中浏览和阅读小说内容，适合希望体验第三方小说客户端的用户。它不作复杂扩展，重点放在基础阅读体验上，对喜欢网络文学、习惯使用轻量阅读工具的人群较为友好。应用默认直连官方接口，账号与云同步默认关闭，可在官方接口限频时按需开启体验优化。支持 iOS 6.0 - 9.3.6。",
           "minOSVersion": "6.0"
         },
         {
-          "version": "0.8.46",
+          "version": "0.8.52",
           "date": "2026-12-30",
-          "downloadURL": "https://gh-proxy.com/https://github.com/youringer/fengyue/releases/download/v0.8.46/Fengyue.ipa",
-          "size": 2319750,
+          "downloadURL": "https://gh-proxy.com/https://github.com/youringer/fengyue/releases/download/v0.8.52/Fengyue.ipa",
+          "size": 2336327,
           "localizedDescription": "枫阅是一款面向小说阅读场景的第三方客户端，主要围绕番茄小说内容提供移动端阅读入口。应用定位为概念验证，整体设计以轻量、简洁为主，方便读者在手机上集中浏览和阅读小说内容，适合希望体验第三方小说客户端的用户。它不作复杂扩展，重点放在基础阅读体验上，对喜欢网络文学、习惯使用轻量阅读工具的人群较为友好。应用默认直连官方接口，账号与云同步默认关闭，可在官方接口限频时按需开启体验优化。支持 iOS 6.0 - 9.3.6。",
           "minOSVersion": "6.0"
         }
@@ -1111,21 +1162,29 @@
       "name": "流动性雷达",
       "bundleIdentifier": "com.liquidityradar.app",
       "developerName": "2297603524",
-      "subtitle": "130.9M · 全球与中国流动性终端",
+      "subtitle": "131.2M · 全球与中国流动性终端",
       "localizedDescription": "原生宏观与资金面终端，全球流动性与中国流动性多因子拆解，带汇率、商品、A股与港股等行情数据，需联网取数。未签名 IPA，需签名后安装。",
       "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/2297603524?size=256",
       "tintColor": "#AAC62E",
       "category": "utilities",
       "versions": [
         {
+          "version": "13.2.76",
+          "date": "2026-12-30",
+          "downloadURL": "https://gh-proxy.com/https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.76/GuanChao-v13.2.76.ipa",
+          "size": 137557361,
+          "localizedDescription": "观潮 v13.2.76 · 账户现金、仓位与预约分红，A 股持仓透视、多级刷新及全局触感调节。充值只记账，旧持仓不倒扣现金。IPA 未签名，安装前请导出备份。",
+          "minOSVersion": "16.0",
+          "buildVersion": "12-30",
+          "buildNumber": "12-30"
+        },
+        {
           "version": "13.2.75",
           "date": "2026-12-30",
           "downloadURL": "https://gh-proxy.com/https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.75/GuanChao-v13.2.75.ipa",
           "size": 137217655,
           "localizedDescription": "观潮 v13.2.75 · 液态玻璃改版。iOS 26 使用原生玻璃材质，旧系统保留轻薄材质。调整六个主页的导航栏、悬浮底栏、搜索与弹窗，优化卡片层次和辅助功能。IPA 未签名，覆盖安装前请导出持仓、预警和自选备份。",
-          "minOSVersion": "16.0",
-          "buildVersion": "12-30",
-          "buildNumber": "12-30"
+          "minOSVersion": "16.0"
         },
         {
           "version": "13.2.73",
@@ -1133,14 +1192,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.73/GuanChao-v13.2.73.ipa",
           "size": 137010457,
           "localizedDescription": "观潮 v13.2.73 · 全面Bug修复与性能优化：修复国家队视图编译错误与云端日更合并阻断问题（改为按各模块真实数据日期比较）；升级 ~3MB 云端快照专用超时会话与离线库热更 EdgeOne 镜像兜底；移除更新中心主线程同步 SQLite 查询；修复个股详情页切股状态残留、持仓账本北京时间与调低股数盈亏缩放，缓存高频 NumberFormatter 并并发化龙虎榜/大宗请求。未签名，覆盖安装前请导出备份。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "13.2.72",
-          "date": "2026-12-30",
-          "downloadURL": "https://gh-proxy.com/https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.72/GuanChao-v13.2.72.ipa",
-          "size": 136866590,
-          "localizedDescription": "观潮 v13.2.72 · 新增 23 个季度的公告日财报、现金流分析和现金质量模拟。定投可按月设限并记录实际支出，改进组合回测、搜索匹配、通知跳转和原生主题。后台刷新由 iOS 调度，退出后持续盯盘须另配电脑端与 Bark。未签名，覆盖安装前请导出备份。",
           "minOSVersion": "16.0"
         }
       ]
@@ -1158,9 +1209,9 @@
         {
           "version": "0.28.3",
           "date": "2026-12-30",
+          "localizedDescription": "## 盒签 0.28.3\n\nDeepSeek 代码审查修复批次（PR #2）合并发版：补齐安全、驱动正确性、并发状态与性能工程问题；同时关闭文件共享，不再通过系统「文件」App 暴露 App 容器。\n\n### 安全\n\n- **日志脱敏加固**：`url` 类键整段打码，任意字段里的 URL 查询值也清洗掉；B 站扫码成功响应里的 `SESSDATA` / `bili_jct` / `DedeUserID` 等凭据不再可能写进日志。\n- **日志搬家**：运行日志从 `Documents` 迁到 `Library/Application Support/盒签/logs/app.log`，升级后首次读写会清掉旧 `Documents` 日志。\n- **网络收紧**：移除 `NSAllowsArbitraryLoads`；网页登录只放行 HTTPS 白名单；库街区脚本回调校验主 frame 与来源域。\n- **凭据保护**：钥匙串改 `ThisDeviceOnly`；小黑盒改用独立无 Cookie 会话。\n\n### 文件共享关闭\n\n- `project.yml` 移除 `UIFileSharingEnabled` 和 `LSSupportsOpeningDocumentsInPlace`，系统「文件」App 不再显示盒签的 Downloads 文件夹。\n- DownloadsView 空",
           "downloadURL": "https://gh-proxy.com/https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.28.3/HeyboxCheckin-0.28.3-unsigned.ipa",
           "size": 2876985,
-          "localizedDescription": "## 盒签 0.28.3\n\nDeepSeek 代码审查修复批次（PR #2）合并发版：补齐安全、驱动正确性、并发状态与性能工程问题；同时关闭文件共享，不再通过系统「文件」App 暴露 App 容器。\n\n### 安全\n\n- **日志脱敏加固**：`url` 类键整段打码，任意字段里的 URL 查询值也清洗掉；B 站扫码成功响应里的 `SESSDATA` / `bili_jct` / `DedeUserID` 等凭据不再可能写进日志。\n- **日志搬家**：运行日志从 `Documents` 迁到 `Library/Application Support/盒签/logs/app.log`，升级后首次读写会清掉旧 `Documents` 日志。\n- **网络收紧**：移除 `NSAllowsArbitraryLoads`；网页登录只放行 HTTPS 白名单；库街区脚本回调校验主 frame 与来源域。\n- **凭据保护**：钥匙串改 `ThisDeviceOnly`；小黑盒改用独立无 Cookie 会话。\n\n### 文件共享关闭\n\n- `project.yml` 移除 `UIFileSharingEnabled` 和 `LSSupportsOpeningDocumentsInPlace`，系统「文件」App 不再显示盒签的 Downloads 文件夹。\n- DownloadsView 空",
           "minOSVersion": "16.1",
           "buildVersion": "12-30",
           "buildNumber": "12-30"
@@ -1168,17 +1219,17 @@
         {
           "version": "0.28.2",
           "date": "2026-12-29",
+          "localizedDescription": "## 盒签 0.28.2\n\n修 0.28.1 真机打回的 B 站大会员权益资格判定，并按需求给今天页账号详情底部加了跳转账号页的按钮。\n\n### B 站大会员权益改为按「年度大会员」做资格检测\n\n- B 站大会员权益只有**年度及以上大会员**可领取；之前只看 `vip.status == 1`，月度大会员被当成可领，跑一次失败后记成了失败。\n- `BilibiliDriver` 读取 nav 的 `vip.type`（0 无 / 1 月度 / 2 年度及以上）与 `vip.label.text`（「年度大会员」兜底）：\n  - 没开大会员 → 「需要大会员」；\n  - 开了但不是年度 → 「需要年度大会员」；\n  - 年度及以上 → 有资格。\n- 非年度账号：详情页大会员权益标「不适用」、开关关闭置灰点不动、不进完成度分母；自动执行与快捷指令直接跳过，**不再请求领奖接口、不记失败**。\n- 兜底：如果接口仍返回 `6034010` 或文案含「年度大会员 / 仅年」，也按不适用处理，不记失败；风控仍按 403/412、-403/-412、账号异常 / 风控暂停 7 天。\n- 查不到 nav / 未登录 / 断网仍为「未知」，不会误判成不适用。\n\n### 今天页账号详情底部加跳转按钮\n\n- 从「今天」页点进的小黑盒 / 各平台账号详情页底部新增「如需调整任务开关，点击跳转」按钮。\n",
           "downloadURL": "https://gh-proxy.com/https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.28.2/HeyboxCheckin-v0.28.2-unsigned.ipa",
           "size": 2859378,
-          "localizedDescription": "## 盒签 0.28.2\n\n修 0.28.1 真机打回的 B 站大会员权益资格判定，并按需求给今天页账号详情底部加了跳转账号页的按钮。\n\n### B 站大会员权益改为按「年度大会员」做资格检测\n\n- B 站大会员权益只有**年度及以上大会员**可领取；之前只看 `vip.status == 1`，月度大会员被当成可领，跑一次失败后记成了失败。\n- `BilibiliDriver` 读取 nav 的 `vip.type`（0 无 / 1 月度 / 2 年度及以上）与 `vip.label.text`（「年度大会员」兜底）：\n  - 没开大会员 → 「需要大会员」；\n  - 开了但不是年度 → 「需要年度大会员」；\n  - 年度及以上 → 有资格。\n- 非年度账号：详情页大会员权益标「不适用」、开关关闭置灰点不动、不进完成度分母；自动执行与快捷指令直接跳过，**不再请求领奖接口、不记失败**。\n- 兜底：如果接口仍返回 `6034010` 或文案含「年度大会员 / 仅年」，也按不适用处理，不记失败；风控仍按 403/412、-403/-412、账号异常 / 风控暂停 7 天。\n- 查不到 nav / 未登录 / 断网仍为「未知」，不会误判成不适用。\n\n### 今天页账号详情底部加跳转按钮\n\n- 从「今天」页点进的小黑盒 / 各平台账号详情页底部新增「如需调整任务开关，点击跳转」按钮。\n",
           "minOSVersion": "16.1"
         },
         {
           "version": "0.28.1",
           "date": "2026-12-29",
+          "localizedDescription": "## 盒签 0.28.1\n\n修 0.28.0 真机打回的三项，并同步米游社任务改名、OPPO商城结案。\n\n### 风控 / 人机验证暂停全平台统一\n\n- 新增槽级暂停（`TaskPauseStore`）：B 站分享 / 大会员权益风控暂停 7 天；库街区、米游社、百度网盘、起点读书的人机验证 / 风控暂停到当天 24:00；账号级风控暂停覆盖所有启用任务。\n- 暂停期间：详情页对应任务标「暂停中」、开关关闭置灰锁定不可操作；自动执行、快捷指令跳过；**首页 / 详情页 / 记录页 / 七天条 / 到点提醒 / 快捷指令全部不计入完成度分母**（例如 B 站 4 项里分享暂停、其余 3 项完成，显示 `3/3`）。\n- 手动点「执行」仍可试一次，成功或判成不适用就清掉暂停；暂停到期自动恢复。全暂停时保留原槽，避免显示 `0/0`。\n\n### 暂停卡片写清任务名\n\n- 详情页「每日任务」下方按暂停槽逐个出小卡片，标题是「任务名 · 原因」，如「分享 · 被 B 站风控拦截」「大会员权益 · 被 B 站风控拦截」「原神酒馆打卡领米游币 · 需要人机验证」。\n- 说明里写清做法与恢复时间，不再只写「分享暂停中」这种笼统说法。\n\n### B 站大会员权益识别风控\n\n- `vipReceive` 改为区分成功 / 风控 / 普通失败：HTTP 403/412、code -403/-412、文案",
           "downloadURL": "https://gh-proxy.com/https://github.com/dzt4y8b8mm-rgb/heybox-ios/releases/download/v0.28.1/HeyboxCheckin-v0.28.1-unsigned.ipa",
           "size": 2848209,
-          "localizedDescription": "## 盒签 0.28.1\n\n修 0.28.0 真机打回的三项，并同步米游社任务改名、OPPO商城结案。\n\n### 风控 / 人机验证暂停全平台统一\n\n- 新增槽级暂停（`TaskPauseStore`）：B 站分享 / 大会员权益风控暂停 7 天；库街区、米游社、百度网盘、起点读书的人机验证 / 风控暂停到当天 24:00；账号级风控暂停覆盖所有启用任务。\n- 暂停期间：详情页对应任务标「暂停中」、开关关闭置灰锁定不可操作；自动执行、快捷指令跳过；**首页 / 详情页 / 记录页 / 七天条 / 到点提醒 / 快捷指令全部不计入完成度分母**（例如 B 站 4 项里分享暂停、其余 3 项完成，显示 `3/3`）。\n- 手动点「执行」仍可试一次，成功或判成不适用就清掉暂停；暂停到期自动恢复。全暂停时保留原槽，避免显示 `0/0`。\n\n### 暂停卡片写清任务名\n\n- 详情页「每日任务」下方按暂停槽逐个出小卡片，标题是「任务名 · 原因」，如「分享 · 被 B 站风控拦截」「大会员权益 · 被 B 站风控拦截」「原神酒馆打卡领米游币 · 需要人机验证」。\n- 说明里写清做法与恢复时间，不再只写「分享暂停中」这种笼统说法。\n\n### B 站大会员权益识别风控\n\n- `vipReceive` 改为区分成功 / 风控 / 普通失败：HTTP 403/412、code -403/-412、文案",
           "minOSVersion": "16.1"
         }
       ]
@@ -1197,27 +1248,11 @@
           "version": "0.3.0",
           "buildVersion": "12-30",
           "date": "2026-12-30",
-          "localizedDescription": "v0.3.0：车况全面接入车厂实时数据：真实 VIN/车牌/车型、实时位置（含地址解析+地图查看）、总里程、平均油耗、小计里程、四轮胎压、12V 电压、续航；清除所有占位假数据；重新登录自动清除旧账号车辆缓存；支持车况同步、解锁上锁、闪灯鸣笛、车窗、空调、哨兵模式与录像回看、每日自动签到。未签名 ipa，用 Sideloadly / AltStore 自签安装。",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
           "downloadURL": "https://gh-proxy.com/https://github.com/uaena112/lynk08-key/releases/download/v0.3.0/Lynk08Key-unsigned.ipa",
           "size": 2081840,
           "minOSVersion": "16.0",
           "buildNumber": "12-30"
-        },
-        {
-          "version": "0.2.3",
-          "date": "2026-12-30",
-          "localizedDescription": "v0.2.3：修复短信登录后网关验签失败（deviceModel 逗号编码导致 403）的问题，登录后自动绑定设备；错误提示改为展示真实原因；支持车况同步、解锁上锁、闪灯鸣笛、车窗、空调、哨兵模式与录像回看、每日自动签到。未签名 ipa，用 Sideloadly / AltStore 自签安装。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/uaena112/lynk08-key/releases/download/v0.2.3/Lynk08Key-unsigned.ipa",
-          "size": 2052823,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.2.2",
-          "date": "2026-12-30",
-          "localizedDescription": "v0.2.2：安全验证改为直接载入领克官方极验 H5 页面（captcha4.geely.com），修复 v0.2.1 验证码空白加载不出的问题，支持刷新重试；支持车况同步、解锁上锁、闪灯鸣笛、车窗、空调、哨兵模式与录像回看、每日自动签到。未签名 ipa，用 Sideloadly / AltStore 自签安装。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/uaena112/lynk08-key/releases/download/v0.2.2/Lynk08Key-unsigned.ipa",
-          "size": 2053119,
-          "minOSVersion": "16.0"
         }
       ]
     },
@@ -1235,9 +1270,9 @@
           "version": "1.1.0",
           "buildVersion": "12-29",
           "date": "2026-12-29",
-          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build3.en.md)\n\n> [!WARNING]\n> **此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n## 修复内容\n\n- 修复 iOS 15/16 开启 LocalDevVPN 后仍显示「隧道未连接」、安装阶段 0 报「无法连接配对端口 10.7.0.1:62078」的问题\n\n### 其它\n- 构建号升至 3（版本号仍为 1.1.0）\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，`10.7.0.1:62078` 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 Lo",
-          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build3/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
-          "size": 9889751,
+          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build4.en.md)\n\n> [!WARNING]\n> **此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.1.0 (build 4)\n\n## 修复内容\n\n- 修复 iOS 15/16 点击「设备授权 / 重新授权」后 App 闪退的问题（issue #18）\n- 修复 iOS 15/16 安装流程结束时报错退出的问题\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，`10.7.0.1:62078` 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限",
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build4/3uFPSync-iOS-1.1.0-build4-unsigned.ipa",
+          "size": 9889961,
           "minOSVersion": "15.0",
           "buildNumber": "12-29"
         },
@@ -5966,31 +6001,31 @@
           "version": "2.2.2",
           "buildVersion": "12-26",
           "date": "2026-12-26",
-          "localizedDescription": "修复直播间点赞 #3857\r\n修复 #3831 #3842 #3847\r\n修复重载评论时回顶 #3867\r\n修复 bug #3879 by @qianyouwu\r\n修复粗体跟随自定义字体粗细 #3805\r\n修复 DLNA, test #3822 by @qwe795138426\r\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\r\n修复下载文件写入方式 #3827 by @huocai250\r\n修复动态加载检查 offset #3828 by @huocai250\r\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\r\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\r\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\r\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\r\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\r\n\r\n桌面端隐藏标题栏时支持拖拽窗口 #3367\r\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\r\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\r\n本地黑名单UID框支持换行符分隔导入多条UI",
+          "localizedDescription": "修复直播间点赞 #3857\r\n修复 #3831 #3842 #3847\r\n修复重载评论时回顶 #3867\r\n修复 bug #3879 by @qianyouwu\r\n修复`粗体`跟随自定义字体粗细 #3805\r\n修复 DLNA, test #3822 by @qwe795138426\r\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\r\n修复下载文件写入方式 #3827 by @huocai250\r\n修复动态加载检查 offset #3828 by @huocai250\r\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\r\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\r\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\r\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\r\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\r\n\r\n桌面端隐藏标题栏时支持拖拽窗口 #3367\r\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\r\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\r\n本地黑名单UID框支持换行符分隔导入多条",
           "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
           "size": 25433314,
           "minOSVersion": "15.0",
           "buildNumber": "12-26"
         },
         {
-          "version": "2.1.0",
-          "buildVersion": "5109",
-          "date": "2026-07-12",
-          "localizedDescription": "支持评论区投票\r\n支持显示话题折叠内容\r\n支持显示动态赞与转发详情\r\n动态支持点击评论按钮直达评论区\r\n专栏支持跨行复制 #2437 by @My-Responsitories\r\n视频字幕支持未登录使用 #2426 by @My-Responsitories\r\n支持导出 vtt、srt 格式字幕 co-by @My-Responsitories\r\n解码格式设置改为多选 #2426 by @My-Responsitories #2444 co-by @Starfallan\r\n其他调整 #2426 by @My-Responsitories\r\n\r\n界面优化\r\n调整默认滑动弹簧系数\r\n安卓硬解优先使用 mediacodec \r\nLinux 构建优化 #2441 by @VillagerTom\r\n\r\n修复桌面端富文本选中编辑\r\n修复 bug\r\n\r\n其他调整",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.0/PiliPlus_ios_2.1.0%2B5109.ipa",
-          "size": 23440601,
-          "minOSVersion": "14.0",
-          "buildNumber": "5109"
+          "version": "2.2.1",
+          "buildVersion": "5655",
+          "date": "2026-11-14",
+          "localizedDescription": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 1",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "minOSVersion": "15.0",
+          "buildNumber": "5655"
         },
         {
-          "version": "2.0.7",
-          "buildVersion": "4946",
-          "date": "2026-05-10",
-          "localizedDescription": "修复 #2002\r\n修复 #2020 by @My-Responsitories\r\n其他调整 #2032 by @My-Responsitories",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.0.7.1/PiliPlus_ios_2.0.7%2B4946.ipa",
-          "size": 23949646,
-          "minOSVersion": "13.0",
-          "buildNumber": "4946"
+          "version": "2.2.0",
+          "buildVersion": "5598",
+          "date": "2026-11-03",
+          "localizedDescription": "更新投屏依赖 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2680#issuecomment-6597938908\r\n修复部分视频评论显示不全 #3458\r\n修复播放课堂视频 #3454 by @ucxn\r\n修复 macOS 关闭系统标题栏后无法拖动 #3453 by @NalCol\r\n修复点赞弹幕跳转未留提前量，导致跳转到弹幕时无法加载 #3459 by @Rim-World\r\nChromeOS(ARC) 上不再主动请求屏幕方向，由系统决定窗口方向 #3406 co-by @selcarpa",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa",
+          "size": 24933082,
+          "minOSVersion": "15.0",
+          "buildNumber": "5598"
         }
       ],
       "appPermissions": {
