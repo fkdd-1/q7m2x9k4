@@ -1,7 +1,7 @@
 {
   "name": "热门应用源",
   "subtitle": "按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 471 个，按更新时间倒序排列。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 475 个，按更新时间倒序排列。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.fkdd1.source",
   "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/icon.png",
   "headerURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/header.png",
@@ -9,10 +9,10 @@
   "tintColor": "#6B4EFF",
   "featuredApps": [
     "com.apex.apexduanju",
-    "com.cupo.x",
-    "com.ephone.app",
-    "app.eroko.reader",
-    "dev.margbug.mydouyin.ios"
+    "site.angelstudio.bookorbit",
+    "io.github.touhougo.chogumi",
+    "com.cuktech.ultra.ios",
+    "com.cupo.x"
   ],
   "apps": [
     {
@@ -54,6 +54,122 @@
       ]
     },
     {
+      "name": "BookOrbit",
+      "bundleIdentifier": "site.angelstudio.bookorbit",
+      "developerName": "weststreetboy",
+      "subtitle": "2.2M · 自建书库的 iOS 壳",
+      "localizedDescription": "BookOrbit 自建书库的 iOS 壳应用：填自己 NAS 上的 BookOrbit 地址全屏使用，支持下拉刷新、手势返回与长期登录态，需自备 BookOrbit 服务。未签名 IPA，需签名后安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/weststreetboy?size=256",
+      "tintColor": "#5B23BC",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/weststreetboy/bookorbit-ios-shell/releases/download/v1.0.4/BookOrbit.ipa",
+          "size": 2276624,
+          "localizedDescription": "未签名 IPA，可直接用 TrollStore（巨魔）安装。首次启动填写 NAS 上的 BookOrbit 地址；连不上会显示具体错误码与排查步骤。",
+          "minOSVersion": "15.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-30",
+          "downloadURL": "https://gh-proxy.com/https://github.com/weststreetboy/bookorbit-ios-shell/releases/download/v1.0.3/BookOrbit.ipa",
+          "size": 2243185,
+          "localizedDescription": "未签名 IPA，可直接用 TrollStore（巨魔）安装。首次启动填写 NAS 上的 BookOrbit 地址。",
+          "minOSVersion": "15.0",
+          "buildVersion": "4",
+          "buildNumber": "4"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-30",
+          "downloadURL": "https://gh-proxy.com/https://github.com/weststreetboy/bookorbit-ios-shell/releases/download/v1.0.2/BookOrbit.ipa",
+          "size": 2222337,
+          "localizedDescription": "未签名 IPA，可直接用 TrollStore（巨魔）安装。首次启动填写 NAS 上的 BookOrbit 地址。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Chogumi",
+      "bundleIdentifier": "io.github.touhougo.chogumi",
+      "developerName": "TouhouGO",
+      "subtitle": "44.6M · Bangumi 第三方",
+      "localizedDescription": "Bangumi（bgm.tv）第三方 iOS 客户端（非官方，需 iOS 26，预发布版）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/TouhouGO?size=256",
+      "tintColor": "#2AAAB5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.3.1/Chogumi-0.3.1-Release-unsigned.ipa",
+          "size": 46766592,
+          "localizedDescription": "### iPad 全屏体验\n\niPad 现在可以横屏或竖屏全屏使用 Chogumi。主导航保留在底部，搜索和撰写按钮仍在右下角。帖子页的回复按钮不再被 iPhone 兼容模式的系统按钮遮挡。感谢 #20 的反馈！\n\n本次沿用 iPhone 的单栏布局。欢迎反馈旋转、分屏或使用键盘时遇到的遮挡问题，请附上设备型号、系统版本和截图。\n\n### 安装与校验\n\n这是 0.3.1 预发布版（构建 20），适用于 iOS 26.0 及以上版本的 iPhone 和 iPadOS 26.0 及以上版本的 iPad。附件为未签名 IPA，需自行签名或通过侧载工具安装。\n\n**SHA-256**\n\n`bdd54a3cacdf4d73eb55f6626d4fa60fef1bf402eb19e1be4b899603a4d33725`\n\n[查看从 0.3.0 到 0.3.1 的全部改动](https://github.com/TouhouGO/Chogumi-iOS/compare/v0.3.0...v0.3.1)",
+          "minOSVersion": "26.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
+          "version": "0.3.0",
+          "date": "2026-12-26",
+          "downloadURL": "https://gh-proxy.com/https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.3.0/Chogumi-0.3.0-Release-unsigned.ipa",
+          "size": 46755814,
+          "localizedDescription": "**0.3.0 重做了 Dollars 公开聊天室。** 从上一个正式版 0.2.7 升级后，你可以连续发消息、沿着引用回看对话，也能直接在聊天室里发图片和语音。\n\n**进入聊天室**　登录并启用社区功能后，在「设置 → 评分与社区」打开「显示 Dollars」，再从侧栏进入。入口默认关闭。首次进入时可选择仅使用 Bangumi 原站，或连接 Re:Dollars 获取更早的消息、引用和贴贴。组件暂时离线时仍可通过原站收发文字。\n\n### 回复与回看\n\n- 连接 Re:Dollars 后，向右滑动消息即可回复。点引用跳到原文，连续查看多层引用后，点「回到刚才」可逐层返回之前读到的位置。\n- 长按头像即可插入 @昵称。点悬浮的「@」可逐条查看未读提及，点「回到最新」可返回对话末尾。\n- 可以收藏消息，在已加载的记录里搜索文字，或按「提及我」「收藏」「媒体」筛选。引用和搜索摘要会隐藏标记为剧透的文字。\n- 长按贴贴可查看回应名单。提醒可选「全部消息」「回复与提及」或「静音」，屏蔽用户只在聊天室内生效。\n\n### 文字、图片与语音\n\n- 文字可以连续发送，离开后再回来仍能查看发送进度。上一条消息的回执不会清掉新草稿，发送结果不明时可以先核对，避免重复发言。\n- 点「+」就地选择图片或标记文字剧透。输入框为空时，点右侧麦克风录音，录完可以先试听。有文字或附件时，右侧按钮切换为发送。\n- 在",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.2.11",
+          "date": "2026-12-26",
+          "downloadURL": "https://gh-proxy.com/https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.2.11/Chogumi-0.2.11-Release-unsigned.ipa",
+          "size": 46755832,
+          "localizedDescription": "### Dollars 聊天室\n\n修复顶部导航栏的实色背景遮住消息的问题。向上滚动时，消息会和私信会话一样，在导航栏后方逐渐模糊淡出。\n\n### 安装与校验\n\n这是 0.2.11 预发布版（构建 18），适用于 iOS 26.0 及以上版本的 iPhone。附件为未签名 IPA，需自行签名或通过侧载工具安装。\n\n**SHA-256**\n\n`32e11ea615a79411855f8850a7bbdccead4ac69d51c293a9623fbc134ff351ba`\n\n[查看从 0.2.10 到 0.2.11 的全部改动](https://github.com/TouhouGO/Chogumi-iOS/compare/v0.2.10...v0.2.11)",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "CUKTECH 10 Ultra",
+      "bundleIdentifier": "com.cuktech.ultra.ios",
+      "developerName": "minhnh10x",
+      "subtitle": "4.1M · 酷态科10号充电器蓝牙控制",
+      "localizedDescription": "酷态科 10 号 Ultra 充电器（国行 AD1204U）的第三方蓝牙控制应用：实时总功率与四口电压电流功率、功率曲线、功率分配模式，首次需扫码登录小米账号取蓝牙令牌、之后离线直连。未签名 IPA，需签名后安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/minhnh10x?size=256",
+      "tintColor": "#B8A82C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.6.1",
+          "date": "2027-01-02",
+          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.6.0...v2.6.1",
+          "downloadURL": "https://gh-proxy.com/https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.6.1/Cuktech10Ultra.ipa",
+          "size": 4267914,
+          "minOSVersion": "16.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2027-01-02",
+          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.5.0...v2.6.0",
+          "downloadURL": "https://gh-proxy.com/https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.6.0/Cuktech10Ultra.ipa",
+          "size": 4263137,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2027-01-01",
+          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.4.0...v2.5.0",
+          "downloadURL": "https://gh-proxy.com/https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.5.0/Cuktech10Ultra.ipa",
+          "size": 4251590,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
@@ -67,11 +183,27 @@
           "version": "1.0.42",
           "buildVersion": "01-02",
           "date": "2027-01-02",
-          "localizedDescription": "CupO-X v1.0.42\n本次更新\n- 五端跨平台 TVBox JAR 源智能兼容提取：\n  - 导入含 csp_*（type: 3）的 TVBox 订阅时，自动从 ext（直接 URL、$$$ 拼接、内联 JSON 及在线有界并发拉取的远程 .json/.txt 配置）提取有效网盘目录站与苹果 CMS 站，原地转为全平台原生站源，并过滤图片/脚本/网盘分享页/鉴权及私有地址、按域名与接口自动去重。\n  - 新增纯 Dart 原生 AppYsV2（api.php/app、xgapp.php/v1~v3、v1.vod）与 XBPQ 规则引擎，无需 Android 运行时即可在 macOS / Windows / iOS / Android / Android TV 五端直接浏览、搜索与播放。\n  - 导入/切仓/扫码推送命中 JAR 源完成兼容处理时，统一以短暂轻提示「检测到 JAR 源，已做兼容处理」反馈，不弹窗打断；全闭源不可提取线路继续安全兜底并保留原有片源列表。\n- TV 遥控器切站与订阅显示优化：\n  - 设置页「已导入站源」列表升级为整卡可聚焦交互，TV 遥控器方向键定位后按 OK 即可直接切换站源。\n  - 自动将 Punycode（xn--）中文域名还原为可读中文显示，并在「切换当前片源」弹窗展示当前订阅来源，方便快速辨识当前片源仓库。\n平台产物（SHA-256 ",
+          "localizedDescription": "## CupO-X v1.0.42\n\n### 本次更新\n- **五端跨平台 TVBox JAR 源智能兼容提取**：\n  - 导入含 `csp_*`（`type: 3`）的 TVBox 订阅时，自动从 `ext`（直接 URL、`$$$` 拼接、内联 JSON 及在线有界并发拉取的远程 `.json`/`.txt` 配置）提取有效网盘目录站与苹果 CMS 站，原地转为全平台原生站源，并过滤图片/脚本/网盘分享页/鉴权及私有地址、按域名与接口自动去重。\n  - 新增纯 Dart 原生 `AppYsV2`（`api.php/app`、`xgapp.php/v1~v3`、`v1.vod`）与 `XBPQ` 规则引擎，无需 Android 运行时即可在 macOS / Windows / iOS / Android / Android TV 五端直接浏览、搜索与播放。\n  - 导入/切仓/扫码推送命中 JAR 源完成兼容处理时，统一以短暂轻提示「检测到 JAR 源，已做兼容处理」反馈，不弹窗打断；全闭源不可提取线路继续安全兜底并保留原有片源列表。\n- **TV 遥控器切站与订阅显示优化**：\n  - 设置页「已导入站源」列表升级为整卡可聚焦交互，TV 遥控器方向键定位后按 OK 即可直接切换站源。\n  - 自动将 Punycode（`xn--`）中文域名还原为可读中文显示，并在「切换当前片",
           "downloadURL": "https://gh-proxy.com/https://github.com/kbykb/CupO-X/releases/download/v1.0.42/CupO-X-v1.0.42-ios-unsigned.ipa",
           "size": 17198680,
           "minOSVersion": "15.0",
           "buildNumber": "01-02"
+        },
+        {
+          "version": "1.0.41",
+          "date": "2026-12-31",
+          "localizedDescription": "## 本版更新（v1.0.41+42）\n\n- **TV 列表平滑滚动与醒目焦点**：统一焦点遍历平滑滚动策略，首页、片库与详情页方向键逐行顺滑移动不跳页、不漏行，海报卡焦点外发光高亮框一眼清晰可见。\n- **播放页全键遥控器直达**：点播播控栏支持方向键从左下角顺畅走遍右下角全部按钮（线路、倍速、杜比校色、音轨/字幕、自适应、选集），按上键直达顶栏返回与右上角画质/线路按钮（不再误关播控栏）且按 OK 直接弹出切换面板。\n- **选集面板自动定位当前集**：打开播放页「选集」面板时自动滚动至当前播放集数并直接获焦高亮，支持长剧集与长标题双模式。\n- **低内存 TV 代理保护与性能优化**：恢复低内存 Android TV 代理内存/并发上限保护，封堵 DoH 与定时器连接泄漏，优化高频存储路径缓存。\n- **架构全面瘦身（3 波重构）**：统一夸克/UC 云盘底座、网盘元数据与网络接口，拆分 `PlayerPage` / `LocalStreamProxy` / `SearchPage` / `SettingsPage` / `CatVodJsEngine` 核心子模块，大幅降低单文件复杂度。\n\n**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.40...v1.0.41",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kbykb/CupO-X/releases/download/v1.0.41/CupO-X-v1.0.41-ios-unsigned.ipa",
+          "size": 17157326,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.40",
+          "date": "2026-12-31",
+          "localizedDescription": "## 本版更新（v1.0.40+41）\n\n- **网盘合集按季过滤**：展开夸克 / UC / 百度 / 115 分享合集后，自动识别详情页标题与目录/文件中的单季标记（如 `第五季`、`S05`、`Season 5`），过滤混入的其他季度并保留无季标兜底。\n- **多清晰度按画质分组**：同一集存在多版本时自动拆分为独立画质线路（`4K 2160P` / `1080P` / `720P` / `480P` / `MP4` / `MKV` / `原画`），单版本分享保持原样。\n- **边界与续播加固**：\n  - 优先按文件名解析集号，跳过父目录区间名（如 `S05E01-E08`、`EP01-24`、`全24集`）并避免 `WALL-E.2008` 等连字符片名误提集号；\n  - 区分综艺上下期/加更/衍生分部，保留同画质档内多音轨（国/粤语等）与 DV/HDR/SDR 多版本，重复来源去重优先保留带外挂字幕版本；\n  - 多线路续播定位优先锁定原 `routeIndex`，仅在原线路不匹配时跨线路回退。\n\n感谢 @pydsl43 贡献社区 PR #13！\n\n**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.39...v1.0.40",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kbykb/CupO-X/releases/download/v1.0.40/CupO-X-v1.0.40-ios-unsigned.ipa",
+          "size": 17160326,
+          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -80,39 +212,79 @@
       }
     },
     {
+      "name": "Emberline",
+      "bundleIdentifier": "com.portcaligo.emberline.native",
+      "developerName": "1446525",
+      "subtitle": "91.2M · 原创开放世界犯罪游戏",
+      "localizedDescription": "原创开放世界犯罪游戏 Emberline 的 iPhone 版：虚构海港城市、原创剧情车辆地图与素材，不含 GTA 素材；原生重制版仍在开发中。未签名 IPA，需签名后安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/1446525?size=256",
+      "tintColor": "#B6AF2F",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.8.0",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/1446525/emberline/releases/download/v0.8.0/Emberline-native-unsigned.ipa",
+          "size": 95615303,
+          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `314be810034ec6fd9399278c7e210c2d0f9b8290`, produced by the `iOS Native` workflow (device IPA job).\n\nThis is the native rebuild (milestone 2): fixed 190-building city, 36 vehicles, 16 character models, 6 weapons, HDR renderer, PS5 touch controls.\n\n**This IPA is not code-signed.** It does not install on an iPhone as-is. Re-sign it with your own Apple developer certificate and provisioning profile first — see `docs/SIGNING.md`.\n\n- `Emberline-native-unsigned.ipa` — unsigned device build (arm64, iOS 17+)\n- `Embe",
+          "minOSVersion": "17.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
+          "version": "0.7.3",
+          "date": "2027-01-01",
+          "downloadURL": "https://gh-proxy.com/https://github.com/1446525/emberline/releases/download/v0.7.3/Emberline-native-unsigned.ipa",
+          "size": 94752881,
+          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `aba8b7b0ec316202825d37848f74e6991b92165f`.\n\nFixes since v0.7.2:\n- Presented frames are now copied to the drawable on the presentation queue and only once their GPU render has completed, so a real frame is never stuck behind an off-screen render (the v0.7.2 queue ordering that made frame generation feel slower).\n- Interpolated frames get at most one display tick of grace after their real frame is ready; if RIFE is not finished by then the real frame is shown immediately, so frame generation cannot lower the ",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.7.2",
+          "date": "2027-01-01",
+          "downloadURL": "https://gh-proxy.com/https://github.com/1446525/emberline/releases/download/v0.7.2/Emberline-native-unsigned.ipa",
+          "size": 94751716,
+          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `30573e200fe4a77f2a86f6e2732fdc4590393948`.\n\nFixes since v0.7.1:\n- Frame generation now renders ahead: the renderer keeps two off-screen output frames and the GPU renders the next frame while earlier frames are being presented, so turning frame generation on no longer lowers the frame rate.\n- Frames present strictly in order with per-frame interpolation tokens: an interpolated frame is shown only just before its own real frame; stale or late interpolated frames are dropped instead of shown out of order, remo",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "ePhone",
       "bundleIdentifier": "com.ephone.app",
       "developerName": "ePhone",
-      "subtitle": "85.1M · Run virtual phones on you…",
+      "subtitle": "88.3M · Run virtual phones on you…",
       "localizedDescription": "ePhone runs virtual phones on your iPhone or iPad. Choose from 16 phones, including iPhone OS 3.1.3 on a virtual iPhone 3G, Android, Linux, Windows Phone, and more; requires iOS 15.0 or later.",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ePhone/icon.webp",
       "tintColor": "#8CBD22",
       "category": "utilities",
       "versions": [
         {
-          "version": "2.2.15",
+          "version": "2.2.18",
           "date": "2027-01-02",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ePhone-ios/ePhone/releases/download/v2.2.15-build.82/ePhone-2.2.15-adhoc.ipa",
-          "size": 89284335,
-          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.15, build 82.\n\n- **File:** `ePhone-2.2.15-adhoc.ipa` (89,284,335 bytes)\n- **SHA-256:** `cafc55bd0e38ace50e398b505e69ed13ae4b63a46886d820ca6961d4542220bb`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.15\n\nVersion 2.2.15 makes downloads continue through short network drops and busy server moments, and r",
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.18, build 85.\n\n- **File:** `ePhone-2.2.18-adhoc.ipa` (92,584,632 bytes)\n- **SHA-256:** `591611a03494061f4ba34d9a42c2b3a2ab30852d2cc3704e4953998bfdf8731e`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.18\n\nePhone 2.2.18 brings Discord Rich Presence. You can show your virtual phone on your Discord profil",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ePhone-ios/ePhone/releases/download/v2.2.18-build.85/ePhone-2.2.18-adhoc.ipa",
+          "size": 92584632,
           "minOSVersion": "15.0",
           "buildVersion": "01-02",
           "buildNumber": "01-02"
         },
         {
-          "version": "2.2.14",
+          "version": "2.2.17",
+          "buildVersion": "84",
           "date": "2027-01-02",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ePhone-ios/ePhone/releases/download/v2.2.14-build.81/ePhone-2.2.14-adhoc.ipa",
-          "size": 89280758,
-          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.14, build 81.\n\n- **File:** `ePhone-2.2.14-adhoc.ipa` (89,280,758 bytes)\n- **SHA-256:** `96c9fc3983c216d729faf1457e819b5f0e879b4456af9e0f6a2bf1724eb5adba`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.14\n\nVersion 2.2.14 starts every GSI phone (ColorOS 16, HyperOS, One UI, OxygenOS, HiOS, XOS and Xperia",
-          "minOSVersion": "15.0"
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.17, build 84.\n\n- **File:** `ePhone-2.2.17-adhoc.ipa` (89,309,049 bytes)\n- **SHA-256:** `094cf9bbfb5540765ca26014fb4e3d2769c0d84b8e9574a8e737f9972bb3f05c`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.17\n\nVersion 2.2.17 adds an error log to Settings so errors are easy to find and share.\n\n- **Error log.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ePhone-ios/ePhone/releases/download/v2.2.17-build.84/ePhone-2.2.17-adhoc.ipa",
+          "size": 89309049,
+          "minOSVersion": "15.0",
+          "buildNumber": "84"
         },
         {
-          "version": "2.2.13",
+          "version": "2.2.16",
           "date": "2027-01-02",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ePhone-ios/ePhone/releases/download/v2.2.13-build.80/ePhone-2.2.13-adhoc.ipa",
-          "size": 89265157,
-          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.13, build 80.\n\n- **File:** `ePhone-2.2.13-adhoc.ipa` (89,265,157 bytes)\n- **SHA-256:** `99e79d11b9397336aba7983a61ab9ac0dbc341b0a6fe992f68ff59a70b5493a9`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.13\n\nVersion 2.2.13 caps QEMU's translation cache to free memory for large GSI boots such as ColorOS 16",
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.16, build 83.\n\n- **File:** `ePhone-2.2.16-adhoc.ipa` (89,289,092 bytes)\n- **SHA-256:** `d023414bdeddea6280a3e8bd2d424f5776234eb9f72cb9dc4611919bd273b168`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.16\n\nVersion 2.2.16 fixes the remaining setup, download, memory and crash risks found in a full check o",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ePhone-ios/ePhone/releases/download/v2.2.16-build.83/ePhone-2.2.16-adhoc.ipa",
+          "size": 89289092,
           "minOSVersion": "15.0"
         }
       ],
@@ -129,21 +301,29 @@
       "name": "Eroko",
       "bundleIdentifier": "app.eroko.reader",
       "developerName": "RickyUKI",
-      "subtitle": "21.9M · 成人多站点客户端",
+      "subtitle": "22.0M · 成人多站点客户端",
       "localizedDescription": "原生多站点成人内容客户端，在同一书库里读漫画、看视频、听音声。仅限成年人，含露骨内容警告与应用锁。未签名 IPA，需签名后安装。",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/RickyUKI/Eroko/main/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "tintColor": "#CF8E39",
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.12.6",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/RickyUKI/Eroko/releases/download/v0.12.6/Eroko-0.12.6.ipa",
+          "size": 23030392,
+          "localizedDescription": "## 中文\n\n### 新功能\n- 在「我的 → 站点管理」批量更新插件，或从站点右上角的「更多」菜单单独更新。两个入口同步显示可用版本和安装进度。\n- 可在站点设置中恢复内置插件，确认前会显示当前版本和将要恢复的版本。\n\n### 改进\n- 升级 App 时，内置插件和官方在线插件按相同规则比较版本。保留较新的在线版本、个人安装的插件和本地修改。\n- 查看 Telegram 订阅图片时先显示已有预览，减少等待清晰图的时间。视频启动时保留封面，直到首帧出现。\n- 发现页、站点栏目和搜索结果刷新成功后统一提示「已刷新」。部分站点刷新失败时仍会单独提醒。\n\n### 修复\n- 修复部分 Telegram 图片加载后仍需等待或再次点按才能打开的问题。\n\n## English\n\n### New\n- Update multiple plugins in Site Management or update one from the site’s More menu. Both views show the same available versions and installation progress.\n- Restore a bundled plugin in site settings. Review the current and bundled versions before confir",
+          "minOSVersion": "17.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
           "version": "0.12.5",
           "date": "2027-01-02",
           "downloadURL": "https://gh-proxy.com/https://github.com/RickyUKI/Eroko/releases/download/v0.12.5/Eroko-0.12.5.ipa",
           "size": 22995524,
           "localizedDescription": "## 中文\n\n### 新功能\n- 发现页新增“标准”和“紧凑”两种布局。标准布局默认每行显示三张竖图，紧凑布局在较宽的手机上可显示四张。\n- 在“我的订阅”中点开 Telegram 频道或讨论群，确认后可按图片或视频筛选共享媒体，向前翻看历史消息，并将允许保存的大图和视频存入系统相册。\n\n### 改进\n- 订阅页分为“更新”和“我的订阅”，可集中查看各站动态，也可按站点管理和搜索订阅。\n- 检查订阅时会显示进度，切换到“更新”或“我的订阅”后仍能点按“取消”。\n- 查看大图和播放原生视频时，可边捏合边移动画面，放大后单指拖动，双击还原。\n\n### 修复\n- 修复部分 Telegram 图集只能看到一张图片、点开后停留在缩略图或视频无法播放的问题。\n- 修复 Telegram 视频在 iPhone 上点全屏后仍停留在竖屏的问题。画面未放大时，可直接在视频上横滑调整进度。\n- 重复添加同一订阅时，保留已有备注、通知设置和检查进度。\n\n### 插件更新\n- X 0.0.35 支持按用户名或昵称查找已关注账号，可从关注列表或账号帖子页直接订阅。登录后刷新已有订阅即可看到可访问的转帖及原作者。\n\n### 注意事项\n- 允许 Eroko 使用本机登录的 Telegram 账号读取消息时，Telegram 可能会将这些消息标为已读。\n\n## English\n\n### New\n- Discover",
-          "minOSVersion": "17.0",
-          "buildVersion": "01-02",
-          "buildNumber": "01-02"
+          "minOSVersion": "17.0"
         },
         {
           "version": "0.12.4",
@@ -151,17 +331,153 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/RickyUKI/Eroko/releases/download/v0.12.4/Eroko-0.12.4.ipa",
           "size": 22732060,
           "localizedDescription": "## 中文\n\n### 改进\n- “我的”和应用设置改用系统分组布局，浅色与深色模式分别调整了图标和背景，弹出菜单也更容易辨认。\n- 外观设置可以直接预览强调色，普通操作和删除操作的配色更清晰。\n- 站点验证窗口为网页留出更多空间，加载较慢时会显示提示，验证通过后自动返回。\n\n### 修复\n- 修复部分站点的设置页末尾出现空白行的问题。\n- 修复切换强调色后无法重新选择“跟随系统”的问题。\n\n### 注意事项\n- 本版需要 iOS 18 或 iPadOS 18 及以上版本。仍在使用 iOS 17 或 iPadOS 17 的用户请保留 0.12.3。\n- 本版移除了独立的 Mac 构建目标。需要在 Mac 上编译桌面版的用户请使用 v0.12.3 的源码。\n\n## English\n\n### Improvements\n- Profile and app settings now use grouped system lists. Icons, backgrounds and pop-up menus are easier to read in both light and dark mode.\n- Appearance settings now preview accent colors. Destructive actions are easier to distinguish fro",
-          "minOSVersion": "17.0",
-          "buildVersion": "01-01",
-          "buildNumber": "01-01"
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Freeside",
+      "bundleIdentifier": "com.freeside.app",
+      "developerName": "enzoreael",
+      "subtitle": "8.2M · 本机签名装 IPA 工具",
+      "localizedDescription": "iOS 27 本机签名安装工具，基于 lara-f2 内核读写：用自己的 Apple ID 建证书签名装 IPA，装前可改名、改包名、换图标、注入插件；实验性工具，系统范围 27.0.1–27.2.1。未签名 IPA，需签名后安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/enzoreael?size=256",
+      "tintColor": "#BF254C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "01-02",
+          "date": "2027-01-02",
+          "localizedDescription": "Freeside 1.0.2 is out 🎉\n\n- One Freeside profile signs every app by default, with automatic profile refresh after a new certificate\n- Clear certificate warning if another sideloader uses a different certificate\n- Library icons stay after updates and restarts\n- Clearer profile and certificate error messages\n- Invalid or non-IPA downloads now show a clear file error instead of blaming the certificate",
+          "downloadURL": "https://gh-proxy.com/https://github.com/enzoreael/freeside/releases/download/v1.0.2/Freeside.ipa",
+          "size": 8600553,
+          "minOSVersion": "26.0",
+          "buildNumber": "01-02"
         },
         {
-          "version": "0.12.3",
+          "version": "1.0.1",
           "date": "2027-01-01",
-          "downloadURL": "https://gh-proxy.com/https://github.com/RickyUKI/Eroko/releases/download/v0.12.3/Eroko-0.12.3.ipa",
-          "size": 22701098,
-          "localizedDescription": "## 中文\n\n### 新功能\n- 漫画支持搜索章节，长条模式放大后可以继续滚动，轻点画面中部即可显示工具栏。\n- 小说滚动阅读支持跨行选择、复制和添加标注。朗读和自动滚动时可直接暂停或停止。\n- 酒馆可以在会话里直接发送消息、查看逐步生成的回复，随时停止生成。回复保存失败时可重试保存，无需重新发送。\n- Telegram 同一条消息的多个附件可以左右滑动切换，图片支持双指缩放和双击放大。\n\n### 改进\n- 发现页的作品卡片支持长按收藏、分类和屏蔽。历史记录的列表与网格都能进入详情，也可直接继续阅读或播放。\n- 聚合搜索切换分类时保留关键词，站点筛选支持全选和反选。\n- 短视频切换时画面跟随手势，音声字幕随播放高亮，点击同一音轨的字幕可跳转并保留字幕页。\n- 优化大屏和折叠屏上的阅读、播放与控制区布局，改善深色模式对比度、旁白提示和外接键盘操作。\n- 减少浏览、下载和录制时的重复读写，改善已有下载和备份的处理。\n\n### 修复\n- 修复连续阅读图集时滑到底进度未满、继续翻页空跳和回弹后页码回退的问题。\n- 修复小说显示或隐藏工具栏时正文跳动，以及部分播放器控件在窄屏下重叠的问题。\n- 修复部分站点登录失败后账号名被清空，以及备份恢复失败后需要重新打开密码窗口的问题。\n\n### 插件更新\n- 91 视频 0.0.31 减少查看详情、评论和开始播放时的重复请求。\n- Fansly 0.",
-          "minOSVersion": "17.0"
+          "localizedDescription": "Happy New Year! 🎉\n\nFreeside 1.0.1 fixes and improvements:\n- Create, import and export signing certificates with optional Apple ID profiles\n- Reliable installs with the free-profile limit, long-running sessions and restarted daemons\n- Install apps without creating a profile for every app, even after iOS restarts its signature daemon\n- Update current one / Install a second one when changing a Bundle ID\n- Accurate profile App ID guidance with a one-tap Update and Bundle ID match\n- Install progress, library persistence and update reminder fixes",
+          "downloadURL": "https://gh-proxy.com/https://github.com/enzoreael/freeside/releases/download/v1.0.1/Freeside.ipa",
+          "size": 8581316,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2027-01-01",
+          "localizedDescription": "# Freeside v1.0.0\n\nOn-device IPA signer and installer for iOS 27, powered by lara-f2.\n\n## Download\n\n**Freeside.ipa** — unsigned release. Sign it with your own Apple Development identity before installing.\n\n## What's new\n\n- Redesigned interface with plain-language errors and one-tap Device Access flow\n- App files browser, Clear cache, and Clear all data\n- Optional Apple ID sign-in to create provisioning profiles\n- Pairing on the iPhone, tweak library, starter sources, Update all, remembered install options and undo\n- Data-preserving updates across signing identities\n- Per-boot Device Access, Re",
+          "downloadURL": "https://gh-proxy.com/https://github.com/enzoreael/freeside/releases/download/v1.0.0/Freeside.ipa",
+          "size": 8436344,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Jasmine",
+      "bundleIdentifier": "opensource.jasmine",
+      "developerName": "ComicSparks",
+      "subtitle": "32.6M · JM 漫画全平台客户端",
+      "localizedDescription": "Jasmine 是 JM 漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/ComicSparks/jasmine/master/images/ic.png",
+      "tintColor": "#A1B530",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.4",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/jasmine/releases/download/v1.8.4/jasmine-v1.8.4-nosign.ipa",
+          "size": 34212627,
+          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n分流都不行可以试试 手动输入分流 www.cdnhth.net  本不支持中日韩地区使用\r\n\r\n禁止商用大模型参考仓库\r\nManga Light Colorizer，sharky172/manga-light-colorizer，CC BY-NC-SA 4.0\r\nNLLB-200 distilled 600M，Xenova/nllb-200-distilled-600M，CC-BY-NC-4.0\r\nl\r\n\r\nMany new features have been added; please find them in Settings. / 追加了诸多新特性，需要从设置中找到。 / 多くの新機能を追加しました。設定から見つけてください。 / 많은 신규 기능이 추가되었습니다. 설정에서 찾아주세요. / Se han añadido muchas funciones nuevas; búscalas en Ajustes. / De nombreuses nouvelles f",
+          "minOSVersion": "13.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
+          "version": "1.8.3",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/jasmine/releases/download/v1.8.3/jasmine-v1.8.3-nosign.ipa",
+          "size": 34209061,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.8.2",
+          "date": "2026-12-15",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/jasmine/releases/download/v1.8.2/jasmine-v1.8.2-nosign.ipa",
+          "size": 18103532,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "Jellume",
+      "bundleIdentifier": "app.altriayu.jellume",
+      "developerName": "Altria",
+      "subtitle": "29.1M · Jellyfin 和 Emby 媒体库客…",
+      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "tintColor": "#30BA34",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.38.0",
+          "date": "2027-01-02",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altr",
+          "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.38.0%2B179-g1f70840be093/Jellume-1.38.0-ios-unsigned.ipa",
+          "size": 30552907,
+          "minOSVersion": "15.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
+      ]
+    },
+    {
+      "name": "LumaStand",
+      "bundleIdentifier": "com.verozguf.lumastand",
+      "developerName": "Verozguf",
+      "subtitle": "1.5M · 动画待机时钟屏",
+      "localizedDescription": "全屏动画待机屏：极光、翻页时钟、星空、复古终端四套主题左右滑切换，夜间红色模式、亮度调暗、番茄钟、防烧屏微移，打开时屏幕不熄。未签名 IPA，需签名后安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/Verozguf?size=256",
+      "tintColor": "#BD28B3",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "01-02",
+          "date": "2027-01-02",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Verozguf/LumaStand/releases/download/latest/LumaStand.ipa",
+          "size": 1575601,
+          "minOSVersion": "17.0",
+          "buildNumber": "01-02"
+        }
+      ]
+    },
+    {
+      "name": "Mindustry",
+      "bundleIdentifier": "io.anuke.mindustry",
+      "developerName": "altRoot304",
+      "subtitle": "99.9M · 自动化塔防即时战略游戏",
+      "localizedDescription": "开源自动化塔防即时战略游戏 Mindustry 的第三方 iOS 构建（非官方发行）：支持 Java 模组（需 JIT 的模组可能闪退），包体约 100MB。未签名 IPA，需签名后安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/altRoot304?size=256",
+      "tintColor": "#D1D632",
+      "category": "games",
+      "versions": [
+        {
+          "version": "160.9",
+          "date": "2027-01-02",
+          "localizedDescription": "Unsigned modded IPA + LiveContainer/AltStore source JSON (apps.json).",
+          "downloadURL": "https://gh-proxy.com/https://github.com/altRoot304/mindustry-ios/releases/download/latest-ipa-mods/Mindustry-iOS-160.9-mods.ipa",
+          "size": 104788693,
+          "minOSVersion": "15.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
         }
       ]
     },
@@ -169,62 +485,184 @@
       "name": "MyDouyin",
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "developerName": "margbug01",
-      "subtitle": "22.4M · 抖音内容浏览",
-      "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/margbug01",
+      "subtitle": "22.4M · 开源原生十合一视频、直播、…",
+      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
       "tintColor": "#C027D7",
       "category": "entertainment",
       "versions": [
         {
           "version": "0.4.27",
-          "buildVersion": "01-02",
           "date": "2027-01-02",
-          "localizedDescription": "> [!TIP]\n> 选包速查：Android 手机 / 平板 / TV 不确定位数请直接下载 mydouyin-tv-0.4.27-universal.apk（Android 6.0+）；确认架构可选更小的 arm64-v8a（64 位）或 armeabi-v7a（32 位）；Android 5.0 / 5.1 老电视选 api22；iOS 侧载选 mydouyin-ios-0.4.27-unsigned.ipa。\n> 找 macOS / Windows / Linux 桌面端？点此前往桌面端最新版 · 官网全平台加速下载\n\n- 双端「我的」个人中心体系、红果个人中心与 iOS 离线下载归组管理（Android & iOS） 手机底栏「我的」现自动跟随当前浏览平台切换，iOS（含 iPad 侧栏） 同步从零补齐全新「我的」底栏入口（#2009）；抖音「我的」支持点击获赞弹层、关注与粉丝列表（关注中正在直播的主播自动置顶标红直达直播间）并新增「观看历史」（#1986）；新增 红果短剧「我的」个人中心，补齐历史 / 收藏 / 追更 / 预约 / 出品方五大分栏、看完筛选、列表搜索与多选删历史（#1987）。iOS 离线下载 支持按剧归组、跳过失败集本地连播与多选批量删除/取消/重试/导出（感谢 @dowevip，PR #2000）。\n- 抖音双端全方位补齐：评论点赞、连麦主播跳转、相",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.27-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.0 / 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.27-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **双端「我的」个人中心体系、红果个人中心与 iOS 离线下载归组管理（Android & iOS）** 手机底栏「我的」现自动跟随当前浏览平台切换，**iOS（含 iPad 侧栏）** 同步从零补齐全新「我的」底栏入口（#2009）；抖音「我的」支持点击获赞弹层、关注与粉丝列表（关注中正在直播的主播自动置顶标红直达直播间）并新增「观看历史」（#1986）；新增 **红果短剧「我的」个人中心**，补齐历史 / 收藏 / 追",
           "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.27/mydouyin-ios-0.4.27-unsigned.ipa",
           "size": 23492164,
+          "minOSVersion": "17.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
+          "version": "0.4.26",
+          "date": "2026-12-31",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.26-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.26-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android TV 远距离大字模式、遥控器网页登录、红果预约提醒与抖音合集（Android TV）** TV「设置 → 通用与播放 → 外观」新增「观看距离（标准 / 远距离）」与独立「界面字号（100% / 125% / 150%）」，1080p 海报网格自动 6 列转 4 列并支持两行/聚焦展三行片名，完全不影响视频画幅与字幕/弹幕字号（#1941）；网页登录、平台验证与漫源登录窗口统一支持遥控器按返回切到底部「关闭 / 完",
+          "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa",
+          "size": 23202543,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.25",
+          "date": "2026-12-31",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.25-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.25-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音「我的」主页、「同城」、同音乐作品、保存命名模板与听抖音省电（Android & iOS）** Android 新增抖音 / TikTok「我的」个人主页，支持编辑个人资料与作品隐私权限（#1702）；新增抖音「同城」频道，支持 IP 定位与手动切换城市（#1860）；短视频补齐精确到秒的发布时间与 IP 属地（#1865），修复搜索页视频弹幕与顶栏重叠（#1864）；右下角音乐新增「查看同音乐作品」并支持连续上下滑刷看（#1",
+          "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.25/mydouyin-ios-0.4.25-unsigned.ipa",
+          "size": 23171093,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/3.webp"
+      ]
+    },
+    {
+      "name": "Pikapika",
+      "bundleIdentifier": "opensource.pikapika",
+      "developerName": "ComicSparks",
+      "subtitle": "31.4M · 哔咔漫画全平台客户端",
+      "localizedDescription": "pikapika 是哔咔漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、分类、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
+      "tintColor": "#2C8AC8",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.34",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/pikapika/releases/download/v1.8.34/pikapika-v1.8.34-ios_nosign-flutter_3.38.4.ipa",
+          "size": 32933609,
+          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n禁止商用大模型参考仓库\r\nManga Light Colorizer，sharky172/manga-light-colorizer，CC BY-NC-SA 4.0\r\nNLLB-200 distilled 600M，Xenova/nllb-200-distilled-600M，CC-BY-NC-4.0\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author a",
+          "minOSVersion": "13.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
+          "version": "1.8.33",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/pikapika/releases/download/v1.8.33/pikapika-v1.8.33-ios_nosign-flutter_3.38.4.ipa",
+          "size": 32928676,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.8.32",
+          "date": "2026-12-19",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
+          "size": 22241531,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/categories_screen.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/comic_list.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/download_list_screen.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/reader.webp"
+      ]
+    },
+    {
+      "name": "PocketCraft",
+      "bundleIdentifier": "com.pocketcraft.launcher",
+      "developerName": "sss2443",
+      "subtitle": "151.1M · MC 启动器实验版",
+      "localizedDescription": "从零写的 iOS Minecraft 启动器：实例库、版本解析、依赖下载与启动参数拼装都已完成；但 iOS 版 Java 运行时与图形层还没做完，现在还进不了游戏画面，先当实验版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/sss2443?size=256",
+      "tintColor": "#CA8B25",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.3.23",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/sss2443/PocketCraft/releases/download/v1.3.23/PocketCraft.ipa",
+          "size": 158443475,
+          "localizedDescription": "PocketCraft 未签名 IPA（arm64，iOS 15.0+）\n\n- 内置 Java 运行时：**8 / 17 / 21 / 25 四套**，每套都有 `lib/server/libjvm.dylib`\n- 首次启动把 `Documents/PocketCraft/runtimes` 以**符号链接**指向包内，不重复占空间\n- 下载页：光影 / 资源包 / 模组 / 数据包（Modrinth 接口）\n- 地图：填 zip 直链导入到 `saves/`（Modrinth 无地图分类，不做假目录）\n- 联机：EasyTier 自定义 ABI 接入页\n- 图标：`Tools/make_icon.py` 按 16x16 像素图案直接写 PNG，不走生图模型\n\n图形层尚未接入，能识别运行时但看不到游戏画面。",
           "minOSVersion": "15.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
+          "version": "1.3.22",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/sss2443/PocketCraft/releases/download/v1.3.22/PocketCraft.ipa",
+          "size": 158443475,
+          "localizedDescription": "PocketCraft 未签名 IPA（arm64，iOS 15.0+）\n\n- 内置 Java 运行时：**8 / 17 / 21 / 25 四套**，每套都有 `lib/server/libjvm.dylib`\n- 首次启动把 `Documents/PocketCraft/runtimes` 以**符号链接**指向包内，不重复占空间\n- 下载页：光影 / 资源包 / 模组 / 数据包（Modrinth 接口）\n- 地图：填 zip 直链导入到 `saves/`（Modrinth 无地图分类，不做假目录）\n- 联机：EasyTier 自定义 ABI 接入页\n- 图标：`Tools/make_icon.py` 按 16x16 像素图案直接写 PNG，不走生图模型\n\n图形层尚未接入，能识别运行时但看不到游戏画面。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.2.21",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/sss2443/PocketCraft/releases/download/v1.2.21/PocketCraft.ipa",
+          "size": 158426742,
+          "localizedDescription": "PocketCraft 未签名 IPA（arm64，iOS 15.0+）\n\n- 内置 Java 运行时：**8 / 17 / 21 / 25 四套**（来自 Pojav 系构建产物，每套都有 lib/server/libjvm.dylib）\n- 首次启动把 Documents/PocketCraft/runtimes 以**符号链接**指向包内，不重复占空间\n- 下载页：光影 / 资源包 / 模组 / 数据包（Modrinth 接口）\n- 地图：填 zip 直链导入到 saves/（Modrinth 无地图分类，不做假目录）\n- 联机：EasyTier 自定义 ABI 接入页\n\n图形层尚未接入，能识别运行时但看不到游戏画面。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Polaris",
+      "bundleIdentifier": "app.polaris.ios",
+      "developerName": "capbeard",
+      "subtitle": "2.0M · Open-source app & sideload…",
+      "localizedDescription": "Search curated open-source apps, custom AltSource/TeleStore feeds, and GitHub Releases, then hand off to LCSign, Feather, SideStore, AltStore, or TrollStore. Update tracking stays local; no account or backend is required.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Polaris/icon.webp",
+      "tintColor": "#33C18A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.1",
+          "date": "2027-01-02",
+          "localizedDescription": "## 本次变更（Polaris v0.8.1）\n\n### 中文\n- **原生 IPA 下载与进度展示**：iOS 应用内支持原地下载 `.ipa` 安装包并实时显示进度，下载完成后自动拉起系统分享面板，并同步更新收藏页的已下载版本记录。\n- **更新行体验与签名器离线预检**：收藏页待更新列表同步接入原生下载；在启动或离线状态下预检本机签名器可用性，减少无效跳转。\n- **设置页新增「分享 Polaris」入口**：支持一键分享官网与开源仓库地址，并精简为紧凑单行入口，与同组列表高度保持一致。\n- **微交互与触觉反馈打磨**：复制直链后原地显示「已复制」状态反馈；点击当前底栏标签在已滚动时轻触觉平滑回顶并触发刷新；全局搜索切换范围时补充轻触觉反馈。\n- **图标兜底、搜索与更新说明修复**：补齐外部软件源空白图标占位兜底；去除全局搜索空状态重复提示；修复双语复合标题更新说明的端侧翻译识别，按当前界面语言截取正文。\n- **外部源日期与卡片细节修正**：外部软件源卡片不再误报停更警告，AltStore 格式源改为选取最新发布日期；同步精修卡片底栏与首页定位文案。\n\n### English\n- **Native IPA downloads with in-place progress**: Download `.ipa` packages directly inside the iO",
+          "downloadURL": "https://gh-proxy.com/https://github.com/capbeard/polaris/releases/download/ipa-v0.8.1/polaris-v0.8.1-unsigned.ipa",
+          "size": 2113996,
+          "minOSVersion": "16.0",
+          "buildVersion": "01-02",
           "buildNumber": "01-02"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Polaris/images/main.webp"
+      ]
     },
     {
       "name": "Samae",
       "bundleIdentifier": "com.hitori.samae",
       "developerName": "Mikasa-san",
-      "subtitle": "21.8M · 免越狱系统定制",
+      "subtitle": "21.9M · 免越狱系统定制",
       "localizedDescription": "免越狱定制工具箱（iOS 26–27.3）：图标主题、壁纸、状态栏等。未签名 IPA，需签名后安装。",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Mikasa-san/Samae/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#722BB9",
       "category": "utilities",
       "versions": [
         {
-          "version": "3.9.9",
+          "version": "3.9.11",
           "date": "2027-01-02",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
-          "size": 22845097,
-          "localizedDescription": "Samae 3.9.9\n\nThis release collects the changelogs from 3.9.4 through 3.9.9; the previous published release was 3.9.3.\n\n## 3.9.9\n\nA speed release for Cylinder and Terminus. The effect picker, Tools layout and safety rules are unchanged.\n\n- **Cylinder records a page faster.** The recorder now uses 512 sampling steps and a 0.5-point fit tolerance (previously 1024 steps and 0.3 points). In the Simulator benchmark of all 71 effects on a 393×760 page with 24 icons, recording all effects took **1.296 s instead of 0.666 s** and averaged **617.3 keyframes instead of 720.5**. Only recording was timed; S",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+          "size": 22918640,
+          "localizedDescription": "Samae 3.9.11\n\nFixes **Icon Themes** on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n## 3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted.\n\n- **No Assets.car attempt on non-Terminus iOS.** The Icon Themes apply path already selected Terminus real icons only when Terminus was a",
           "minOSVersion": "26.0",
           "buildVersion": "01-02",
           "buildNumber": "01-02"
         },
         {
-          "version": "3.9.3",
-          "date": "2026-12-31",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
-          "size": 21661201,
-          "localizedDescription": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n## 3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes.\n\n- **New compiled tweaks.** Add **RealActionButton** (one and two Action-button presses, with separate app/shortcut targets), **ClipLog** (copied-text/image history opened from the keyboard or the Action button) and **Themes** (SnowBoard/Anemone icon themes from `Documents/Themes`). Add their schemas to the Tweaks tab and regenerate the app engines. ClipLog reads the pasteboard ",
+          "version": "3.9.10",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.10/Samae_3.9.10.ipa",
+          "size": 22915202,
+          "localizedDescription": "Samae 3.9.10\n\nThis release adds the safe Stop Terminus action for issue #80, ports the resident-free parts of JinSB 2.6.0 and selected Terminus Beta 12 fixes, and records elixss as a contributor. The previous published release was 3.9.9.\n\n## 3.9.10\n\nA safety and upstream-sync release: a safe **Stop Terminus** action for issue #80, the resident-free parts of **JinSB 2.6.0**, selected **Cyanide-terminus Beta 12** engine and tweak fixes, and GitHub contributor credit for elixss.\n\n### Stop Terminus (issue #80)\n\n- **Immediate safe stop.** **Settings → Access** now shows **Stop Terminus** while a Te",
           "minOSVersion": "26.0"
         },
         {
-          "version": "3.9.1",
-          "date": "2026-12-31",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
-          "size": 21593961,
-          "localizedDescription": "Samae 3.9.1\n# Samae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n## 3.9.1\n\nFix the duplicate Tools row reported on 3.8.8.\n\n- **No duplicate Tools rows.** Tools rows used only their SF Symbol as the SwiftUI identity. In App Tweaks, \"Real App Icon\" and \"3 App Bypass\" both use `app.badge.checkmark`, so SwiftUI could draw Real App Icon twice and leave 3 App Bypass out. Row identity now includes icon, title and detail; all 39 tools across 10 sections appear once.\n- **Distinct credit rows.** Credits project rows now identify ",
+          "version": "3.9.9",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
+          "size": 22845097,
+          "localizedDescription": "Samae 3.9.9\n\nThis release collects the changelogs from 3.9.4 through 3.9.9; the previous published release was 3.9.3.\n\n## 3.9.9\n\nA speed release for Cylinder and Terminus. The effect picker, Tools layout and safety rules are unchanged.\n\n- **Cylinder records a page faster.** The recorder now uses 512 sampling steps and a 0.5-point fit tolerance (previously 1024 steps and 0.3 points). In the Simulator benchmark of all 71 effects on a 393×760 page with 24 icons, recording all effects took **1.296 s instead of 0.666 s** and averaged **617.3 keyframes instead of 720.5**. Only recording was timed; S",
           "minOSVersion": "26.0"
         }
       ]
@@ -233,36 +671,36 @@
       "name": "Sonora",
       "bundleIdentifier": "com.finalflasher.sonora",
       "developerName": "finalflasher",
-      "subtitle": "1.2M · YouTube音乐播放器",
+      "subtitle": "1.5M · YouTube音乐播放器",
       "localizedDescription": "Apple Music 风格的原生音乐播放器，走 YouTube / YouTube Music 接口，无广告播放、后台与锁屏控制、同步歌词和离线下载。未签名 IPA，需签名后安装。",
       "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/finalflasher?size=256",
       "tintColor": "#2AB5A7",
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.2.2",
+          "version": "3.2.9",
           "date": "2027-01-02",
-          "downloadURL": "https://gh-proxy.com/https://github.com/finalflasher/sonora-ios/releases/download/v3.2.2/Sonora.ipa",
-          "size": 1265358,
-          "localizedDescription": "Sonora v3.2.2 (Build 25) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
+          "downloadURL": "https://gh-proxy.com/https://github.com/finalflasher/sonora-ios/releases/download/v3.2.9/Sonora.ipa",
+          "size": 1545066,
+          "localizedDescription": "Sonora v3.2.9 (Build 32) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
           "minOSVersion": "17.0",
           "buildVersion": "01-02",
           "buildNumber": "01-02"
         },
         {
-          "version": "3.2.1",
+          "version": "3.2.8",
           "date": "2027-01-02",
-          "downloadURL": "https://gh-proxy.com/https://github.com/finalflasher/sonora-ios/releases/download/v3.2.1/Sonora.ipa",
-          "size": 1248765,
-          "localizedDescription": "Sonora v3.2.1 (Build 24) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
+          "downloadURL": "https://gh-proxy.com/https://github.com/finalflasher/sonora-ios/releases/download/v3.2.8/Sonora.ipa",
+          "size": 1519006,
+          "localizedDescription": "Sonora v3.2.8 (Build 31) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
           "minOSVersion": "17.0"
         },
         {
-          "version": "3.2.0",
-          "date": "2026-12-29",
-          "downloadURL": "https://gh-proxy.com/https://github.com/finalflasher/sonora-ios/releases/download/v3.2.0/Sonora.ipa",
-          "size": 1177848,
-          "localizedDescription": "Sonora v3.2.0 (Build 23) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
+          "version": "3.2.7",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/finalflasher/sonora-ios/releases/download/v3.2.7/Sonora.ipa",
+          "size": 1387324,
+          "localizedDescription": "Sonora v3.2.7 (Build 30) — Performance Optimization & Benchmark Release\n\n### Key Optimizations\n- Precompiled static regexes in `ArtworkURLUpgrader` and `LyricsService`.\n- Cost-aware `SonoraImageCache` (80 MB `NSCache`, 24/150 MB `URLCache`, resolution-tier buckets, `ImageIO` downsampling) replacing uncached `AsyncImage`.\n- Pure-Swift RGB→HSV palette extraction (zero `UIColor`/`getHue` allocations) + URL theme memoization cache.\n- Bounded `NSCache` for Lock Screen artwork in `AudioPlayerManager` (fixes unbounded dictionary growth).\n- Debounced background JSON persistence in `LibraryStore` (keep",
           "minOSVersion": "17.0"
         }
       ]
@@ -280,9 +718,9 @@
         {
           "version": "2.2.7",
           "date": "2027-01-02",
+          "localizedDescription": "现在 iOS 17 也能装了，还修好了 iPhone XS、XR 上部分照片冲洗不出来的问题；相机的胶卷和参数面板重新做过，页面切换更顺滑。\n- **iOS 17**：最低系统从 iOS 18 降到 iOS 17。胶片相机、暗房和 HDR 仍然要 iOS 18，在 iOS 17 上不会显示；音量键当快门要 iOS 17.2。iOS 17 还没有在真机上试过，遇到问题欢迎提 Issue。\n- **相机面板**：挑胶卷和调参数时，快门和焦段移到取景画面里，下面整块留给面板；在面板上任何地方往下拉都能收起。\n- **更顺滑**：打开相机、展开面板、进出编辑页和切换页面时，卡顿和掉帧少了很多；从编辑页返回时，照片会缩回它在底片页的位置。\n- **色彩平衡**：按住一个色轮，它会原地放大，方便细调色相、强度和明度。\n- 修复：iPhone XS、XS Max、XR 上，用 CineStill 800T 或打开「移除防光晕层」时，照片冲洗不出来（2.2.6 的问题）；编辑页点一下照片进不了全屏；用 A10 芯片的老 iPad 冲洗不了照片（还没有在真机上确认）。\n\nRuns on iOS 17 now, and fixes photos that could not be developed on iPhone XS and XR; the camera's roll and settings",
           "downloadURL": "https://gh-proxy.com/https://github.com/HLyu3/SpektraCam/releases/download/v2.2.7/SpektraCam-2.2.7-unsigned.ipa",
           "size": 29903888,
-          "localizedDescription": "现在 iOS 17 也能装了，还修好了 iPhone XS、XR 上部分照片冲洗不出来的问题；相机的胶卷和参数面板重新做过，页面切换更顺滑。\n- **iOS 17**：最低系统从 iOS 18 降到 iOS 17。胶片相机、暗房和 HDR 仍然要 iOS 18，在 iOS 17 上不会显示；音量键当快门要 iOS 17.2。iOS 17 还没有在真机上试过，遇到问题欢迎提 Issue。\n- **相机面板**：挑胶卷和调参数时，快门和焦段移到取景画面里，下面整块留给面板；在面板上任何地方往下拉都能收起。\n- **更顺滑**：打开相机、展开面板、进出编辑页和切换页面时，卡顿和掉帧少了很多；从编辑页返回时，照片会缩回它在底片页的位置。\n- **色彩平衡**：按住一个色轮，它会原地放大，方便细调色相、强度和明度。\n- 修复：iPhone XS、XS Max、XR 上，用 CineStill 800T 或打开「移除防光晕层」时，照片冲洗不出来（2.2.6 的问题）；编辑页点一下照片进不了全屏；用 A10 芯片的老 iPad 冲洗不了照片（还没有在真机上确认）。\n\nRuns on iOS 17 now, and fixes photos that could not be developed on iPhone XS and XR; the camera's roll and settings",
           "minOSVersion": "18.0",
           "buildVersion": "01-02",
           "buildNumber": "01-02"
@@ -290,18 +728,102 @@
         {
           "version": "2.2.6",
           "date": "2027-01-02",
+          "localizedDescription": "这一版多了一台要自己动手的胶片相机，拍完可以在暗房里冲胶卷、印照片；引擎换成上游正式版 2.5.1，胶片增加到 41 款；拍照、编辑和图库也改了很多。\n- **胶片相机**（底片页的快门按钮 › 胶片相机）：装胶卷、过片、对焦，光圈快门自己调，没有自动曝光，拍下的也不能当场删掉。一卷 12 / 24 / 36 张，第一卷只有 3 张，用来熟悉步骤。\n- **暗房**（底片页右上角 ⋯）：自己冲胶卷、印照片，冲的时间不对，底片就会偏浓或偏淡；不想动手可以送冲印店，一次全做完；暂时不冲的放在胶卷架上。印好的照片和其他照片一样放在底片页。\n- **引擎和胶片**：换上上游 SpektraLab 2.5.1；12 款有名的胶片不用再打开实验性功能就能用（Velvia 50、Kodachrome 25 / 200、Delta 3200、T-Max 400 等）；每款胶片和相纸都有一句特点说明。\n- **拍照**：快速连按时，只在相机真能曝光时才拍，不会再过几秒才补拍；新增 3 秒 / 10 秒定时；可以把拍摄地点写进照片（默认关闭）；水平仪更准。\n- **编辑**：下面的面板可以往上拉高；开着片边也能直接修复，片边会先收起，离开后自己回来；「原图」点一下就能看，不用一直按着；⋯ 里可以粘贴配方、全部还原。\n- **底片页**：顶部变矮，暗房、观片台、设置收进 ⋯；查看照片时可以直接删除。\n-",
           "downloadURL": "https://gh-proxy.com/https://github.com/HLyu3/SpektraCam/releases/download/v2.2.6/SpektraCam-2.2.6-unsigned.ipa",
           "size": 29660981,
-          "localizedDescription": "这一版多了一台要自己动手的胶片相机，拍完可以在暗房里冲胶卷、印照片；引擎换成上游正式版 2.5.1，胶片增加到 41 款；拍照、编辑和图库也改了很多。\n- **胶片相机**（底片页的快门按钮 › 胶片相机）：装胶卷、过片、对焦，光圈快门自己调，没有自动曝光，拍下的也不能当场删掉。一卷 12 / 24 / 36 张，第一卷只有 3 张，用来熟悉步骤。\n- **暗房**（底片页右上角 ⋯）：自己冲胶卷、印照片，冲的时间不对，底片就会偏浓或偏淡；不想动手可以送冲印店，一次全做完；暂时不冲的放在胶卷架上。印好的照片和其他照片一样放在底片页。\n- **引擎和胶片**：换上上游 SpektraLab 2.5.1；12 款有名的胶片不用再打开实验性功能就能用（Velvia 50、Kodachrome 25 / 200、Delta 3200、T-Max 400 等）；每款胶片和相纸都有一句特点说明。\n- **拍照**：快速连按时，只在相机真能曝光时才拍，不会再过几秒才补拍；新增 3 秒 / 10 秒定时；可以把拍摄地点写进照片（默认关闭）；水平仪更准。\n- **编辑**：下面的面板可以往上拉高；开着片边也能直接修复，片边会先收起，离开后自己回来；「原图」点一下就能看，不用一直按着；⋯ 里可以粘贴配方、全部还原。\n- **底片页**：顶部变矮，暗房、观片台、设置收进 ⋯；查看照片时可以直接删除。\n-",
           "minOSVersion": "18.0"
         },
         {
           "version": "2.2.5",
           "date": "2026-12-29",
+          "localizedDescription": "这一版换上了上游正式版 2.5.0 的胶片引擎，底片页的缩放重做，开着片边也能全尺寸导出，还修了很多问题。\n- **引擎**：和上游 SpektraLab 2.5.0 同一套胶片计算，冲洗更快。\n- **底片页**：缩放重做，像系统相册一样跟着手指走，一排 1 / 3 / 5 / 15 张；点开的照片从它的格子里放大出来，往下拉或捏小就回去；长按弹出的预览图，再点一下直接打开。\n- **星级**：给照片打 1–5 星（查看页、长按菜单、多选栏），可以按星级筛选；挑片时可以只留几星以上的。\n- **编辑**：放大照片时，屏幕上的部分按完整清晰度重新冲洗；拖滑杆时画面实时变化；局部调整、水印、修复放大后也能操作。\n- **修复**（取景 › 修复）：可以自动查找灰尘和划痕，新增仿制和涂抹，取样的位置可以自己选。自动查找有时会把电线、树枝也当成划痕，不要的点掉就行。\n- **日期后背**：印的是拍摄那天的日期和这张照片自己的拍摄数据（以前是导入那天）；日期的顺序、大小、亮度可以调，也可以手写。片边上印的是每款胶片真实的边字。\n- **导出**：开着片边也能全尺寸导出（iPhone 17 Pro Max 上 4800 万像素，以前约 3100 万）；预计大小更准，片边和 HDR 都算进去了；导出时切出 App，回来会接着导。\n- **各家相机的 RAW**：松下、奥林巴斯、富士、哈苏、宾得",
           "downloadURL": "https://gh-proxy.com/https://github.com/HLyu3/SpektraCam/releases/download/v2.2.5/SpektraCam-2.2.5-unsigned.ipa",
           "size": 27768792,
-          "localizedDescription": "这一版换上了上游正式版 2.5.0 的胶片引擎，底片页的缩放重做，开着片边也能全尺寸导出，还修了很多问题。\n- **引擎**：和上游 SpektraLab 2.5.0 同一套胶片计算，冲洗更快。\n- **底片页**：缩放重做，像系统相册一样跟着手指走，一排 1 / 3 / 5 / 15 张；点开的照片从它的格子里放大出来，往下拉或捏小就回去；长按弹出的预览图，再点一下直接打开。\n- **星级**：给照片打 1–5 星（查看页、长按菜单、多选栏），可以按星级筛选；挑片时可以只留几星以上的。\n- **编辑**：放大照片时，屏幕上的部分按完整清晰度重新冲洗；拖滑杆时画面实时变化；局部调整、水印、修复放大后也能操作。\n- **修复**（取景 › 修复）：可以自动查找灰尘和划痕，新增仿制和涂抹，取样的位置可以自己选。自动查找有时会把电线、树枝也当成划痕，不要的点掉就行。\n- **日期后背**：印的是拍摄那天的日期和这张照片自己的拍摄数据（以前是导入那天）；日期的顺序、大小、亮度可以调，也可以手写。片边上印的是每款胶片真实的边字。\n- **导出**：开着片边也能全尺寸导出（iPhone 17 Pro Max 上 4800 万像素，以前约 3100 万）；预计大小更准，片边和 HDR 都算进去了；导出时切出 App，回来会接着导。\n- **各家相机的 RAW**：松下、奥林巴斯、富士、哈苏、宾得",
           "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Yorin 夜輪",
+      "bundleIdentifier": "app.yorin.ios",
+      "developerName": "yorinapp",
+      "subtitle": "67.3M · 漫画动漫影视聚合",
+      "localizedDescription": "漫画、韩漫、动漫与影视聚合应用，一个应用里看多种内容，需自备可用源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/yorinapp?size=256",
+      "tintColor": "#CF5739",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.23.7",
+          "buildVersion": "01-02",
+          "date": "2027-01-02",
+          "localizedDescription": "## Yorin 0.23.7 (100)\n\nEvery Discover row now has See all, with filters, and Suggestions and Recommendations get their own pages.\n\n### New\n\n- **See all:** every Discover row now opens its full list as a poster grid that keeps loading as you scroll.\n- **Filters:** sort, movies or shows, year or decade, and genre, depending on what the row's list supports. Anime grids also keep Season and Format.\n- **Suggestions and Recommendations:** each now has its own page, opened from its row's See all or from the title's ⋮ menu. From a source now lists up to 300 titles, loading more as you scroll. Turn eit",
+          "downloadURL": "https://gh-proxy.com/https://github.com/yorinapp/yorin-ios/releases/download/v0.23.7-100/app.yorin.ios.friends.ipa",
+          "size": 70562418,
+          "minOSVersion": "17.0",
+          "buildNumber": "01-02"
+        },
+        {
+          "version": "0.23.6",
+          "buildVersion": "99",
+          "date": "2027-01-01",
+          "localizedDescription": "## Yorin 0.23.6 (99)\n\nMore wiki repository links work, Seanime TypeScript extensions run, and Mana books open in Books.\n\n### New\n\n- **Seanime:** extensions written in TypeScript now run, for manga, streaming and torrents.\n- **Mana books:** Mana book sources open in Books, for HTML and text chapters.\n\n### Improved\n\n- **Repository links:** links from the community wiki that keep their list on a gh-pages branch, a versioned plugins branch or behind a repo.json now add, for Aidoku, LNReader, Mana, Paperback and Mihon repositories.\n- **Seanime:** extensions get the page-reading helpers they expect.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/yorinapp/yorin-ios/releases/download/v0.23.6-99/app.yorin.ios.friends.ipa",
+          "size": 70484457,
+          "minOSVersion": "17.0",
+          "buildNumber": "99"
+        },
+        {
+          "version": "0.23.4",
+          "buildVersion": "97",
+          "date": "2026-12-31",
+          "localizedDescription": "## Yorin 0.23.4 (97)\n\nMore kinds of repository links, one row per source, and Suggestions on series pages.\n\n### New\n\n- **Adding repositories:** almost every repository link now works, including folder links, project pages and app install links, with one Add repository screen and a pick list.\n- **More formats:** Paperback, Mana, Suwatte, Seanime, IReader, Sora and Hayase repositories. Kotatsu, Shosetsu, Tsundoku and other IReader extensions work through a Yorin Server 0.1.13 or newer.\n- **Seanime marketplaces:** their anime sources are in Get more, Browse and the episode picker, sources you onl",
+          "downloadURL": "https://gh-proxy.com/https://github.com/yorinapp/yorin-ios/releases/download/v0.23.4-97/app.yorin.ios.friends.ipa",
+          "size": 70395919,
+          "minOSVersion": "17.0",
+          "buildNumber": "97"
+        }
+      ]
+    },
+    {
+      "name": "包裹助手",
+      "bundleIdentifier": "com.muxui.ParcelHelper",
+      "developerName": "O96u",
+      "subtitle": "6.4M · 开源快递管理 · 取件码 / 物流…",
+      "localizedDescription": "用 SwiftUI 写的开源 iPhone 快递管理工具，整理取件码、运单号、驿站和物流轨迹，按待取 / 在途 / 签收 / 已取分类管理。支持淘宝、京东、菜鸟、拼多多、丰巢、小米等平台的订单与物流同步（需在设置里自行登录授权，且不保证所有订单都能读到），复制取件短信后打开 App 可确认导入。提供取件统计、常用驿站、灵动岛与锁屏实时活动、主屏小组件，前台同步发现派送/到站/签收时发本地通知。数据默认只存本机沙盒，换 Bundle ID 或卸载前请备份。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/app-parcelhelper.png",
+      "tintColor": "#5CCE2B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.12",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.12/ParcelHelper.ipa",
+          "size": 6703767,
+          "localizedDescription": "# ParcelHelper v1.3.12\n\n### 修复\n\n- 修复拼多多送货进村包裹在中转仓验收、分拣时提前显示取件码并提醒取件的问题。升级后会按已有物流轨迹纠正误判，取消相关待取提醒。\n- 跨平台合并物流时，旧的到站记录不再覆盖更新的中转轨迹。包裹重新运输或更换驿站后，不再沿用上一站的取件码。\n\n### 调整\n\n- 统一首页、物流详情、通知和小组件的状态判断，按物流进度区分待发货、已揽收、运输中和派送中。\n\n## 安装说明\n- `ParcelHelper.ipa` 是未签名 IPA，需要自行签名后安装。\n- 第三方签名可能影响系统通知、实时活动和快捷指令。",
+          "minOSVersion": "17.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
+          "version": "1.3.11",
+          "date": "2027-01-01",
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.11/ParcelHelper.ipa",
+          "size": 6683667,
+          "localizedDescription": "# ParcelHelper v1.3.11\n\n### 修复\n\n- 京东订单列表与物流详情显示不一致时，优先识别明确的取消状态，防止旧分页数据重新导入已取消订单。再次同步时会纠正能唯一匹配的误导入包裹，保留拆单和多账号共享包裹。\n- 修复抖音商城点击「重新登录」后还没输入账号就自动返回的问题。重新登录时清理当前账号的旧会话，验证新登录凭证后再完成授权，不影响其他账号。\n\n## 安装说明\n- `ParcelHelper.ipa` 是未签名 IPA，需要自行签名后安装。\n- 第三方签名可能影响系统通知、实时活动和快捷指令。",
+          "minOSVersion": "17.0",
+          "buildVersion": "01-01",
+          "buildNumber": "01-01"
+        },
+        {
+          "version": "1.3.10",
+          "date": "2026-12-31",
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.10/ParcelHelper.ipa",
+          "size": 6667436,
+          "localizedDescription": "# ParcelHelper v1.3.10\n\n### 新增\n\n- 京东快递收件与京东购物订单分开同步。顺丰速运支持独立登录、收件列表和运单详情查询，并通过顺丰官网查询单件与批量物流轨迹。已获得对应接口授权的账号还可单独配置原生轨迹查询。\n\n### 修复\n\n- 抖音商城开启独立授权并成功查询后，可在网页会话丢失时从本机钥匙串恢复有效登录信息。即使首页提示登录，也会先验证同一账号的有效商城会话。关闭授权、重新登录或解绑时清除对应会话。\n- 自动同步和详情刷新不再占用手动查件历史。承运商轨迹可与菜鸟、拼多多的待取件信息合并，旧轨迹不会被当作新进度。\n- 改进取消订单和缺少时间、物流依据的历史记录筛选。部分分页失败、验证和限流不再统一按完整成功展示。\n\n### 调整\n\n- 京东快递和顺丰根据已有活跃运单覆盖情况继续翻页。后台使用轻量收件列表，不加载顺丰网页。相同查询共享在途请求，顺丰批量和单件查询短时复用同账号的结果。\n- 移除不可用的免费公开物流接口和设置开关。手动、自动和后台查件统一按承运商和来源平台查询，缺少轨迹时使用已授权的菜鸟账号补查，保留已配置的快递鸟和快递100作为备用。已保存的历史包裹不受影响。\n\n## 安装说明\n- `ParcelHelper.ipa` 是未签名 IPA，需要自行签名后安装。\n- 第三方签名可能影响系统通知、实时活动和快捷指令。",
+          "minOSVersion": "17.0",
+          "buildVersion": "26-12-31",
+          "buildNumber": "26-12-31"
         }
       ]
     },
@@ -318,9 +840,9 @@
         {
           "version": "2.3.2",
           "date": "2027-01-01",
+          "localizedDescription": "fix(v2.3.2): fix Swift exclusivity SIGABRT crash in MuseProtocolClient.runChatTurn",
           "downloadURL": "https://gh-proxy.com/https://github.com/qdgeorgiev-cpu/AgentHub/releases/download/v2.3.2-b11/AgentHub-unsigned.ipa",
           "size": 2915084,
-          "localizedDescription": "fix(v2.3.2): fix Swift exclusivity SIGABRT crash in MuseProtocolClient.runChatTurn",
           "minOSVersion": "16.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -328,17 +850,17 @@
         {
           "version": "2.3.1",
           "date": "2027-01-01",
+          "localizedDescription": "fix(muse): simplify resetEpoch expression for Swift type-checker",
           "downloadURL": "https://gh-proxy.com/https://github.com/qdgeorgiev-cpu/AgentHub/releases/download/v2.3.1-b10/AgentHub-unsigned.ipa",
           "size": 2914711,
-          "localizedDescription": "fix(muse): simplify resetEpoch expression for Swift type-checker",
           "minOSVersion": "16.0"
         },
         {
           "version": "2.3.0",
           "date": "2027-01-01",
+          "localizedDescription": "fix(login): build clean isolated WKWebViewConfiguration directly for IndependentLoginSheet",
           "downloadURL": "https://gh-proxy.com/https://github.com/qdgeorgiev-cpu/AgentHub/releases/download/v2.3.0-b9/AgentHub-unsigned.ipa",
           "size": 2871019,
-          "localizedDescription": "fix(login): build clean isolated WKWebViewConfiguration directly for IndependentLoginSheet",
           "minOSVersion": "16.0"
         }
       ]
@@ -356,9 +878,9 @@
         {
           "version": "3.4.0",
           "date": "2027-01-01",
+          "localizedDescription": "## AltLoad 3.4.0\n\nApple ID sign-in works again, and there are new tools for logs, crashes and older versions.\n\n**If 3.3.0 can't sign in to install this update:** open Settings › Anisette › Client Config there, set the serial number to `C02000010000`, save, and try again. Clear it after the update.\n\n### New\n- **Live Logs.** Tools › Live Logs shows what an app writes while it runs. You can search, show only errors, and share the lines.\n- **Crash Reports.** Tools › Crash Reports lists the apps that crashed, says why in plain words, and lets you share the report.\n- **History.** Tools › History kee",
           "downloadURL": "https://gh-proxy.com/https://github.com/mirazbakis/AltLoad/releases/download/v3.4.0/AltLoad.ipa",
           "size": 26269612,
-          "localizedDescription": "## AltLoad 3.4.0\n\nApple ID sign-in works again, and there are new tools for logs, crashes and older versions.\n\n**If 3.3.0 can't sign in to install this update:** open Settings › Anisette › Client Config there, set the serial number to `C02000010000`, save, and try again. Clear it after the update.\n\n### New\n- **Live Logs.** Tools › Live Logs shows what an app writes while it runs. You can search, show only errors, and share the lines.\n- **Crash Reports.** Tools › Crash Reports lists the apps that crashed, says why in plain words, and lets you share the report.\n- **History.** Tools › History kee",
           "minOSVersion": "17.4",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -366,17 +888,17 @@
         {
           "version": "3.3.0",
           "date": "2026-12-30",
+          "localizedDescription": "## AltLoad 3.3.0\n\nAltLoad stays signed in, Sources got better, and there are 35 new languages.\n\n### New\n- **Staying signed in.** AltLoad keeps Apple's token after a sign-in, so installs, refreshes and updates don't need a new sign-in until the token ends or Apple refuses it. You sign in once after this update. Signing out deletes it ([#64](https://github.com/mirazbakis/AltLoad/issues/64)).\n- **Codes by phone call.** Apple can call one of your numbers and read the code out.\n- **Client Config.** Settings › Anisette › Client Config sets what AltLoad tells Apple about the device it signs in from. ",
           "downloadURL": "https://gh-proxy.com/https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
           "size": 25553481,
-          "localizedDescription": "## AltLoad 3.3.0\n\nAltLoad stays signed in, Sources got better, and there are 35 new languages.\n\n### New\n- **Staying signed in.** AltLoad keeps Apple's token after a sign-in, so installs, refreshes and updates don't need a new sign-in until the token ends or Apple refuses it. You sign in once after this update. Signing out deletes it ([#64](https://github.com/mirazbakis/AltLoad/issues/64)).\n- **Codes by phone call.** Apple can call one of your numbers and read the code out.\n- **Client Config.** Settings › Anisette › Client Config sets what AltLoad tells Apple about the device it signs in from. ",
           "minOSVersion": "17.4"
         },
         {
           "version": "3.2.0",
           "date": "2026-12-27",
+          "localizedDescription": "## AltLoad 3.2.0\n\nA fix for Apple ID sign-in, installs in the Dynamic Island, and more location options.\n\n### New\n- **Without the VPN (beta).** Only for pairing files made on a computer, for example with iloader. AltLoad then connects over Wi-Fi or Personal Hotspot by itself. If you paired in AltLoad itself, you still need the VPN ([#33](https://github.com/mirazbakis/AltLoad/issues/33)).\n- **Installs in the Dynamic Island.** See how far an install is and when it needs you, while you use another app.\n- **Customize stores.** SideStore, AltStore and the others keep your changes with every update.",
           "downloadURL": "https://gh-proxy.com/https://github.com/mirazbakis/AltLoad/releases/download/v3.2.0/AltLoad.ipa",
           "size": 20386124,
-          "localizedDescription": "## AltLoad 3.2.0\n\nA fix for Apple ID sign-in, installs in the Dynamic Island, and more location options.\n\n### New\n- **Without the VPN (beta).** Only for pairing files made on a computer, for example with iloader. AltLoad then connects over Wi-Fi or Personal Hotspot by itself. If you paired in AltLoad itself, you still need the VPN ([#33](https://github.com/mirazbakis/AltLoad/issues/33)).\n- **Installs in the Dynamic Island.** See how far an install is and when it needs you, while you use another app.\n- **Customize stores.** SideStore, AltStore and the others keep your changes with every update.",
           "minOSVersion": "17.4"
         }
       ]
@@ -512,6 +1034,22 @@
           "minOSVersion": "16.4",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
+        },
+        {
+          "version": "3.3.9",
+          "date": "2026-12-31",
+          "localizedDescription": "```js\r\n\r\n1.修改：找了找 bug\r\n2.改进：Rust下载器，修改了lib.rs文件\r\n\r\n```",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "size": 69424428,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "3.3.8",
+          "date": "2026-12-30",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改已知问题\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10e32f51-ac2c-48ea-b3b4-86636f6fcdaf\" />",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+          "size": 69218408,
+          "minOSVersion": "16.4"
         }
       ],
       "screenshots": [
@@ -534,7 +1072,7 @@
         {
           "version": "1.6.7",
           "date": "2027-01-01",
-          "localizedDescription": "## Audion v1.6.7\n\n**Highlights:** A **zero-regression GPU & animation overhaul** (baked float Gaussian mesh blur, smooth mobile/lite orbs, compositor scrubbers & EQ bars, 30 fps visualizer & lyrics sweep caps), **Smart Playlists v2** (rich operators, metadata & play-stats signals, acoustic filters & sonic similarity sorting, duration/MB limits, nested rule groups, weighted/seeded shuffle, preset management, local SQLite persistence, and theme-matched UI), **offline acoustic audio analysis, Track Radio & Daily Mixes** (pure-Rust `bliss-audio` streaming scanner, multi-seed Track Radio, and local",
+          "localizedDescription": "## Audion v1.6.7\r\n\r\n**Highlights:** A **zero-regression GPU & animation overhaul** (baked float Gaussian mesh blur, smooth mobile/lite orbs, compositor scrubbers & EQ bars, 30 fps visualizer & lyrics sweep caps), **Smart Playlists v2** (rich operators, metadata & play-stats signals, acoustic filters & sonic similarity sorting, duration/MB limits, nested rule groups, weighted/seeded shuffle, preset management, local SQLite persistence, and theme-matched UI), **offline acoustic audio analysis, Track Radio & Daily Mixes** (pure-Rust `bliss-audio` streaming scanner, multi-seed Track Radio, and loc",
           "downloadURL": "https://gh-proxy.com/https://github.com/dupitydumb/Audion/releases/download/v1.6.7/Audion-1.6.7-ios-unsigned.ipa",
           "size": 14904032,
           "minOSVersion": "14.0",
@@ -564,44 +1102,6 @@
       ]
     },
     {
-      "name": "CUKTECH 10 Ultra",
-      "bundleIdentifier": "com.cuktech.ultra.ios",
-      "developerName": "minhnh10x",
-      "subtitle": "4.1M · 酷态科10号充电器蓝牙控制",
-      "localizedDescription": "酷态科 10 号 Ultra 充电器（国行 AD1204U）的第三方蓝牙控制应用：实时总功率与四口电压电流功率、功率曲线、功率分配模式，首次需扫码登录小米账号取蓝牙令牌、之后离线直连。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/minhnh10x?size=256",
-      "tintColor": "#B8A82C",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2027-01-01",
-          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.4.0...v2.5.0",
-          "downloadURL": "https://gh-proxy.com/https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.5.0/Cuktech10Ultra.ipa",
-          "size": 4251590,
-          "minOSVersion": "16.0",
-          "buildVersion": "01-01",
-          "buildNumber": "01-01"
-        },
-        {
-          "version": "2.4.0",
-          "date": "2027-01-01",
-          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.3.3...v2.4.0",
-          "downloadURL": "https://gh-proxy.com/https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.4.0/Cuktech10Ultra.ipa",
-          "size": 4230085,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.3.3",
-          "date": "2027-01-01",
-          "localizedDescription": "**Full Changelog**: https://github.com/minhnh10x/cuktech-10-ultra-ios/compare/v2.3.2...v2.3.3",
-          "downloadURL": "https://gh-proxy.com/https://github.com/minhnh10x/cuktech-10-ultra-ios/releases/download/v2.3.3/Cuktech10Ultra.ipa",
-          "size": 4154460,
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
       "name": "Cyanide",
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
       "developerName": "kolbicz",
@@ -613,33 +1113,33 @@
       "versions": [
         {
           "version": "2.0.14",
+          "buildVersion": "01-01",
           "date": "2027-01-01",
+          "localizedDescription": "# Cyanide Terminus — Beta 12\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 12 brings Control Center buttons that work without opening Cyanide, 120 Hz in apps and on the Home Screen, folders without glass, a Dock in your own color, and a rotation lock for landscape. Changing a tweak's options no longer means turning it off and on again. On i",
           "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa",
           "size": 8547986,
-          "buildVersion": "01-01",
-          "buildNumber": "01-01",
-          "localizedDescription": "# Cyanide Terminus — Beta 12\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 12 brings Control Center buttons that work without opening Cyanide, 120 Hz in apps and on the Home Screen, folders without glass, a Dock in your own color, and a rotation lock for landscape. Changing a tweak's options no longer means turning it off and on again. On i",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "2.0.13",
-          "date": "2027-01-01",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12-dynamic-diag/Cyanide-2.0.13-beta12-dynamic-diag.ipa",
-          "size": 8466204,
-          "localizedDescription": "# Cyanide Terminus — Beta 12 dynamic-offset diagnostic (build 1)\n\n> **Experimental test build — not Beta 12, not a normal beta, and not Beta 11.** It is built from the `beta-12-dynamic` branch to test fixes queued for Beta 12. It can crash or restart your device. Back up first. Do not install it in LiveContainer. It is unsigned like the normal releases; sign it with your usual method.\n\nThis build reports **2.0.13 (2000013)**, the same as Beta 11. You can identify it by the **Force dynamic offsets (live proof)** and **Copy Live Offset Report** rows under **System Info → Terminus**.\n\n## What thi",
           "minOSVersion": "27.0",
-          "buildVersion": "11",
-          "buildNumber": "11"
+          "buildNumber": "01-01"
         },
         {
           "version": "2.0.12",
+          "buildVersion": "10",
           "date": "2026-12-31",
+          "localizedDescription": "# Cyanide Terminus — Beta 10\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 10 adds Circle Icons and lets almost every iPad with iOS 27 try Cyanide in Experimental mode. SnowBoard Lite now sets its icons once instead of running all the time. Six live tweaks are gone; for those, we recommend jinsb.\n\nThe app shows this beta as version 2.0.12. ",
           "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
           "size": 8393544,
-          "buildVersion": "10",
-          "buildNumber": "10",
-          "localizedDescription": "# Cyanide Terminus — Beta 10\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 10 adds Circle Icons and lets almost every iPad with iOS 27 try Cyanide in Experimental mode. SnowBoard Lite now sets its icons once instead of running all the time. Six live tweaks are gone; for those, we recommend jinsb.\n\nThe app shows this beta as version 2.0.12. ",
-          "minOSVersion": "27.0"
+          "minOSVersion": "27.0",
+          "buildNumber": "10"
+        },
+        {
+          "version": "2.0.11",
+          "buildVersion": "9",
+          "date": "2026-12-31",
+          "localizedDescription": "# Cyanide Terminus — Beta 9\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 9 lets many more iPads try Cyanide in Experimental mode and should bring tweaks to the iPhone 12 models on iOS 27.0. It can also hide the home bar and replace the system font until you restart.\n\nThe app shows this beta as version 2.0.11. Beta 8 was 2.0.10.\n\n**Before y",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
+          "size": 8383492,
+          "minOSVersion": "27.0",
+          "buildNumber": "9"
         }
       ],
       "screenshots": [
@@ -703,9 +1203,9 @@
         {
           "version": "2.4.0",
           "date": "2027-01-01",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包：下载 [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk).**\n\n**Windows desktop one-click installer: download [`dsh-go-windows-x64-",
           "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
           "size": 173999024,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包：下载 [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk).**\n\n**Windows desktop one-click installer: download [`dsh-go-windows-x64-",
           "minOSVersion": "15.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -713,56 +1213,18 @@
         {
           "version": "2.3.0",
           "date": "2026-12-23",
+          "localizedDescription": "**手机与平板安装：**\r\n- Android（推荐）：[`dsh-go-2.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\r\n- iOS 未签名包（自签安装）：[`dsh-go-2.3.0-ios-unsigned.ipa`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）\r\n- 鸿蒙 HarmonyOS 未签名包（自签安装）：[`dsh-go-2.3.0-ohos-unsigned.hap`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ohos-unsigned.hap)（159.8 MiB）\r\n\r\n**桌面端安装（Windows / macOS / Linux 三端齐发）：**\r\n- Windows x64 一键安装包（推荐，支持自动更新）：[`dsh-go-windows-x64-2.3.0-setup.exe`](https:/",
           "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
           "size": 171934776,
-          "localizedDescription": "**手机与平板安装：**\r\n- Android（推荐）：[`dsh-go-2.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\r\n- iOS 未签名包（自签安装）：[`dsh-go-2.3.0-ios-unsigned.ipa`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）\r\n- 鸿蒙 HarmonyOS 未签名包（自签安装）：[`dsh-go-2.3.0-ohos-unsigned.hap`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ohos-unsigned.hap)（159.8 MiB）\r\n\r\n**桌面端安装（Windows / macOS / Linux 三端齐发）：**\r\n- Windows x64 一键安装包（推荐，支持自动更新）：[`dsh-go-windows-x64-2.3.0-setup.exe`](https:/",
           "minOSVersion": "15.0"
         },
         {
           "version": "2.2.0",
           "date": "2026-12-20",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.2.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)**（67.0 MiB，支持一键安装与自动更新）；免安装便携版：[`dsh-go-windows-x64-2.2.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0.zip)（98.6 MiB）。\n\n**Linux x64 桌面端一键运行包（推荐，单文件 AppImage）：下载 [`dsh-go-linux-x64-2.2.0.AppImage`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2",
           "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
           "size": 171337977,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.2.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)**（67.0 MiB，支持一键安装与自动更新）；免安装便携版：[`dsh-go-windows-x64-2.2.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0.zip)（98.6 MiB）。\n\n**Linux x64 桌面端一键运行包（推荐，单文件 AppImage）：下载 [`dsh-go-linux-x64-2.2.0.AppImage`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2",
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Emberline",
-      "bundleIdentifier": "com.portcaligo.emberline.native",
-      "developerName": "1446525",
-      "subtitle": "90.4M · 原创开放世界犯罪游戏",
-      "localizedDescription": "原创开放世界犯罪游戏 Emberline 的 iPhone 版：虚构海港城市、原创剧情车辆地图与素材，不含 GTA 素材；原生重制版仍在开发中。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/1446525?size=256",
-      "tintColor": "#B6AF2F",
-      "category": "games",
-      "versions": [
-        {
-          "version": "0.7.3",
-          "date": "2027-01-01",
-          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `aba8b7b0ec316202825d37848f74e6991b92165f`.\n\nFixes since v0.7.2:\n- Presented frames are now copied to the drawable on the presentation queue and only once their GPU render has completed, so a real frame is never stuck behind an off-screen render (the v0.7.2 queue ordering that made frame generation feel slower).\n- Interpolated frames get at most one display tick of grace after their real frame is ready; if RIFE is not finished by then the real frame is shown immediately, so frame generation cannot lower the ",
-          "downloadURL": "https://gh-proxy.com/https://github.com/1446525/emberline/releases/download/v0.7.3/Emberline-native-unsigned.ipa",
-          "size": 94752881,
-          "minOSVersion": "17.0",
-          "buildVersion": "01-01",
-          "buildNumber": "01-01"
-        },
-        {
-          "version": "0.7.2",
-          "date": "2027-01-01",
-          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `30573e200fe4a77f2a86f6e2732fdc4590393948`.\n\nFixes since v0.7.1:\n- Frame generation now renders ahead: the renderer keeps two off-screen output frames and the GPU renders the next frame while earlier frames are being presented, so turning frame generation on no longer lowers the frame rate.\n- Frames present strictly in order with per-frame interpolation tokens: an interpolated frame is shown only just before its own real frame; stale or late interpolated frames are dropped instead of shown out of order, remo",
-          "downloadURL": "https://gh-proxy.com/https://github.com/1446525/emberline/releases/download/v0.7.2/Emberline-native-unsigned.ipa",
-          "size": 94751716,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.7.1",
-          "date": "2027-01-01",
-          "localizedDescription": "Unsigned iPhone build of EMBERLINE Native (Swift + Metal + SwiftUI) from `main` commit `42be6c65f027518acc4eeac5862ecec4d3631fe4`.\n\nFixes since v0.7.0:\n- The 3D view fills the whole screen again: the renderer now loads its neural compute kernels (detail, motion, AO), so the 720p internal frame is properly upscaled into the 1080p drawable instead of being copied unscaled into the top-left corner, and every copy falls back to a scaled full-screen pass.\n- Frame generation no longer flashes: a rendered frame is held off-screen until the interpolated frame between the previous and current rendered ",
-          "downloadURL": "https://gh-proxy.com/https://github.com/1446525/emberline/releases/download/v0.7.1/Emberline-native-unsigned.ipa",
-          "size": 94746794,
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -1021,31 +1483,41 @@
       ]
     },
     {
-      "name": "Jellume",
-      "bundleIdentifier": "app.altriayu.jellume",
-      "developerName": "Altria",
-      "subtitle": "27.8M · Jellyfin 和 Emby 媒体库客…",
-      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-      "tintColor": "#30BA34",
-      "category": "entertainment",
+      "name": "ISwipeClean",
+      "bundleIdentifier": "com.phohoccode.iswipeclean",
+      "developerName": "phohoccode",
+      "subtitle": "1.5M · 滑动清理相册",
+      "localizedDescription": "本地离线相册清理：左右滑卡片快速删照片视频，相似照片自动聚类、糊片检测，批量删除前一次确认，不联网、不传云端，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/phohoccode?size=256",
+      "tintColor": "#C5256D",
+      "category": "utilities",
       "versions": [
         {
-          "version": "1.36.0",
-          "date": "2027-01-01",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altr",
-          "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.36.0%2B177-g58b4ecbebc52/Jellume-1.36.0-ios-unsigned.ipa",
-          "size": 29197559,
-          "minOSVersion": "15.0",
+          "version": "2.1.0",
           "buildVersion": "01-01",
+          "date": "2027-01-01",
+          "localizedDescription": "## ISwipeClean v2.1.0 (Build 8) — Scale & Performance Engine",
+          "downloadURL": "https://gh-proxy.com/https://github.com/phohoccode/ISwipeClean/releases/download/v2.1.0/ISwipeClean-v2.1.0-unsigned.ipa",
+          "size": 1599435,
+          "minOSVersion": "26.0",
           "buildNumber": "01-01"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2027-01-01",
+          "localizedDescription": "## ISwipeClean v2.0.2 (Build 7)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/phohoccode/ISwipeClean/releases/download/v2.0.2/ISwipeClean-v2.0.2-unsigned.ipa",
+          "size": 1403322,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0.1",
+          "date": "2027-01-01",
+          "localizedDescription": "## ISwipeClean v2.0.1 (Build 6)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/phohoccode/ISwipeClean/releases/download/v2.0.1/ISwipeClean-v2.0.1-unsigned.ipa",
+          "size": 1362122,
+          "minOSVersion": "26.0"
         }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
       ]
     },
     {
@@ -1088,6 +1560,22 @@
           "minOSVersion": "26.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
+        },
+        {
+          "version": "3.2.3",
+          "date": "2026-12-29",
+          "localizedDescription": "### 新增\n\n- 支持下载音视频分离、分片和多初始化段的 fMP4 在线视频（HLS）\n- 自定义规则仓库支持多个同时启用；规则条目更新日期右侧会显示来源仓库名，默认自动按 GitHub 用户名/仓库名或编号命名，也支持自定义名称\n- 规则管理页可更新的规则新增独立的「更新」按钮\n\n### 优化\n\n- 规则管理及相关子页面适配纯黑背景（OLED 模式）\n- 自定义仓库改为左滑菜单（支持删除、重命名、复制），删除按钮为红色并优化确认弹窗位置与圆角显示；调整标题与状态标签排版，避免相互挤压\n- 规则测试页精简视觉样式，三条测试结果各自支持一键复制，移除右上角清空按钮\n- 统一各页面收藏状态提示的材质与位置（追番页移至顶部，播放页保留玻璃提示），导入页清空按钮与添加仓库按钮配色更清晰\n- 多处弹窗与二级页面顶栏补齐柔和滚动边缘过渡\n\n### 修复\n\n- 修复播放页切换收藏状态时同时弹出两条提示的问题\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无",
+          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
+          "size": 21143556,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-12-26",
+          "localizedDescription": "### 新增\n\n- 硬件解码选「非直通」时，播放页顶栏新增手动画中画按钮（快进按钮右侧），点一下就能进入小窗；「直通」模式下暂不支持\n- 全屏播放顶部状态栏：左侧显示时间、中间显示单集标题、右侧显示电池电量（支持充电、低电量与省电模式颜色）；开启定时关闭后，倒计时显示在定时关闭按钮正上方\n\n### 优化\n\n- 定时关闭现在在退出播放页后继续保持，直到计时结束或退出应用\n- 全屏播放页两侧按钮与进度条对齐更整齐\n- Bangumi 同步更稳定，网络不好时刚改的收藏状态不会再自动改回去\n- 播放稳定性优化\n- 应用内日志记录更清晰，排查问题更方便\n\n### 修复\n\n- 修复部分页面在切换动画还没结束时，侧滑返回没有反应的问题\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswi",
+          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
+          "size": 21073700,
+          "minOSVersion": "26.0"
         }
       ],
       "screenshots": [
@@ -1147,9 +1635,9 @@
         {
           "version": "2.1.0",
           "date": "2027-01-01",
+          "localizedDescription": "### Karaoke mode\r\n\r\nTap the microphone beside **aA** in Immersive to highlight each word as it’s sung. The same setting works in Picture in Picture, even if the floating window is already open. In Classic, you’ll find it under **Options → Display → Karaoke mode**.\r\n\r\nLyric Float remembers your choice. If a song or verse doesn’t have word timings, the app highlights the whole line and switches back automatically when word timings return. The Lock Screen keeps its usual line-by-line view.\r\n\r\nThe microphone button controls highlighting only. Lyric Float doesn’t record audio.\r\n\r\n### Jump to any pa",
           "downloadURL": "https://gh-proxy.com/https://github.com/TristanSibug/LyricFloat/releases/download/v2.1.0/LyricFloat.ipa",
           "size": 2916748,
-          "localizedDescription": "### Karaoke mode\r\n\r\nTap the microphone beside **aA** in Immersive to highlight each word as it’s sung. The same setting works in Picture in Picture, even if the floating window is already open. In Classic, you’ll find it under **Options → Display → Karaoke mode**.\r\n\r\nLyric Float remembers your choice. If a song or verse doesn’t have word timings, the app highlights the whole line and switches back automatically when word timings return. The Lock Screen keeps its usual line-by-line view.\r\n\r\nThe microphone button controls highlighting only. Lyric Float doesn’t record audio.\r\n\r\n### Jump to any pa",
           "minOSVersion": "17.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -1157,19 +1645,19 @@
         {
           "version": "2.0.0",
           "date": "2026-12-24",
+          "localizedDescription": "The new Immersive view follows the song and highlights the current line. Scroll back to catch a verse you missed, then tap **Follow lyrics** to jump back to the line playing now.\r\n\r\n<p align=\"center\">\r\n  <img src=\"https://raw.githubusercontent.com/TristanSibug/LyricFloat/526a8ef2d410f6533dede5f85989ec7d0728f693/docs/screenshots/floating-lyrics-compact.png\" width=\"280\" alt=\"Lyric Float 2.0 with a two-line Picture in Picture window above the Immersive lyrics and playback controls\">\r\n</p>\r\n\r\nYou can play, pause, and skip tracks from Lyric Float. When Spotify allows seeking, tap a lyric to hear th",
           "downloadURL": "https://gh-proxy.com/https://github.com/TristanSibug/LyricFloat/releases/download/v2.0.0/LyricFloat.ipa",
           "size": 2529249,
-          "localizedDescription": "The new Immersive view follows the song and highlights the current line. Scroll back to catch a verse you missed, then tap **Follow lyrics** to jump back to the line playing now.\r\n\r\n<p align=\"center\">\r\n  <img src=\"https://raw.githubusercontent.com/TristanSibug/LyricFloat/526a8ef2d410f6533dede5f85989ec7d0728f693/docs/screenshots/floating-lyrics-compact.png\" width=\"280\" alt=\"Lyric Float 2.0 with a two-line Picture in Picture window above the Immersive lyrics and playback controls\">\r\n</p>\r\n\r\nYou can play, pause, and skip tracks from Lyric Float. When Spotify allows seeking, tap a lyric to hear th",
           "minOSVersion": "17.0"
         },
         {
           "version": "1.0.3",
+          "buildVersion": "24",
           "date": "2026-12-21",
+          "localizedDescription": "On iOS 26, the three-dot button now responds to your touch with Liquid Glass. The Options menu uses the same glass finish and opens with a short animation. If you’ve turned on Reduce Motion, the menu fades in and out instead.\r\n\r\nThe full-width buttons from 1.0.2 are still here. Tap a row once to open its settings, or tap outside the menu to close it. On iOS 17 and 18, the menu keeps its frosted background.\r\n\r\n### Install or update\r\n\r\nSideload **LyricFloat.ipa** with AltStore. If you’re updating, use the same account as before and choose **Keep App Extensions** for Lock Screen lyrics.",
           "downloadURL": "https://gh-proxy.com/https://github.com/TristanSibug/LyricFloat/releases/download/v1.0.3/LyricFloat.ipa",
           "size": 2380587,
-          "localizedDescription": "On iOS 26, the three-dot button now responds to your touch with Liquid Glass. The Options menu uses the same glass finish and opens with a short animation. If you’ve turned on Reduce Motion, the menu fades in and out instead.\r\n\r\nThe full-width buttons from 1.0.2 are still here. Tap a row once to open its settings, or tap outside the menu to close it. On iOS 17 and 18, the menu keeps its frosted background.\r\n\r\n### Install or update\r\n\r\nSideload **LyricFloat.ipa** with AltStore. If you’re updating, use the same account as before and choose **Keep App Extensions** for Lock Screen lyrics.",
           "minOSVersion": "17.0",
-          "buildVersion": "24",
           "buildNumber": "24"
         }
       ]
@@ -1187,9 +1675,9 @@
         {
           "version": "1.9.27",
           "date": "2027-01-01",
+          "localizedDescription": "# MambaKey v1.9.27 · 加固冷启缓存门锁防护、远程开锁防回跳与三端控车一致性\n\n加固冷启动门锁与车况安全：冷启动仅加载本地离线缓存时，不再将默认闭锁状态当成实时车况直接发起解锁，点门锁会先核对车辆最新状态后再操作；统一上电静止缺少挡位码时的安全拦截规则，避免门锁、车窗与哨兵在静止状态下被误拦，行驶中仍保持严格拦截。\n\n进一步收紧远程开锁后 15 秒防回跳保护：兼容车机时钟小幅快走、蓝牙融合包带回解锁前旧状态以及缺少时间戳的增量车况，避免门锁确认解锁后再次跳回「已闭锁」。\n\n同步优化三端多车切换与控车异常恢复：切换车辆时彻底清理上一辆车的在途控车状态与近期成功记录，防止切回后误弹旧超时或跨车吞错；车端迟到超时与重试换号后的失败回执均可准确提示并回滚锁态；修复断连旧蓝牙覆盖新云端同步时间，以及尾门、车窗、充电口盖超时后无法手动重试的问题。\n\n## 如何升级到 v1.9.27\n\n- **Android、iOS、HarmonyOS NEXT 全部旧版用户（构建号低于 27010104）**：**必须先安装 v1.9.27 完整版**。本次三端原生层均包含切车状态清理、迟到回执穿透与蓝牙融合时间保护修复，旧版无法仅靠热更新补齐原生修复。\n- **操作顺序与重签说明**：\n  1. **Android**：保留原应用直接覆盖安装本版 `.apk`（也可在应用内「关于 Mamb",
           "downloadURL": "https://gh-proxy.com/https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.27/MambaKey_v1.9.27_iOS_b27010104_unsigned.ipa",
           "size": 22845493,
-          "localizedDescription": "# MambaKey v1.9.27 · 加固冷启缓存门锁防护、远程开锁防回跳与三端控车一致性\n\n加固冷启动门锁与车况安全：冷启动仅加载本地离线缓存时，不再将默认闭锁状态当成实时车况直接发起解锁，点门锁会先核对车辆最新状态后再操作；统一上电静止缺少挡位码时的安全拦截规则，避免门锁、车窗与哨兵在静止状态下被误拦，行驶中仍保持严格拦截。\n\n进一步收紧远程开锁后 15 秒防回跳保护：兼容车机时钟小幅快走、蓝牙融合包带回解锁前旧状态以及缺少时间戳的增量车况，避免门锁确认解锁后再次跳回「已闭锁」。\n\n同步优化三端多车切换与控车异常恢复：切换车辆时彻底清理上一辆车的在途控车状态与近期成功记录，防止切回后误弹旧超时或跨车吞错；车端迟到超时与重试换号后的失败回执均可准确提示并回滚锁态；修复断连旧蓝牙覆盖新云端同步时间，以及尾门、车窗、充电口盖超时后无法手动重试的问题。\n\n## 如何升级到 v1.9.27\n\n- **Android、iOS、HarmonyOS NEXT 全部旧版用户（构建号低于 27010104）**：**必须先安装 v1.9.27 完整版**。本次三端原生层均包含切车状态清理、迟到回执穿透与蓝牙融合时间保护修复，旧版无法仅靠热更新补齐原生修复。\n- **操作顺序与重签说明**：\n  1. **Android**：保留原应用直接覆盖安装本版 `.apk`（也可在应用内「关于 Mamb",
           "minOSVersion": "17.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -1197,17 +1685,17 @@
         {
           "version": "1.9.26",
           "date": "2027-01-01",
+          "localizedDescription": "# MambaKey v1.9.26 · 修复远程开锁卡顿、锁态回跳与停放后误锁\n\n修复三端远程开锁指令等待卡顿的问题：车端返回控车成功回执后立即落位更新门锁状态，不再空等超时；极少数车端迟到拒控也能及时提示并回滚锁态。网络通道临时重连时，门锁操作会自动补查真实车况。\n\n优化门锁交互与车况状态同步：已有有效门锁状态时，点门锁直接发起解锁或闭锁，不再因停放超过 2 分钟被前置强刷卡住；解锁确认后 15 秒内忽略早于本次操作落位时刻的旧云端锁态快照，避免门锁反复跳回「已闭锁」。停放超过 15 分钟或驻车态蓝牙断连后，门锁与尾门不再灰掉显示「控制待同步」，顶栏也不再误报「挡位待更新」；明确行驶中仍保持安全拦截。同步修复车端小幅时钟偏差导致车况被丢弃、停放超 2 分钟触发先闭锁再开尾门联动误中止，以及门锁超时后的脱困重试路径。\n\n## 如何升级到 v1.9.26\n\n- **Android、iOS、HarmonyOS NEXT 全部旧版用户（构建号低于 27010102）**：**必须先安装 v1.9.26 完整版**。本次远程开锁回执即时结算与迟到失败穿透修复位于三端原生层，旧版无法仅靠热更新完成该项原生修复。\n- **操作顺序与重签说明**：\n  1. **Android**：保留原应用直接覆盖安装本版 `.apk`（也可在应用内「关于 MambaKey → 检查更新」直接下载更新），无",
           "downloadURL": "https://gh-proxy.com/https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.26/MambaKey_v1.9.26_iOS_b27010102_unsigned.ipa",
           "size": 22829533,
-          "localizedDescription": "# MambaKey v1.9.26 · 修复远程开锁卡顿、锁态回跳与停放后误锁\n\n修复三端远程开锁指令等待卡顿的问题：车端返回控车成功回执后立即落位更新门锁状态，不再空等超时；极少数车端迟到拒控也能及时提示并回滚锁态。网络通道临时重连时，门锁操作会自动补查真实车况。\n\n优化门锁交互与车况状态同步：已有有效门锁状态时，点门锁直接发起解锁或闭锁，不再因停放超过 2 分钟被前置强刷卡住；解锁确认后 15 秒内忽略早于本次操作落位时刻的旧云端锁态快照，避免门锁反复跳回「已闭锁」。停放超过 15 分钟或驻车态蓝牙断连后，门锁与尾门不再灰掉显示「控制待同步」，顶栏也不再误报「挡位待更新」；明确行驶中仍保持安全拦截。同步修复车端小幅时钟偏差导致车况被丢弃、停放超 2 分钟触发先闭锁再开尾门联动误中止，以及门锁超时后的脱困重试路径。\n\n## 如何升级到 v1.9.26\n\n- **Android、iOS、HarmonyOS NEXT 全部旧版用户（构建号低于 27010102）**：**必须先安装 v1.9.26 完整版**。本次远程开锁回执即时结算与迟到失败穿透修复位于三端原生层，旧版无法仅靠热更新完成该项原生修复。\n- **操作顺序与重签说明**：\n  1. **Android**：保留原应用直接覆盖安装本版 `.apk`（也可在应用内「关于 MambaKey → 检查更新」直接下载更新），无",
           "minOSVersion": "17.0"
         },
         {
           "version": "1.9.25",
           "date": "2027-01-01",
+          "localizedDescription": "# MambaKey v1.9.25 · 原生支持 iOS 16 与修复鸿蒙热更新\n\niOS 最低支持版本从 17.0 降至 **iOS 16.0**。补齐页面尺寸变化、扫码相机方向与桌面小组件在 iOS 16 上的兼容回退，iOS 16 设备可直接签名安装运行，不再需要第三方兼容工具。iOS 17 及以上保持原有小组件快捷交互；iOS 16 上点击小组件快捷项会打开应用操作。\n\n修复鸿蒙端热更新解密收尾空指针与流式解压状态不同步两处问题，并改为 64 KB 分段校验与解密，消除旧版点击在线热更新时必报「热更密文包校验或解压失败」的故障。\n\n## 如何升级到 v1.9.25\n\n- **鸿蒙用户（全部旧版）与 iOS 16 用户**：**必须先安装 v1.9.25 完整版**。本次修复位于原生层，旧版鸿蒙（构建号低于 27010101）无法直接通过热更新修复该故障。请保留原应用标识和签名身份覆盖安装，无需卸载，本地账号与数据都会保留；装完本版完整 `.hap` 后，后续纯页面更新即可在「关于 MambaKey」直接热更新。\n- **安卓与 iOS 17+ 用户**：已安装 v1.9.23 或 v1.9.24 完整版（构建号 26123101 及以上）的用户，可在「关于 MambaKey」检查更新，通过热更新获取本版页面；安装包早于 v1.9.23 的用户请先安装 v1.9.25 完整",
           "downloadURL": "https://gh-proxy.com/https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.25/MambaKey_v1.9.25_iOS_b27010101_unsigned.ipa",
           "size": 22808338,
-          "localizedDescription": "# MambaKey v1.9.25 · 原生支持 iOS 16 与修复鸿蒙热更新\n\niOS 最低支持版本从 17.0 降至 **iOS 16.0**。补齐页面尺寸变化、扫码相机方向与桌面小组件在 iOS 16 上的兼容回退，iOS 16 设备可直接签名安装运行，不再需要第三方兼容工具。iOS 17 及以上保持原有小组件快捷交互；iOS 16 上点击小组件快捷项会打开应用操作。\n\n修复鸿蒙端热更新解密收尾空指针与流式解压状态不同步两处问题，并改为 64 KB 分段校验与解密，消除旧版点击在线热更新时必报「热更密文包校验或解压失败」的故障。\n\n## 如何升级到 v1.9.25\n\n- **鸿蒙用户（全部旧版）与 iOS 16 用户**：**必须先安装 v1.9.25 完整版**。本次修复位于原生层，旧版鸿蒙（构建号低于 27010101）无法直接通过热更新修复该故障。请保留原应用标识和签名身份覆盖安装，无需卸载，本地账号与数据都会保留；装完本版完整 `.hap` 后，后续纯页面更新即可在「关于 MambaKey」直接热更新。\n- **安卓与 iOS 17+ 用户**：已安装 v1.9.23 或 v1.9.24 完整版（构建号 26123101 及以上）的用户，可在「关于 MambaKey」检查更新，通过热更新获取本版页面；安装包早于 v1.9.23 的用户请先安装 v1.9.25 完整",
           "minOSVersion": "17.0"
         }
       ]
@@ -1259,8 +1747,8 @@
       "name": "MicDrop",
       "bundleIdentifier": "com.maskarauder.micdrop",
       "developerName": "maskarauder",
-      "subtitle": "13.3M · Stream PC audio to your i…",
-      "localizedDescription": "MicDrop streams computer audio to your iPhone over Wi-Fi and can send your iPhone or headset microphone back to desktop apps. It supports Windows 11, macOS, and Linux hosts and works over your local network without an account or cloud service.",
+      "subtitle": "13.3M · 电脑声音传到手机",
+      "localizedDescription": "把电脑声音经 Wi-Fi 传到 iPhone，也能把手机或耳机麦克风送回电脑软件；支持 Windows 11、macOS、Linux 电脑端，本地网络直连、不用账号和云服务。",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MicDrop/icon.webp",
       "tintColor": "#3226D3",
       "category": "utilities",
@@ -1481,9 +1969,9 @@
         {
           "version": "3.9.2",
           "date": "2027-01-01",
+          "localizedDescription": "### Исправлено\n- Windows. Если поставить или снять лайк на телефоне, открытый список «Мне нравится» на компьютере обновится сам. Перезапускать Oni больше не нужно.\n- Windows. В теме «Аканэ» большой плеер теперь сохраняет выбранную прозрачность окна, в том числе с живой обложкой.",
           "downloadURL": "https://gh-proxy.com/https://github.com/D4SuCE/oni-releases/releases/download/v3.9.2/Oni-3.9.2.ipa",
           "size": 7995717,
-          "localizedDescription": "### Исправлено\n- Windows. Если поставить или снять лайк на телефоне, открытый список «Мне нравится» на компьютере обновится сам. Перезапускать Oni больше не нужно.\n- Windows. В теме «Аканэ» большой плеер теперь сохраняет выбранную прозрачность окна, в том числе с живой обложкой.",
           "minOSVersion": "15.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -1491,17 +1979,17 @@
         {
           "version": "3.9.1",
           "date": "2026-12-21",
+          "localizedDescription": "### Исправлено\n- На главной в теме «Аканэ» буквы в названии трека видны целиком. На Windows при наведении на кнопку воспроизведения больше не обрезается левый край красного круга.",
           "downloadURL": "https://gh-proxy.com/https://github.com/D4SuCE/oni-releases/releases/download/v3.9.1/Oni-3.9.1.ipa",
           "size": 7995239,
-          "localizedDescription": "### Исправлено\n- На главной в теме «Аканэ» буквы в названии трека видны целиком. На Windows при наведении на кнопку воспроизведения больше не обрезается левый край красного круга.",
           "minOSVersion": "15.0"
         },
         {
           "version": "3.9.0",
           "date": "2026-12-19",
+          "localizedDescription": "### Добавлено\n- На Windows и iPhone появилась светлая тема «Аканэ» с самураем и красным солнцем. Выбрать её или вернуться к тёмной Oni можно в «Настройки → Оформление → Тема». Музыка продолжит играть. Каждое устройство запоминает свой выбор.\n- В «Аканэ» на Windows значок плейлистов под плюсом открывает список рядом со свёрнутым меню, не сдвигая страницу.\n- На Windows можно настроить прозрачность окна и мини-плеера «Аканэ» от 0 до 80%. У каждой темы свой уровень прозрачности.\n\n### Изменено\n- На вкладке «Плейлисты» в обеих темах сразу видны ваши списки. Кнопки создания и импорта переехали в разд",
           "downloadURL": "https://gh-proxy.com/https://github.com/D4SuCE/oni-releases/releases/download/v3.9.0/Oni-3.9.0.ipa",
           "size": 7995240,
-          "localizedDescription": "### Добавлено\n- На Windows и iPhone появилась светлая тема «Аканэ» с самураем и красным солнцем. Выбрать её или вернуться к тёмной Oni можно в «Настройки → Оформление → Тема». Музыка продолжит играть. Каждое устройство запоминает свой выбор.\n- В «Аканэ» на Windows значок плейлистов под плюсом открывает список рядом со свёрнутым меню, не сдвигая страницу.\n- На Windows можно настроить прозрачность окна и мини-плеера «Аканэ» от 0 до 80%. У каждой темы свой уровень прозрачности.\n\n### Изменено\n- На вкладке «Плейлисты» в обеих темах сразу видны ваши списки. Кнопки создания и импорта переехали в разд",
           "minOSVersion": "15.0"
         }
       ]
@@ -1519,9 +2007,9 @@
         {
           "version": "082.7",
           "date": "2027-01-01",
+          "localizedDescription": "Plozz 2027.1.1 (82.7) — 2027-01-01\nApple version 2026.12.27, build 82.7\n\n<p>\n  <a href=\"https://github.com/brandomoore/Plozz/releases/download/release/082.7/Plozz-AppleSilicon.dmg\"><img src=\"https://raw.githubusercontent.com/brandomoore/Plozz/refs/tags/release/082.7/docs/assets/readme/mac-AppleSilicon.png\" alt=\"Download Plozz for Apple silicon (DMG)\" width=\"216\" /></a>\n  <a href=\"https://github.com/brandomoore/Plozz/releases/download/release/082.7/Plozz-Intel.dmg\"><img src=\"https://raw.githubusercontent.com/brandomoore/Plozz/refs/tags/release/082.7/docs/assets/readme/mac-Intel.png\" alt=\"Downlo",
           "downloadURL": "https://gh-proxy.com/https://github.com/brandomoore/Plozz/releases/download/release/082.7/Plozz-ios-unsigned.ipa",
           "size": 89185126,
-          "localizedDescription": "Plozz 2027.1.1 (82.7) — 2027-01-01\nApple version 2026.12.27, build 82.7\n\n<p>\n  <a href=\"https://github.com/brandomoore/Plozz/releases/download/release/082.7/Plozz-AppleSilicon.dmg\"><img src=\"https://raw.githubusercontent.com/brandomoore/Plozz/refs/tags/release/082.7/docs/assets/readme/mac-AppleSilicon.png\" alt=\"Download Plozz for Apple silicon (DMG)\" width=\"216\" /></a>\n  <a href=\"https://github.com/brandomoore/Plozz/releases/download/release/082.7/Plozz-Intel.dmg\"><img src=\"https://raw.githubusercontent.com/brandomoore/Plozz/refs/tags/release/082.7/docs/assets/readme/mac-Intel.png\" alt=\"Downlo",
           "minOSVersion": "18.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -1529,60 +2017,19 @@
         {
           "version": "082.6",
           "date": "2027-01-01",
+          "localizedDescription": "Plozz 2027.1.1 (82.6) — 2027-01-01\nApple version 2026.12.23, build 82.6\n\nWhat to Test:\n## tvOS\n\nPlozz 2027.1.1 (82.6)\n\nUpdated\n• Live TV loads, imports, and searches large channel lists faster without stalling the screen.\n• Home and network share scans use much less CPU and battery while idling.\n• Animated subtitles render more smoothly with less work during static text and seeks.\n• Media server sessions now identify the Apple device you are playing on.\n• Profile navigation settings stay in sync across devices of the same type.\n\nFixed\n• On Apple TV, large Live TV channel scans no longer crash ",
           "downloadURL": "https://gh-proxy.com/https://github.com/brandomoore/Plozz/releases/download/release/082.6/Plozz-ios-unsigned.ipa",
           "size": 89184199,
-          "localizedDescription": "Plozz 2027.1.1 (82.6) — 2027-01-01\nApple version 2026.12.23, build 82.6\n\nWhat to Test:\n## tvOS\n\nPlozz 2027.1.1 (82.6)\n\nUpdated\n• Live TV loads, imports, and searches large channel lists faster without stalling the screen.\n• Home and network share scans use much less CPU and battery while idling.\n• Animated subtitles render more smoothly with less work during static text and seeks.\n• Media server sessions now identify the Apple device you are playing on.\n• Profile navigation settings stay in sync across devices of the same type.\n\nFixed\n• On Apple TV, large Live TV channel scans no longer crash ",
           "minOSVersion": "18.0"
         },
         {
           "version": "082.4",
           "date": "2026-12-31",
+          "localizedDescription": "Plozz 2026.12.31 (82.4) — 2026-12-31\nApple version 2026.12.23, build 82.4\n\nWhat to Test:\nPlozz 2026.12.31 (82.4)\n\nNew\n• Plozz now generates thumbnails for Personal Videos on network shares. You can turn this off in Artwork settings.\n\nFixed\n• Inconsistent Trakt history could leave Continue Watching empty and shows missing from Upcoming.\n• Completed requests could still show Request instead of Play after the title reached your library.\n• Some Greek subtitles displayed incorrect characters.\n• External Blu-ray subtitles could appear out of sync or load for the wrong title.\n• Library scans could in",
           "downloadURL": "https://gh-proxy.com/https://github.com/brandomoore/Plozz/releases/download/release/082.4/Plozz-ios-unsigned.ipa",
           "size": 87482028,
-          "localizedDescription": "Plozz 2026.12.31 (82.4) — 2026-12-31\nApple version 2026.12.23, build 82.4\n\nWhat to Test:\nPlozz 2026.12.31 (82.4)\n\nNew\n• Plozz now generates thumbnails for Personal Videos on network shares. You can turn this off in Artwork settings.\n\nFixed\n• Inconsistent Trakt history could leave Continue Watching empty and shows missing from Upcoming.\n• Completed requests could still show Request instead of Play after the title reached your library.\n• Some Greek subtitles displayed incorrect characters.\n• External Blu-ray subtitles could appear out of sync or load for the wrong title.\n• Library scans could in",
           "minOSVersion": "18.0"
         }
-      ]
-    },
-    {
-      "name": "Polaris",
-      "bundleIdentifier": "app.polaris.ios",
-      "developerName": "capbeard",
-      "subtitle": "2.0M · 开源应用与侧载雷达",
-      "localizedDescription": "开源应用与侧载雷达，聚合 GitHub 上的开源 iOS 应用与可侧载项目，方便发现和追踪新应用与新版。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Polaris/icon.webp",
-      "tintColor": "#33C18A",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.8.0",
-          "date": "2027-01-01",
-          "localizedDescription": "### 中文\n- 聚焦纯 iOS 开源与侧载生态：全面聚焦 iOS 开源应用体验并移除安卓模块；旧版本中若曾保存其他平台偏好或备份，升级后将自动平滑切换至 iOS，不影响已有收藏与软件源。\n- 中英文双语与 6 大场景专题：新增完整英文界面并默认跟随系统语言自动切换；应用页新增中文圈热门、侧载必备、追番漫画、听歌电台、复古主机、极客自建 6 大精选专题。\n- 更新说明端侧翻译与维护状态微标：在支持的 iOS 系统上可一键调用系统本地翻译英文更新日志；卡片新增「已归档」与「超 1 年未更新」客观状态微标，并支持展示最低系统版本要求。\n- 桌面快捷方式与 60px 立体液态玻璃底栏：支持长按主屏幕图标快捷直达常用页面，展开卡片底部支持原生分享；底栏升级为 60px 立体液态玻璃质感。\n- 搜索与稳定性优化：GitHub 直搜支持跨端项目精确命中 .ipa、短词防误命中与无 .ipa 仓库自动折叠；修复收藏页卡死、巨魔商店误判、.tipa 转签、冷启动分享导入与弱网误弹离线提示。\n\n### English\n- Pure iOS open-source & sideload focus: streamlined exclusively for iOS (legacy prefs and backups migrate smoothly to iOS without losing favor",
-          "downloadURL": "https://gh-proxy.com/https://github.com/capbeard/polaris/releases/download/ipa-v0.8.0/polaris-v0.8.0-unsigned.ipa",
-          "size": 2097589,
-          "minOSVersion": "16.0",
-          "buildVersion": "01-01",
-          "buildNumber": "01-01"
-        },
-        {
-          "version": "0.7.2",
-          "date": "2026-12-30",
-          "localizedDescription": "## 本次变更（Polaris v0.7.2）\n\n### 新增与升级\n- **软件源支持拖拽排序**：当订阅两个及以上软件源时，点击轮播下方更多菜单中的「调整顺序」，即可在半屏抽屉中按住右侧三横手柄自由拖拽排序；新的排列顺序会自动随本地备份与云端同步持久保存。\n- **「添加软件源」面板精简焕新**：输入框置顶成为第一视觉焦点，输入栏为空时右侧按钮自动显示「粘贴并添加」，键入链接后即刻切换为「添加」；下方推荐公开源取消复选框与多步勾选，改为单点胶囊按钮即可一键添加并解析。\n- **设置页令牌入口合二为一**：合并原有的云端同步与独立进阶令牌入口，统一收拢为「云端同步与 GitHub 令牌」，开启云端同步默认自动复用提额配额；仅需只读提额的用户仍可在抽屉底部折叠区单独配置，既有配置无缝保留。\n- **本地搜索支持英文名拼写容错**：搜索英文应用名时允许单字母拼写误差（如少打或误打一个字母仍可精准找回目标应用），同时保持精确命中与同义词联想优先排序。\n\n### 优化与修复\n- **修复 AltStore 官方公开源并无感迁移旧地址**：修正 AltStore 官方公开源直链地址以解决此前无法解析的问题，升级后会自动将老用户已订阅的旧地址无感迁移至新直链并自动去重，无需手动删源重添。\n- **增强严格软件源刷新兼容性**：部分软件源在强制刷新携带防缓存参数时会返回错误状态，现已支持自动回",
-          "downloadURL": "https://gh-proxy.com/https://github.com/capbeard/polaris/releases/download/ipa-v0.7.2/polaris-v0.7.2-unsigned.ipa",
-          "size": 2033994,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.7.1",
-          "date": "2026-12-30",
-          "localizedDescription": "### 新增与升级\n- **软件源升级为横向立体轮播与全尺寸应用流**：已订阅软件源采用类似 Apple Wallet 的横向景深卡片轮播，左右滑动、点按露边卡片或分页圆点即可流畅切换并即时展开下方全尺寸应用卡片；轮播下方配有液态玻璃控制组（添加源、刷新当前源、更多管理），上滑浏览时顶部自动浮现极薄玻璃图标微条，单手即可快速切源。\n- **深浅双色光学玻璃与黑曜石镜面质感**：深色模式全面沉黑至纯黑基底，常规按钮收敛为深炭镜面胶囊配暖金文字，待更新按钮呈现液态鎏金质感；浅色模式底栏与独立工具按钮统一升级为高透水晶液态玻璃，待更新按钮焕新为黑曜石镜面胶囊，主次层次更清晰；全站图标同步收细，顶栏去除冗余横线与厚重模糊。\n- **新增自定义安装器（URL Scheme 模板）**：可在「设置 → 默认签名工具」底部按需添加自定义安装器名称与协议模板，兼容更多第三方签名与安装工具，并随本地备份与云端同步自动保留。\n- **云端同步令牌自动复用提额**：开启 GitHub Gist 云端同步后，应用更新核对与 GitHub 搜索将自动复用同步令牌，直接享有每小时 5,000 次公开接口配额，无需重复填写；仍支持单独配置只读令牌覆盖。\n\n### 优化与修复\n- **收藏页宽屏布局与清爽提醒**：桌面宽屏下「有新版本」区域升级为与下方一致的双列卡片，展开更新说明互不撑高；移除易造成延迟打扰的本地",
-          "downloadURL": "https://gh-proxy.com/https://github.com/capbeard/polaris/releases/download/ipa-v0.7.1/polaris-v0.7.1-unsigned.ipa",
-          "size": 2032607,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Polaris/images/main.webp"
       ]
     },
     {
@@ -1620,9 +2067,9 @@
         {
           "version": "27.1.0",
           "date": "2027-01-01",
+          "localizedDescription": "## 更新内容\n\n- 配置备份新增代理组图标。恢复时可保留或替换同名组已有的图标。\n- 首次连接成功后后台静默检查软路由备份。\n- 原生规则页支持刷新规则提供者。\n- 修复原生页面的旗帜显示问题。\n- 优化连接页搜索和筛选组件。\n- 优化 Zashboard 与原生面板的设置同步。\n- 统一通知弹窗和 YAML 编辑器的深浅色配色。\n- 优化连接列表、规则搜索、实时日志和批量测速的性能。\n- 修复了已知问题。\n\n## 版本信息\n\n- 版本：27.1\n- 平台：Android 7.0+、iOS 18+\n- Android 通用 APK SHA-256：`e44a0c5cba937ca0097a73cd0cf31e6e7d469ef17de483a0b0711cd7de51d4d1`\n- Android ARM64 APK SHA-256：`17f8e7966d1c23eca4bd4dd8ea8249e9eda97d198e7d4b2c53db901bce35363e`\n- Android x86_64 APK SHA-256：`04c34d3840097b88e8eaad7ffb28ad6b903c9ec367c25a6000071717b9b454f6`\n- iOS IPA SHA-256：`3f8f9da19cc3121b543ad31e3d90d203ffd518a43dc0b",
           "downloadURL": "https://gh-proxy.com/https://github.com/CanMoqiu/Proxly/releases/download/v27.1.0/Proxly-iOS-27.1.ipa",
           "size": 23870696,
-          "localizedDescription": "## 更新内容\n\n- 配置备份新增代理组图标。恢复时可保留或替换同名组已有的图标。\n- 首次连接成功后后台静默检查软路由备份。\n- 原生规则页支持刷新规则提供者。\n- 修复原生页面的旗帜显示问题。\n- 优化连接页搜索和筛选组件。\n- 优化 Zashboard 与原生面板的设置同步。\n- 统一通知弹窗和 YAML 编辑器的深浅色配色。\n- 优化连接列表、规则搜索、实时日志和批量测速的性能。\n- 修复了已知问题。\n\n## 版本信息\n\n- 版本：27.1\n- 平台：Android 7.0+、iOS 18+\n- Android 通用 APK SHA-256：`e44a0c5cba937ca0097a73cd0cf31e6e7d469ef17de483a0b0711cd7de51d4d1`\n- Android ARM64 APK SHA-256：`17f8e7966d1c23eca4bd4dd8ea8249e9eda97d198e7d4b2c53db901bce35363e`\n- Android x86_64 APK SHA-256：`04c34d3840097b88e8eaad7ffb28ad6b903c9ec367c25a6000071717b9b454f6`\n- iOS IPA SHA-256：`3f8f9da19cc3121b543ad31e3d90d203ffd518a43dc0b",
           "minOSVersion": "18.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -1630,20 +2077,42 @@
         {
           "version": "26.15.0",
           "date": "2026-12-31",
+          "localizedDescription": "## 更新内容\n\n- 新增对标 Zashboard 的原生代理、连接、规则和日志功能，以及代理组图标管理。\n- 新增并优化外观主题设置，包括悬浮底栏、底栏效果和切换动画。\n- 新增软路由配置备份与恢复。\n- 优化首次引导的外观与面板设置。\n- 优化首页刷新与图表性能。\n- 优化缓存清理，减少网页面板的重复占用。\n- 优化 Android 应用内更新的安装包选择。\n- 修复了已知问题。\n\n## 版本信息\n\n- 版本：26.15\n- 平台：Android 7.0+、iOS 18+\n- Android APK（通用）SHA-256：`f47e5b27e59236eb9c9907fb32b0c9ee92f2d2d82affb53f9685885f1ea98623`\n- Android APK（arm64-v8a）SHA-256：`52d107ab53ae52ffca6eb2a2aee23a558f5742b01e1decc83fc02f11d42d4dc2`\n- Android APK（x86_64）SHA-256：`ed9c1e1680ac667d147549483fdec2e55fd02eb5d0f4b20df866099cb714e8fa`\n- iOS IPA SHA-256：`55df5768ea16644351c9c8675281ace4f98652690763aa8ee92df",
           "downloadURL": "https://gh-proxy.com/https://github.com/CanMoqiu/Proxly/releases/download/v26.15.0/Proxly-iOS-26.15.ipa",
           "size": 23582908,
-          "localizedDescription": "## 更新内容\n\n- 新增对标 Zashboard 的原生代理、连接、规则和日志功能，以及代理组图标管理。\n- 新增并优化外观主题设置，包括悬浮底栏、底栏效果和切换动画。\n- 新增软路由配置备份与恢复。\n- 优化首次引导的外观与面板设置。\n- 优化首页刷新与图表性能。\n- 优化缓存清理，减少网页面板的重复占用。\n- 优化 Android 应用内更新的安装包选择。\n- 修复了已知问题。\n\n## 版本信息\n\n- 版本：26.15\n- 平台：Android 7.0+、iOS 18+\n- Android APK（通用）SHA-256：`f47e5b27e59236eb9c9907fb32b0c9ee92f2d2d82affb53f9685885f1ea98623`\n- Android APK（arm64-v8a）SHA-256：`52d107ab53ae52ffca6eb2a2aee23a558f5742b01e1decc83fc02f11d42d4dc2`\n- Android APK（x86_64）SHA-256：`ed9c1e1680ac667d147549483fdec2e55fd02eb5d0f4b20df866099cb714e8fa`\n- iOS IPA SHA-256：`55df5768ea16644351c9c8675281ace4f98652690763aa8ee92df",
           "minOSVersion": "18.0"
         },
         {
           "version": "26.14.0",
+          "buildVersion": "43",
           "date": "2026-12-22",
+          "localizedDescription": "## 更新内容\n\n- 新增 OpenClash 离线演示，支持体验首页、代理和连接功能。\n- 新增应用配置备份与恢复，支持迁移设备档案、使用偏好和首页布局。\n- 初步支持 sing-box 和 PassWall，提供服务运行管理功能。\n- 代理与连接页面统一使用 Zashboard。\n- 新增应用缓存清理功能。\n- 支持选择接收正式版或测试版更新。\n- 优化 YAML 配置编辑与文件管理。\n- Android 新增分架构安装包，减小下载体积。\n- 修复了已知问题。\n\n## 重要说明\n\n- Android 提供通用包、ARM64 和 x86_64 三种安装包，任选其一即可。不确定设备架构时请选择通用包。\n\n## 版本信息\n\n- 版本：26.14\n- 平台：Android 7.0+、iOS 18+\n- Android APK（通用）SHA-256：`2c557fb6049646cb81f05ac113cfebc8c54019d2827efc87d18cf6bb103d9385`\n- Android APK（arm64-v8a）SHA-256：`ce3e968f903d9e49ff17c04504ee7dbb2f1e37281168b7ee7ed4c38ce6a403db`\n- Android APK（x86_64）SHA-256：`142a34265c87d81bc53cf795288",
           "downloadURL": "https://gh-proxy.com/https://github.com/CanMoqiu/Proxly/releases/download/v26.14.0/Proxly-iOS-26.14.ipa",
           "size": 22959297,
-          "localizedDescription": "## 更新内容\n\n- 新增 OpenClash 离线演示，支持体验首页、代理和连接功能。\n- 新增应用配置备份与恢复，支持迁移设备档案、使用偏好和首页布局。\n- 初步支持 sing-box 和 PassWall，提供服务运行管理功能。\n- 代理与连接页面统一使用 Zashboard。\n- 新增应用缓存清理功能。\n- 支持选择接收正式版或测试版更新。\n- 优化 YAML 配置编辑与文件管理。\n- Android 新增分架构安装包，减小下载体积。\n- 修复了已知问题。\n\n## 重要说明\n\n- Android 提供通用包、ARM64 和 x86_64 三种安装包，任选其一即可。不确定设备架构时请选择通用包。\n\n## 版本信息\n\n- 版本：26.14\n- 平台：Android 7.0+、iOS 18+\n- Android APK（通用）SHA-256：`2c557fb6049646cb81f05ac113cfebc8c54019d2827efc87d18cf6bb103d9385`\n- Android APK（arm64-v8a）SHA-256：`ce3e968f903d9e49ff17c04504ee7dbb2f1e37281168b7ee7ed4c38ce6a403db`\n- Android APK（x86_64）SHA-256：`142a34265c87d81bc53cf795288",
           "minOSVersion": "18.0",
-          "buildVersion": "43",
           "buildNumber": "43"
+        }
+      ]
+    },
+    {
+      "name": "Pudd1e",
+      "bundleIdentifier": "com.poth0le.app",
+      "developerName": "uirusu1234sub-dev",
+      "subtitle": "26.7M · 系统隐藏设置开关",
+      "localizedDescription": "MobileGestalt 定制工具：不越狱开关隐藏功能（灵动岛常显、主屏幕条、液态玻璃、机型伪装等），改前自动备份可逐项撤销，界面含简体中文，需 iOS 26。仅发布包。未签名 IPA，需签名后安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/uirusu1234sub-dev?size=256",
+      "tintColor": "#31D628",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "27.1",
+          "date": "2027-01-01",
+          "localizedDescription": "Pudd1e 27.1 Beta 1（プレリリース／ベータ版）\n\nこれは試作品です。正式版は 27 です。新しく追加した項目には、実機でまだ確認できていないものがあります。変更前にバックアップを取り、自己責任で使ってください。\n\n## 変更点\n1. スクリーンタイムの無効化（ツール＞管理）\n2. 解像度変更（全iPhone・全iPadのプリセットと手動設定）\n3. アニメーション速度（ツール＞カスタマイズ）\n4. iPad向け表示調整（その他のツール）\n5. 警告と共有の挙動（ツール＞管理）\n6. Apple Watchペアリング互換（ツール＞管理）\n7. フォントプロファイル作成（ツール＞作成）\n8. 改造レシピ取り込み（ツール＞管理）\n9. NFCタグ読み書き（その他のツール）\n10. 暗号化ファイル金庫（その他のツール）\n11. ツール＞管理の「個別設定」を削除\n12. ソフトウェアアップデート確認がプレリリースも探すようになりました（ベータ版のみ。正式版ではベータを更新として表示しません）\n\niOS / iPadOS 26.0以降、Bundle ID は com.poth0le.app（正式版と同じ）です。\n\n---\n\nPudd1e 27.1 Beta 1 (pre-release / beta)\n\nThis is a test build. The current rel",
+          "downloadURL": "https://gh-proxy.com/https://github.com/uirusu1234sub-dev/Pudd1e-releases/releases/download/v27.1-beta1/Pudd1e-27.1-Beta1.ipa",
+          "size": 28018966,
+          "minOSVersion": "26.0",
+          "buildVersion": "01-01",
+          "buildNumber": "01-01"
         }
       ]
     },
@@ -1660,25 +2129,25 @@
         {
           "version": "2.7.5",
           "date": "2027-01-01",
+          "localizedDescription": "## v2.7.5: Sign-in gets past Apple's error -20970\n\n### Fixed\n- **Sign-in gets past Apple's error -20970**, \"Your account information was entered incorrectly\". Since 1 January 2027 Apple refuses the serial number SideInstaller 2.7.3 and 2.7.4 signed in with, whatever the address, so your account and your password are fine. SideInstaller now uses another one, as iLoader 2.4.9 does. Apple may ask for a verification code again.\n- **SideStore gets the new number too.** Installing it again with SideInstaller replaces the old one, also in a SideStore you've already opened.\n- With the old number typed",
           "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa",
           "size": 14078940,
-          "localizedDescription": "## v2.7.5: Sign-in gets past Apple's error -20970\n\n### Fixed\n- **Sign-in gets past Apple's error -20970**, \"Your account information was entered incorrectly\". Since 1 January 2027 Apple refuses the serial number SideInstaller 2.7.3 and 2.7.4 signed in with, whatever the address, so your account and your password are fine. SideInstaller now uses another one, as iLoader 2.4.9 does. Apple may ask for a verification code again.\n- **SideStore gets the new number too.** Installing it again with SideInstaller replaces the old one, also in a SideStore you've already opened.\n- With the old number typed",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
         },
         {
           "version": "2.7.4",
           "date": "2026-12-30",
+          "localizedDescription": "## v2.7.4: Very large sources no longer hang Sources\n\n### Fixed\n- **A very large source no longer hangs Sources** (#280). With a source of some 11,000 apps the page built a row for every app at once and decoded every icon at full size, so iOS closed SideInstaller a few seconds after the page was opened, every time, and the source could not be removed. The list now builds only the rows on screen, icons are decoded at the size they are drawn, off the main thread, and the list of apps is sorted once per change, not on every redraw.",
           "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
-          "size": 14075619,
-          "localizedDescription": "## v2.7.4: Very large sources no longer hang Sources\n\n### Fixed\n- **A very large source no longer hangs Sources** (#280). With a source of some 11,000 apps the page built a row for every app at once and decoded every icon at full size, so iOS closed SideInstaller a few seconds after the page was opened, every time, and the source could not be removed. The list now builds only the rows on screen, icons are decoded at the size they are drawn, off the main thread, and the list of apps is sorted once per change, not on every redraw."
+          "size": 14075619
         },
         {
           "version": "2.7.3",
           "date": "2026-12-28",
+          "localizedDescription": "## v2.7.3: Sign-in gets past error -29004\n\n### Fixed\n- **Sign-in no longer stops at error -29004**, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in.\n- **A new SideStore installed by SideInstaller gets the same serial number**, so its own sign-in shouldn't stop there either. A SideStore you've already opened is left as it is: the [README](https://github.com/FrizzleM/SideInstaller#sign-in-",
           "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
-          "size": 14065473,
-          "localizedDescription": "## v2.7.3: Sign-in gets past error -29004\n\n### Fixed\n- **Sign-in no longer stops at error -29004**, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in.\n- **A new SideStore installed by SideInstaller gets the same serial number**, so its own sign-in shouldn't stop there either. A SideStore you've already opened is left as it is: the [README](https://github.com/FrizzleM/SideInstaller#sign-in-"
+          "size": 14065473
         }
       ]
     },
@@ -1859,90 +2328,6 @@
       ]
     },
     {
-      "name": "Yorin 夜輪",
-      "bundleIdentifier": "app.yorin.ios",
-      "developerName": "yorinapp",
-      "subtitle": "67.2M · 漫画动漫影视聚合",
-      "localizedDescription": "漫画、韩漫、动漫与影视聚合应用，一个应用里看多种内容，需自备可用源。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/yorinapp?size=256",
-      "tintColor": "#CF5739",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.23.6",
-          "date": "2027-01-01",
-          "downloadURL": "https://gh-proxy.com/https://github.com/yorinapp/yorin-ios/releases/download/v0.23.6-99/app.yorin.ios.friends.ipa",
-          "size": 70484457,
-          "buildVersion": "01-01",
-          "buildNumber": "01-01",
-          "localizedDescription": "## Yorin 0.23.6 (99)\n\nMore wiki repository links work, Seanime TypeScript extensions run, and Mana books open in Books.\n\n### New\n\n- **Seanime:** extensions written in TypeScript now run, for manga, streaming and torrents.\n- **Mana books:** Mana book sources open in Books, for HTML and text chapters.\n\n### Improved\n\n- **Repository links:** links from the community wiki that keep their list on a gh-pages branch, a versioned plugins branch or behind a repo.json now add, for Aidoku, LNReader, Mana, Paperback and Mihon repositories.\n- **Seanime:** extensions get the page-reading helpers they expect.",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.23.4",
-          "date": "2026-12-31",
-          "downloadURL": "https://gh-proxy.com/https://github.com/yorinapp/yorin-ios/releases/download/v0.23.4-97/app.yorin.ios.friends.ipa",
-          "size": 70395919,
-          "buildVersion": "97",
-          "buildNumber": "97",
-          "localizedDescription": "## Yorin 0.23.4 (97)\n\nMore kinds of repository links, one row per source, and Suggestions on series pages.\n\n### New\n\n- **Adding repositories:** almost every repository link now works, including folder links, project pages and app install links, with one Add repository screen and a pick list.\n- **More formats:** Paperback, Mana, Suwatte, Seanime, IReader, Sora and Hayase repositories. Kotatsu, Shosetsu, Tsundoku and other IReader extensions work through a Yorin Server 0.1.13 or newer.\n- **Seanime marketplaces:** their anime sources are in Get more, Browse and the episode picker, sources you onl",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.23.3",
-          "date": "2026-12-29",
-          "downloadURL": "https://gh-proxy.com/https://github.com/yorinapp/yorin-ios/releases/download/v0.23.3-96/app.yorin.ios.friends.ipa",
-          "size": 69280622,
-          "buildVersion": "96",
-          "buildNumber": "96",
-          "localizedDescription": "## Yorin 0.23.3 (96)\n\nSteadier streaming and a source health fix.\n\n### Fixed\n\n- **Sources:** a source is no longer marked broken over one stored series, and a failed health check is ignored when real browsing just worked.\n- **Streaming:** a stream that hiccups is retried, or recovered mid-play, before the player moves to another one. Add-ons get more time to answer, anime add-on lookups try another id when one finds nothing, TorBox picks the right episode in a season pack, and links that aren't cached yet are never autoplayed.",
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "包裹助手",
-      "bundleIdentifier": "com.muxui.ParcelHelper",
-      "developerName": "O96u",
-      "subtitle": "6.4M · 开源快递管理 · 取件码 / 物流…",
-      "localizedDescription": "用 SwiftUI 写的开源 iPhone 快递管理工具，整理取件码、运单号、驿站和物流轨迹，按待取 / 在途 / 签收 / 已取分类管理。支持淘宝、京东、菜鸟、拼多多、丰巢、小米等平台的订单与物流同步（需在设置里自行登录授权，且不保证所有订单都能读到），复制取件短信后打开 App 可确认导入。提供取件统计、常用驿站、灵动岛与锁屏实时活动、主屏小组件，前台同步发现派送/到站/签收时发本地通知。数据默认只存本机沙盒，换 Bundle ID 或卸载前请备份。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/app-parcelhelper.png",
-      "tintColor": "#5CCE2B",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.3.11",
-          "date": "2027-01-01",
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.11/ParcelHelper.ipa",
-          "size": 6683667,
-          "localizedDescription": "# ParcelHelper v1.3.11\n\n### 修复\n\n- 京东订单列表与物流详情显示不一致时，优先识别明确的取消状态，防止旧分页数据重新导入已取消订单。再次同步时会纠正能唯一匹配的误导入包裹，保留拆单和多账号共享包裹。\n- 修复抖音商城点击「重新登录」后还没输入账号就自动返回的问题。重新登录时清理当前账号的旧会话，验证新登录凭证后再完成授权，不影响其他账号。\n\n## 安装说明\n- `ParcelHelper.ipa` 是未签名 IPA，需要自行签名后安装。\n- 第三方签名可能影响系统通知、实时活动和快捷指令。",
-          "minOSVersion": "17.0",
-          "buildVersion": "01-01",
-          "buildNumber": "01-01"
-        },
-        {
-          "version": "1.3.10",
-          "date": "2026-12-31",
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.10/ParcelHelper.ipa",
-          "size": 6667436,
-          "localizedDescription": "# ParcelHelper v1.3.10\n\n### 新增\n\n- 京东快递收件与京东购物订单分开同步。顺丰速运支持独立登录、收件列表和运单详情查询，并通过顺丰官网查询单件与批量物流轨迹。已获得对应接口授权的账号还可单独配置原生轨迹查询。\n\n### 修复\n\n- 抖音商城开启独立授权并成功查询后，可在网页会话丢失时从本机钥匙串恢复有效登录信息。即使首页提示登录，也会先验证同一账号的有效商城会话。关闭授权、重新登录或解绑时清除对应会话。\n- 自动同步和详情刷新不再占用手动查件历史。承运商轨迹可与菜鸟、拼多多的待取件信息合并，旧轨迹不会被当作新进度。\n- 改进取消订单和缺少时间、物流依据的历史记录筛选。部分分页失败、验证和限流不再统一按完整成功展示。\n\n### 调整\n\n- 京东快递和顺丰根据已有活跃运单覆盖情况继续翻页。后台使用轻量收件列表，不加载顺丰网页。相同查询共享在途请求，顺丰批量和单件查询短时复用同账号的结果。\n- 移除不可用的免费公开物流接口和设置开关。手动、自动和后台查件统一按承运商和来源平台查询，缺少轨迹时使用已授权的菜鸟账号补查，保留已配置的快递鸟和快递100作为备用。已保存的历史包裹不受影响。\n\n## 安装说明\n- `ParcelHelper.ipa` 是未签名 IPA，需要自行签名后安装。\n- 第三方签名可能影响系统通知、实时活动和快捷指令。",
-          "minOSVersion": "17.0",
-          "buildVersion": "26-12-31",
-          "buildNumber": "26-12-31"
-        },
-        {
-          "version": "1.3.9",
-          "date": "2026-12-31",
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.9/ParcelHelper.ipa",
-          "size": 6556138,
-          "localizedDescription": "# ParcelHelper v1.3.9\n\n### 调整\n\n- 抖音、小米商城和华为商城遇到登录未确认且尚未取得包裹时，可在前台刷新官方页面重试一次。重新登录后清理旧的同步失败等待时间。\n- 后台轮流检查已授权的菜鸟和拼多多驿站首屏列表，不在后台打开登录页。实际执行时间由 iOS 决定。\n- 对已关联多个账号的同一运单，前台可合并菜鸟和拼多多返回的不同物流节点，并补充待取件码。\n- 账号页分别显示登录与最近一次查询结果，拼多多购物订单和驿站单独显示。遇到访问限制时暂缓请求，保留登录信息。\n- 手动刷新扩大活跃订单和运单的查询范围，自动刷新分批轮询。优先检查待取件和在途包裹，同时给新订单留出查询名额。\n- 抖音商城、华为商城和小米商城按订单暂存已取得的物流，切换后台时保存有效结果，回到前台后跳过已取得轨迹的订单。\n\n### 修复\n\n- 菜鸟合并重复补查，同步分页异常时保留已有结果。状态和轨迹均为空时，缺少物流依据的旧记录归入「其他」并显示「暂无物流」，不再默认算作在途。保留已确认的物流事件和取件信息。\n- 拼多多支持「2号柜123456」「A区3号柜 123456」等柜位码，从匹配的最新物流节点和柜机信息补取，避免沿用其他包裹的取件码。\n- 抖音商城可在账号页单独开启「授权此账号查询抖音商城」，使用该账号登录会话通过原生请求读取订单和物流。默认关闭，解绑或重新登录后需再次开启。\n\n",
-          "minOSVersion": "17.0",
-          "buildVersion": "12-31",
-          "buildNumber": "12-31"
-        }
-      ]
-    },
-    {
       "name": "去OreUI打包",
       "bundleIdentifier": "com.hyni.oreuipatcher",
       "developerName": "Xiaobumoxie",
@@ -1955,9 +2340,9 @@
         {
           "version": "1.10.3",
           "date": "2027-01-01",
+          "localizedDescription": "## 去OreUI打包 v1.10.3\n\nv1.10.3（build 94）改进了保存安全、光影导出状态和鸣谢信息。\n\n### 保存与导出\n\n- 生成新 IPA 时不再覆盖已有文件。图形界面遇到同名产物会自动使用 `_2`、`_3` 等新文件名；命令行会拒绝已存在的输出路径，也会拒绝输入和输出指向同一文件。\n- IPA 已保存但光影包导出失败时，保留 IPA 并显示「部分成功」；在光影导出前取消也会保留 IPA。\n- 光影包导出支持中途取消，并清理临时文件；需要导出光影包时，保存完成前不会提前显示 100%。\n- 已处理文件只按实际产物后缀及有效编号识别，避免把普通文件误判为成品。\n- 修复 ZIP 中央目录压缩方式：原 IPA 的主程序条目以 Store（未压缩）保存时，重写后中央目录会正确记录 Deflate，输出 IPA 可通过 ZIP 校验。\n\n### 鸣谢\n\n- 「测试与反馈」新增梓柒。\n- 「特别鸣谢」新增梓柒（为项目提供技术支持）。\n- 贡献者链接新增「梓柒的 B 站空间」：<https://b23.tv/yG67UCA>\n\n### 版本与安装\n\n- 版本显示为 1.10.3 (94)。\n- 下载 `OreUI-Patcher-1.10.3.ipa`。\n- 未越狱的 iPhone / iPad：用你自己的证书重签（Sideloadly / AltStore / ESi",
           "downloadURL": "https://gh-proxy.com/https://github.com/Xiaobumoxie/oreui-patcher-ios/releases/download/v1.10.3/OreUI-Patcher-1.10.3.ipa",
           "size": 609206,
-          "localizedDescription": "## 去OreUI打包 v1.10.3\n\nv1.10.3（build 94）改进了保存安全、光影导出状态和鸣谢信息。\n\n### 保存与导出\n\n- 生成新 IPA 时不再覆盖已有文件。图形界面遇到同名产物会自动使用 `_2`、`_3` 等新文件名；命令行会拒绝已存在的输出路径，也会拒绝输入和输出指向同一文件。\n- IPA 已保存但光影包导出失败时，保留 IPA 并显示「部分成功」；在光影导出前取消也会保留 IPA。\n- 光影包导出支持中途取消，并清理临时文件；需要导出光影包时，保存完成前不会提前显示 100%。\n- 已处理文件只按实际产物后缀及有效编号识别，避免把普通文件误判为成品。\n- 修复 ZIP 中央目录压缩方式：原 IPA 的主程序条目以 Store（未压缩）保存时，重写后中央目录会正确记录 Deflate，输出 IPA 可通过 ZIP 校验。\n\n### 鸣谢\n\n- 「测试与反馈」新增梓柒。\n- 「特别鸣谢」新增梓柒（为项目提供技术支持）。\n- 贡献者链接新增「梓柒的 B 站空间」：<https://b23.tv/yG67UCA>\n\n### 版本与安装\n\n- 版本显示为 1.10.3 (94)。\n- 下载 `OreUI-Patcher-1.10.3.ipa`。\n- 未越狱的 iPhone / iPad：用你自己的证书重签（Sideloadly / AltStore / ESi",
           "minOSVersion": "12.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -1965,17 +2350,17 @@
         {
           "version": "1.10.2",
           "date": "2027-01-01",
+          "localizedDescription": "## 去OreUI打包 v1.10.2\n\nv1.10.2（build 90）加强了更新校验，并扩展了「仅光影」模式对 Minecraft 1.27 预览版和多平台光影合集包的支持。\n\n### 更新检查\n\n- 更新地址只接受 GitHub 的 HTTPS 发布地址，拒绝明文 HTTP、其他域名和非本仓库的发布路径；下载重定向同样会校验。\n- 更新包必须带有并匹配 SHA-256 摘要；缺少摘要、摘要格式错误或文件哈希不一致都会拒绝。没有可安全自动下载的更新包时，更新面板会提示前往发布页手动下载。\n\n### 仅光影\n\n- 支持读取、写入和转换 material v28：v22/v23/v25/v26 的旧光影包可自动转换到 Minecraft 1.27 预览版的 v28.0。v28 暂不支持降级转换到旧版本。\n- 兼容带 `//`、块注释或 BOM 的 `manifest.json`。\n- 支持多平台合集包：会自动列出里面包含的 `.mcpack`，优先显示 iOS/Hynis 版本；存在标准版、Lite 等多个版本时会让你选择。\n- 光影包管理更清楚：更换或移除时会删除 App 数据目录里对应的文件；可以一次清理全部已保存光影包；当前选择会被记住。\n\n### 其他\n\n- 贡献者链接更新为「xiaoli 的 B 站空间」。\n- 版本显示为 1.10.2 (90)。\n\n### 安装\n\n1",
           "downloadURL": "https://gh-proxy.com/https://github.com/Xiaobumoxie/oreui-patcher-ios/releases/download/v1.10.2/OreUI-Patcher-1.10.2.ipa",
           "size": 607148,
-          "localizedDescription": "## 去OreUI打包 v1.10.2\n\nv1.10.2（build 90）加强了更新校验，并扩展了「仅光影」模式对 Minecraft 1.27 预览版和多平台光影合集包的支持。\n\n### 更新检查\n\n- 更新地址只接受 GitHub 的 HTTPS 发布地址，拒绝明文 HTTP、其他域名和非本仓库的发布路径；下载重定向同样会校验。\n- 更新包必须带有并匹配 SHA-256 摘要；缺少摘要、摘要格式错误或文件哈希不一致都会拒绝。没有可安全自动下载的更新包时，更新面板会提示前往发布页手动下载。\n\n### 仅光影\n\n- 支持读取、写入和转换 material v28：v22/v23/v25/v26 的旧光影包可自动转换到 Minecraft 1.27 预览版的 v28.0。v28 暂不支持降级转换到旧版本。\n- 兼容带 `//`、块注释或 BOM 的 `manifest.json`。\n- 支持多平台合集包：会自动列出里面包含的 `.mcpack`，优先显示 iOS/Hynis 版本；存在标准版、Lite 等多个版本时会让你选择。\n- 光影包管理更清楚：更换或移除时会删除 App 数据目录里对应的文件；可以一次清理全部已保存光影包；当前选择会被记住。\n\n### 其他\n\n- 贡献者链接更新为「xiaoli 的 B 站空间」。\n- 版本显示为 1.10.2 (90)。\n\n### 安装\n\n1",
           "minOSVersion": "12.0"
         },
         {
           "version": "1.10.1",
           "date": "2027-01-01",
+          "localizedDescription": "## 去OreUI打包 v1.10.1\n\nv1.10.1（build 86）重点改进了新 UI 的布局、单选处理目标和可读性，同时让 iOS 12/13 继续使用完整的经典界面。\n\n### 新增与改进\n\n- **新 UI 布局**：iPad、横屏和 iPhone Duo 展开态使用双栏布局，左右列按内容自然高度排列，不再强制等高；「鸣谢」「设置」「调试」不再被拉长。IPA 列表设置最大高度，文件较多时在卡片内滚动。\n- **资源入口整合**：移除标题下方突兀的快捷药丸按钮，GitHub 仓库和下载成品包统一收进「资源」卡片；导航栏不再重复放 GitHub 图标。\n- **可读性**：版本标识、简介、处理模式说明、开关与日志说明、鸣谢角色标签统一提升字号与对比度，支持动态字体和增强对比度。\n- **新 UI 单选目标**：点击已选 IPA 可以取消选择，点击其他 IPA 切换目标；未选择任何 IPA 时底部主操作条向下滑出隐藏，检测按钮禁用。单选圆环与多选复选框统一为 20pt 自绘控件。\n- **多选管理**：多选模式使用方形复选框，保留批量处理、批量删除和退出多选；退出后恢复单选目标，单选与多选互不混淆。\n- **iOS 14+ 新 UI 开关**：仅 iOS 14.0 及以上显示「新 UI 风格」开关，默认开启，关闭后立即恢复经典界面并记住选择。iOS 12/13 不显示该开关",
           "downloadURL": "https://gh-proxy.com/https://github.com/Xiaobumoxie/oreui-patcher-ios/releases/download/v1.10.1/OreUI-Patcher-1.10.1.ipa",
           "size": 592142,
-          "localizedDescription": "## 去OreUI打包 v1.10.1\n\nv1.10.1（build 86）重点改进了新 UI 的布局、单选处理目标和可读性，同时让 iOS 12/13 继续使用完整的经典界面。\n\n### 新增与改进\n\n- **新 UI 布局**：iPad、横屏和 iPhone Duo 展开态使用双栏布局，左右列按内容自然高度排列，不再强制等高；「鸣谢」「设置」「调试」不再被拉长。IPA 列表设置最大高度，文件较多时在卡片内滚动。\n- **资源入口整合**：移除标题下方突兀的快捷药丸按钮，GitHub 仓库和下载成品包统一收进「资源」卡片；导航栏不再重复放 GitHub 图标。\n- **可读性**：版本标识、简介、处理模式说明、开关与日志说明、鸣谢角色标签统一提升字号与对比度，支持动态字体和增强对比度。\n- **新 UI 单选目标**：点击已选 IPA 可以取消选择，点击其他 IPA 切换目标；未选择任何 IPA 时底部主操作条向下滑出隐藏，检测按钮禁用。单选圆环与多选复选框统一为 20pt 自绘控件。\n- **多选管理**：多选模式使用方形复选框，保留批量处理、批量删除和退出多选；退出后恢复单选目标，单选与多选互不混淆。\n- **iOS 14+ 新 UI 开关**：仅 iOS 14.0 及以上显示「新 UI 风格」开关，默认开启，关闭后立即恢复经典界面并记住选择。iOS 12/13 不显示该开关",
           "minOSVersion": "12.0"
         }
       ]
@@ -2015,9 +2400,9 @@
         {
           "version": "1.71.1",
           "date": "2027-01-01",
+          "localizedDescription": "### Fixed\n\n- App 开久了会越来越卡、内存越用越多：看过的图片和头像离开画面后不再一直累积，停在首页不动时也一样。",
           "downloadURL": "https://gh-proxy.com/https://github.com/Carinoasd/tsdm_client/releases/download/v1.71.1/tsdm_client.ipa",
           "size": 31562121,
-          "localizedDescription": "### Fixed\n\n- App 开久了会越来越卡、内存越用越多：看过的图片和头像离开画面后不再一直累积，停在首页不动时也一样。",
           "minOSVersion": "13.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -2025,17 +2410,17 @@
         {
           "version": "1.71.0",
           "date": "2026-12-29",
+          "localizedDescription": "### Added\n\n- 游戏中心：「我的」里的游戏中心改为原生页面，可按分类浏览、搜索游戏，收藏常玩的游戏，并显示最近玩过的。\n- 游戏排行榜：查看日榜、周榜、总榜与往期排名，点会员打开资料页，也可以直接挑战上榜记录。\n- 在 App 内玩游戏：隐藏论坛页面的其他内容，支持全屏与手机横屏，可分享或复制游戏链接；Linux 改用浏览器打开。\n- 帖子里的游戏中心链接直接在 App 内打开。\n\n### Changed\n\n- 首页轮播图：左右与其他卡片对齐，屏幕较宽时并排两到三张；电脑上可以用鼠标拖动，拖动时暂停自动换页。\n\n### Fixed\n\n- 首页轮播图的图片不再被裁掉一截，高度固定，换图时下方内容不会跳动；三张以内也会自动轮播。",
           "downloadURL": "https://gh-proxy.com/https://github.com/Carinoasd/tsdm_client/releases/download/v1.71.0/tsdm_client.ipa",
           "size": 31570208,
-          "localizedDescription": "### Added\n\n- 游戏中心：「我的」里的游戏中心改为原生页面，可按分类浏览、搜索游戏，收藏常玩的游戏，并显示最近玩过的。\n- 游戏排行榜：查看日榜、周榜、总榜与往期排名，点会员打开资料页，也可以直接挑战上榜记录。\n- 在 App 内玩游戏：隐藏论坛页面的其他内容，支持全屏与手机横屏，可分享或复制游戏链接；Linux 改用浏览器打开。\n- 帖子里的游戏中心链接直接在 App 内打开。\n\n### Changed\n\n- 首页轮播图：左右与其他卡片对齐，屏幕较宽时并排两到三张；电脑上可以用鼠标拖动，拖动时暂停自动换页。\n\n### Fixed\n\n- 首页轮播图的图片不再被裁掉一截，高度固定，换图时下方内容不会跳动；三张以内也会自动轮播。",
           "minOSVersion": "13.0"
         },
         {
           "version": "1.70.0",
           "date": "2026-12-21",
+          "localizedDescription": "### Added\n\n- 音乐索引：开启音乐索引的版块可浏览音乐墙（发行、艺人、作品三种视图），可搜索、排序、筛选；发行、艺人、作品各有详情页，帖子里的音乐索引链接直接在 App 内打开。\n- 有编辑权限时可在 App 内修正音乐索引：未归类帖子、修正列表、指定发行、编辑发行，改动可撤销。\n- 版块页的帖子筛选列加入「番剧索引」「音乐索引」入口。\n- 帖子页可「只看楼主」，楼主的楼层标上「楼主」；正文里纯文字的 magnet 链接可以点。\n- 登录后主页最上面显示置顶与最近去过的版块；「我的」右上角加入设置入口。\n\n### Changed\n\n- 海报墙在手机上排 3 栏；作品页里看过的帖子标题变淡；年份筛选只列最近 12 个。\n- 手机上搜索到结果后收起搜索表单；版块菜单里的「搜索本版」移到第一组。\n- 无法连接 GitHub 时，检查更新最多再等 3 秒就改用镜像的结果。\n\n### Fixed\n\n- 从搜索结果返回后，键盘不再自己弹出来。\n- 海报墙换筛选或排序后回到顶部；同一列的封面高度一致。\n- 标题里的 `&amp;`、`&quot;` 正常显示。\n- 用繁体也能搜到只有简体名称的作品，反之亦然。\n- 两栏版面的长按菜单出现在手指旁边。",
           "downloadURL": "https://gh-proxy.com/https://github.com/Carinoasd/tsdm_client/releases/download/v1.70.0/tsdm_client.ipa",
           "size": 31531894,
-          "localizedDescription": "### Added\n\n- 音乐索引：开启音乐索引的版块可浏览音乐墙（发行、艺人、作品三种视图），可搜索、排序、筛选；发行、艺人、作品各有详情页，帖子里的音乐索引链接直接在 App 内打开。\n- 有编辑权限时可在 App 内修正音乐索引：未归类帖子、修正列表、指定发行、编辑发行，改动可撤销。\n- 版块页的帖子筛选列加入「番剧索引」「音乐索引」入口。\n- 帖子页可「只看楼主」，楼主的楼层标上「楼主」；正文里纯文字的 magnet 链接可以点。\n- 登录后主页最上面显示置顶与最近去过的版块；「我的」右上角加入设置入口。\n\n### Changed\n\n- 海报墙在手机上排 3 栏；作品页里看过的帖子标题变淡；年份筛选只列最近 12 个。\n- 手机上搜索到结果后收起搜索表单；版块菜单里的「搜索本版」移到第一组。\n- 无法连接 GitHub 时，检查更新最多再等 3 秒就改用镜像的结果。\n\n### Fixed\n\n- 从搜索结果返回后，键盘不再自己弹出来。\n- 海报墙换筛选或排序后回到顶部；同一列的封面高度一致。\n- 标题里的 `&amp;`、`&quot;` 正常显示。\n- 用繁体也能搜到只有简体名称的作品，反之亦然。\n- 两栏版面的长按菜单出现在手指旁边。",
           "minOSVersion": "13.0"
         }
       ]
@@ -2091,9 +2476,9 @@
         {
           "version": "13.2.83",
           "date": "2027-01-01",
+          "localizedDescription": "观潮 v13.2.83 · 2027 年 1 月 1 日质量与性能专项更新\n\n- iOS 模块拆分与主线程优化：新增 31 个 Swift 文件，行情、图表、量化、自选、预警、持仓、定投与宏观/机构模块整理；后台预加载及缓存降低同步查库开销。\n- 行情与离线数据库质量：清理 591 根异常 OHLC 日线，随包库 44 表、5,504 只 A 股、5,453,354 条日线；离线数据生成记录仍为 2026-12-30 08:26，未伪造行情日期。\n- 修复跨文件 Swift 可见性编译错误。Windows 本地 53 项回归、91 个 Swift 文件审计、51 项 SQL、7 分片一致性通过；云端 Swift 回归、ARM64 Release 编译、IPA 及离线数据库校验通过。\n- 软件源与下载镜像已验证；IPA 未签名，覆盖安装前先导出持仓、自选、预警备份。尚未完成真机覆盖安装和逐页验收。Web 更新已同步私有工作区，未部署 Web。",
           "downloadURL": "https://gh-proxy.com/https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.83/GuanChao-v13.2.83.ipa",
           "size": 137823327,
-          "localizedDescription": "观潮 v13.2.83 · 2027 年 1 月 1 日质量与性能专项更新\n\n- iOS 模块拆分与主线程优化：新增 31 个 Swift 文件，行情、图表、量化、自选、预警、持仓、定投与宏观/机构模块整理；后台预加载及缓存降低同步查库开销。\n- 行情与离线数据库质量：清理 591 根异常 OHLC 日线，随包库 44 表、5,504 只 A 股、5,453,354 条日线；离线数据生成记录仍为 2026-12-30 08:26，未伪造行情日期。\n- 修复跨文件 Swift 可见性编译错误。Windows 本地 53 项回归、91 个 Swift 文件审计、51 项 SQL、7 分片一致性通过；云端 Swift 回归、ARM64 Release 编译、IPA 及离线数据库校验通过。\n- 软件源与下载镜像已验证；IPA 未签名，覆盖安装前先导出持仓、自选、预警备份。尚未完成真机覆盖安装和逐页验收。Web 更新已同步私有工作区，未部署 Web。",
           "minOSVersion": "16.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -2101,17 +2486,17 @@
         {
           "version": "13.2.81",
           "date": "2026-12-31",
+          "localizedDescription": "观潮 v13.2.81 · 加强指数与历史行情校验，修复分红记账与快速跳转问题，新增自选筛选、排序记忆和报价日期。IPA 未签名，覆盖安装前请先导出备份。",
           "downloadURL": "https://gh-proxy.com/https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.81/GuanChao-v13.2.81.ipa",
           "size": 137774423,
-          "localizedDescription": "观潮 v13.2.81 · 加强指数与历史行情校验，修复分红记账与快速跳转问题，新增自选筛选、排序记忆和报价日期。IPA 未签名，覆盖安装前请先导出备份。",
           "minOSVersion": "16.0"
         },
         {
           "version": "13.2.80",
           "date": "2026-12-31",
+          "localizedDescription": "观潮 v13.2.80 · 修复搜索/弹窗跳转详情页名称空白与 iOS 26 工具栏按钮裁剪，详情页顶部卡片补全名称并改用稳定导航栏标题。IPA 未签名，覆盖安装前请先导出备份。",
           "downloadURL": "https://gh-proxy.com/https://github.com/2297603524/liquidity-radar-ios/releases/download/v13.2.80/GuanChao-v13.2.80.ipa",
           "size": 137735453,
-          "localizedDescription": "观潮 v13.2.80 · 修复搜索/弹窗跳转详情页名称空白与 iOS 26 工具栏按钮裁剪，详情页顶部卡片补全名称并改用稳定导航栏标题。IPA 未签名，覆盖安装前请先导出备份。",
           "minOSVersion": "16.0"
         }
       ]
@@ -2129,9 +2514,9 @@
         {
           "version": "7.1.0",
           "date": "2027-01-01",
+          "localizedDescription": "# 7.1.0 更新说明（iOS，build 80）\n\n## 相册显示与设置\n- 保留相机返回按钮，图库顶部新增相册设置。可切换「显示完整 HDR」，管理浏览、实况与玻璃材质、消除与扩图模型和系统照片访问权限。\n- 支持 iOS 17 及以上的 HDR 照片显示，视频按系统播放能力展示。实际亮度取决于原文件、屏幕和系统可用亮度。关闭只改变显示，不改原件和拍摄设置。\n- 合并已发布的 6.9.0 电影模式、专业拨盘、相册信息和相机会话修复。修复旧方案缺少 LUT 按钮时导入失败，保存拍摄 HDR 和杜比偏好，补充备份校验。\n- 录像根据镜头和编码能力选择 10 位 HLG。是否带杜比视界元数据以实际输出为准，无法启用时提示回退。\n\n## HDR 照片、实况、夜景\n- 画质面板的 HDR 打开时（默认开），照片、实况的静帧和夜景写入 HDR 增益图，系统「照片」在支持的屏幕上按 HDR 显示。需要 iOS 18 或更新系统，更早系统仍存普通照片。\n- 增益图按成片亮部生成：高光提亮，中间调和暗部不变，滤镜、调色和水印保留。它不是传感器额外记录的动态范围。\n- 实况照片的动态部分仍是普通画面。关掉 HDR 后按普通照片保存。\n\n同时包含 7.0.0 的杜比视界、LUT 快捷条和备份与迁移；LUT 和全景可与安卓 4.3.0 互传。\n\n## 安装与检查\n未签名 IPA 需要为主应用和小组件",
           "downloadURL": "https://gh-proxy.com/https://github.com/Tiontec/lucida-camera-iOS/releases/download/v7.1.0/LucidaRebuild-ios-7.1.0-unsigned.ipa",
           "size": 4484616,
-          "localizedDescription": "# 7.1.0 更新说明（iOS，build 80）\n\n## 相册显示与设置\n- 保留相机返回按钮，图库顶部新增相册设置。可切换「显示完整 HDR」，管理浏览、实况与玻璃材质、消除与扩图模型和系统照片访问权限。\n- 支持 iOS 17 及以上的 HDR 照片显示，视频按系统播放能力展示。实际亮度取决于原文件、屏幕和系统可用亮度。关闭只改变显示，不改原件和拍摄设置。\n- 合并已发布的 6.9.0 电影模式、专业拨盘、相册信息和相机会话修复。修复旧方案缺少 LUT 按钮时导入失败，保存拍摄 HDR 和杜比偏好，补充备份校验。\n- 录像根据镜头和编码能力选择 10 位 HLG。是否带杜比视界元数据以实际输出为准，无法启用时提示回退。\n\n## HDR 照片、实况、夜景\n- 画质面板的 HDR 打开时（默认开），照片、实况的静帧和夜景写入 HDR 增益图，系统「照片」在支持的屏幕上按 HDR 显示。需要 iOS 18 或更新系统，更早系统仍存普通照片。\n- 增益图按成片亮部生成：高光提亮，中间调和暗部不变，滤镜、调色和水印保留。它不是传感器额外记录的动态范围。\n- 实况照片的动态部分仍是普通画面。关掉 HDR 后按普通照片保存。\n\n同时包含 7.0.0 的杜比视界、LUT 快捷条和备份与迁移；LUT 和全景可与安卓 4.3.0 互传。\n\n## 安装与检查\n未签名 IPA 需要为主应用和小组件",
           "minOSVersion": "15.0",
           "buildVersion": "01-01",
           "buildNumber": "01-01"
@@ -2139,17 +2524,17 @@
         {
           "version": "6.9.0",
           "date": "2026-12-29",
+          "localizedDescription": "# 6.9.0 更新说明（iOS，build 78）\n\n## 修复\n\n- 从专业模式返回拍照后画面很卡。专业模式把同一颗摄像头改成了全尺寸照片规格，返回时没有改回来。现在会恢复取景规格和自动对焦、曝光、白平衡，从 360° 全景返回同样处理。\n- 录下的视频在系统「照片」里显示「无相机信息」。新录像使用 MOV，写入机型、镜头名称及根据视角和倍率估算的等效焦距。系统实际展示的字段因机型和系统版本而异，旧视频不变。\n- 专业模式的返回、相册、选项按钮显示为空白圆；顶部开关的选中项没有文字。\n- 对焦峰值的标记方向与画面不一致。\n- 修复普通录像启动失败后计时仍继续、快速停止录像可能无效的问题。切换拍摄模式时清理旧帧，避免上一个会话抢回镜头。\n- 专业和电影模式录像接入暂存重试队列。写入相册失败时不再主动删除视频。若有未确认的暂存文件，重开澄影可按提示重试，先检查相册以免重复保存。\n\n## 专业模式\n\n- 底部是参数条：ISO、快门、EV、白平衡、对焦、辅助、拍摄。参数常驻显示实时读数，手动时变黄。\n- 点参数打开刻度尺拨盘，左右拖动，过一档震一下，「自动」复位。拨 ISO 或快门会自动切到对应档位。\n- M 档的 EV 格显示当前测光偏差。原有的格式、包围曝光、间隔、合成、预设等功能都保留。\n\n## 电影模式\n\n- 从「多功能面板 → 电影模式」进入独立拍摄界面，默认 1080p、2",
           "downloadURL": "https://gh-proxy.com/https://github.com/Tiontec/lucida-camera-iOS/releases/download/v6.9.0/LucidaRebuild-ios-6.9.0-unsigned.ipa",
           "size": 4397797,
-          "localizedDescription": "# 6.9.0 更新说明（iOS，build 78）\n\n## 修复\n\n- 从专业模式返回拍照后画面很卡。专业模式把同一颗摄像头改成了全尺寸照片规格，返回时没有改回来。现在会恢复取景规格和自动对焦、曝光、白平衡，从 360° 全景返回同样处理。\n- 录下的视频在系统「照片」里显示「无相机信息」。新录像使用 MOV，写入机型、镜头名称及根据视角和倍率估算的等效焦距。系统实际展示的字段因机型和系统版本而异，旧视频不变。\n- 专业模式的返回、相册、选项按钮显示为空白圆；顶部开关的选中项没有文字。\n- 对焦峰值的标记方向与画面不一致。\n- 修复普通录像启动失败后计时仍继续、快速停止录像可能无效的问题。切换拍摄模式时清理旧帧，避免上一个会话抢回镜头。\n- 专业和电影模式录像接入暂存重试队列。写入相册失败时不再主动删除视频。若有未确认的暂存文件，重开澄影可按提示重试，先检查相册以免重复保存。\n\n## 专业模式\n\n- 底部是参数条：ISO、快门、EV、白平衡、对焦、辅助、拍摄。参数常驻显示实时读数，手动时变黄。\n- 点参数打开刻度尺拨盘，左右拖动，过一档震一下，「自动」复位。拨 ISO 或快门会自动切到对应档位。\n- M 档的 EV 格显示当前测光偏差。原有的格式、包围曝光、间隔、合成、预设等功能都保留。\n\n## 电影模式\n\n- 从「多功能面板 → 电影模式」进入独立拍摄界面，默认 1080p、2",
           "minOSVersion": "15.0"
         },
         {
           "version": "6.8.1",
           "date": "2026-12-23",
+          "localizedDescription": "# 6.8.1 更新说明（iOS，build 77）\n\n## 相册液态玻璃\n\n- 「图库、精选集、搜索」与「年、月、全部」使用相同规则。底座始终清透，滚动相册时，底座会持续折射经过下方的照片。\n- 平时只在选中项下方显示高亮。静止、点按切换和滑块归位时，滑块本身不折射，文字与图标保持原尺寸。\n- 长按或横向拖动时，滑块同时折射经过的图标、文字与底下的照片。抬手、取消或切到后台，立即去掉滑块的临时折射。原地长按松开不切页，拖动松开后再切换。\n\n## 安装与检查\n\n沿用 6.8.0 的沉浸式顶栏、相册切页、苹果摄影风格、运动防抖和新版设置。保留非液态玻璃外观和辅助功能选择。未签名 IPA 需要为主应用和小组件签名后安装，请先备份个人方案和重要素材。\n\n真机待复测。在系统液态玻璃和经典折射下，分别滚动深浅照片、轻点、长按不动、缓慢横拖、快速反向及拖动时切后台。检查两排图文松手即清晰，底座始终透出下方照片。",
           "downloadURL": "https://gh-proxy.com/https://github.com/Tiontec/lucida-camera-iOS/releases/download/v6.8.1/LucidaRebuild-ios-6.8.1-unsigned.ipa",
           "size": 4314926,
-          "localizedDescription": "# 6.8.1 更新说明（iOS，build 77）\n\n## 相册液态玻璃\n\n- 「图库、精选集、搜索」与「年、月、全部」使用相同规则。底座始终清透，滚动相册时，底座会持续折射经过下方的照片。\n- 平时只在选中项下方显示高亮。静止、点按切换和滑块归位时，滑块本身不折射，文字与图标保持原尺寸。\n- 长按或横向拖动时，滑块同时折射经过的图标、文字与底下的照片。抬手、取消或切到后台，立即去掉滑块的临时折射。原地长按松开不切页，拖动松开后再切换。\n\n## 安装与检查\n\n沿用 6.8.0 的沉浸式顶栏、相册切页、苹果摄影风格、运动防抖和新版设置。保留非液态玻璃外观和辅助功能选择。未签名 IPA 需要为主应用和小组件签名后安装，请先备份个人方案和重要素材。\n\n真机待复测。在系统液态玻璃和经典折射下，分别滚动深浅照片、轻点、长按不动、缓慢横拖、快速反向及拖动时切后台。检查两排图文松手即清晰，底座始终透出下方照片。",
           "minOSVersion": "15.0"
         }
       ]
@@ -2874,7 +3259,7 @@
       "name": "MOM",
       "bundleIdentifier": "com.hzs.mom",
       "developerName": "daiyurong666",
-      "subtitle": "30.0M · 115 云播客户端",
+      "subtitle": "15.7M · 115 云播客户端",
       "localizedDescription": "MOM 的 iOS 客户端公开更新版，面向 115 云播与直链播放，仅公开安装包。未签名 IPA，需签名后安装。",
       "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/daiyurong666?size=256",
       "tintColor": "#25CE36",
@@ -2883,9 +3268,9 @@
         {
           "version": "0.13.3",
           "date": "2026-12-31",
-          "localizedDescription": "MOM 0.13.3 更新内容：\n1. 修复播放器进度条不随播放推进、也不随手势拖动的问题。\n2. 默认开启云端服务时，快闪在冷启动阶段提前加载首批内容，进入快闪更快。\n3. 优化 One、LTX 与 LTX 精选封面加载速度，封面出现更快。\n4. 删除 JAV 顶部 FC2 入口及相关功能。\n5. 修复 JAV 女优榜部分头像不显示的问题。\n6. 修复订阅源广场登录密钥失效后无法重新登录的问题；登录密钥改为由你在源广场个人中心自行填写，不再随安装包内置。\n7. 在保持动态背景正常流动的前提下继续优化整体帧率，减少页面卡顿。\n8. 修复设置、订阅、发现页面顶部大标题与内容错位的问题，标题和列表恢复正常间距。\n9. 修复“未刮削”页面空状态与列表内容被顶部导航栏遮挡的问题。\n10. 修复订阅广场导入部分源时提示“下载票据接口 HTTP 402”导致无法导入的问题，支持确认消耗积分后解锁并继续导入。\n11. 新增网络抓包检测：发现系统代理抓包配置时弹窗提醒，点击“确定”后应用立即退出。\n12. 加强本地数据保护：订阅包、脚本、Cookie 与观看进度均加密封存。\n13. 移除安装包内置密钥并加强安装包与运行环境的完整性校验。",
+          "localizedDescription": "MOM 0.13.3 更新内容：\n1. 优化 JavDay 详情处理，减少标题、封面、演员与简介等内容的重复处理。\n2. 优化 JavRanking 详情处理，让封面、简介、剧照、评论和资源信息共用解析结果。\n3. 减少大体积详情页中的额外计算，降低内容准备时的处理负担。",
           "downloadURL": "https://gh-proxy.com/https://github.com/daiyurong666/Momo/releases/download/v0.13.3/MOM-0.13.3.ipa",
-          "size": 31465225,
+          "size": 16416912,
           "minOSVersion": "15.0",
           "buildVersion": "26-12-31",
           "buildNumber": "26-12-31"
@@ -3385,8 +3770,8 @@
         {
           "version": "0.4.15",
           "date": "2026-12-30",
-          "localizedDescription": "<!--ab-phone-notes:start-->\n### 修复\n\n- 修复 0.15.27 安装后设置里仍显示 0.15.26、检查更新反复提示有新版本、更新后版本号仍是 0.15.26 的问题。\n- 已安装 0.15.27 的用户可直接在应用内检查更新到 0.15.28。\n\n### 其他\n\n- 电脑端同步更新到 0.15.28，功能保持不变。\n<!--ab-phone-notes:end-->\n\n### 修复：0.15.27 版本号显示与更新检查异常\n\n- 问题现象：安装 0.15.27 后，设置页「当前版本」仍显示 `v0.15.26（72）`，页面底部也显示 `AirBridge v0.15.26`；点「检查更新」仍会提示有新版本，按提示更新后版本号依旧是 0.15.26。\n- 问题原因：打包 0.15.27 时复用了上一版的编译缓存，Kotlin 会把 `BuildConfig.VERSION_NAME` / `VERSION_CODE` 常量内联进界面、更新检查、设备信息等代码；缓存里保留的是旧版本号，所以安装包本身是 0.15.27，但应用内部仍按 0.15.26 判断和显示。\n- 修复方式：本版改为清理产物并跳过构建缓存重新编译，已核对安装包内所有位置（设置页当前版本、底部版本号、更新检查、设备信息里的 App 版本、历史更新日志当前版本标记）均为 0.15.2",
-          "downloadURL": "https://gh-proxy.com/https://github.com/mixsad/AirBridge/releases/download/v0.15.28/AirBridge-iOS-0.4.15-unsigned.ipa",
+          "localizedDescription": "# AirBridge v0.15.30\n\n本次更新重点是降低耗电、提升界面流畅度，同时为接收端补上后台保活引导，并在常见问题里加入验证码短信与后台推送两条教程；Android 与电脑端同步更新，iOS 客户端保持 0.4.15。\n\n<!--ab-phone-notes:start-->\n### 改进\n- 耗电与流畅度优化：不再强行锁定最高刷新率，粒子界面静止或省电时自动降帧，触摸交互与切页立即恢复满帧；后台快投与待发送队列改为退避重试，减少后台唤醒。\n- 接收端新增「后台保活与放行」引导与未放行提示，锁屏或切后台后更不容易断开推送。\n- 常见问题新增两条教程：接收端只有打开 App 才收到推送；普通短信能转发但验证码短信收不到或转发不了（各品牌关闭验证码安全保护）。\n<!--ab-phone-notes:end-->\n\n## 更新内容\n\n### 改进\n\n- **耗电与流畅度优化**：不再强行锁定最高屏幕刷新率（Android 15 及以上仅在触摸时请求系统短暂提频）；粒子界面在静止或省电时自动降帧，触摸交互、切换页面时立即恢复满帧，交互结束后停止无效重绘；极简模式的背景渐变、呼吸点与状态点降低绘制帧率；后台跨设备快投无网络与离线时按 1.5 秒到 60 秒退避重试，发送队列去掉固定 60 秒轮询，只在有积压时指数退避重试，减少后台唤醒。\n- **接收端后台保活引导**：接收端状态",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mixsad/AirBridge/releases/download/v0.15.30/AirBridge-iOS-0.4.15-unsigned.ipa",
           "size": 3813358,
           "minOSVersion": "16.0",
           "buildVersion": "26-12-30",
@@ -3466,7 +3851,7 @@
       "name": "BiliSail",
       "bundleIdentifier": "dev.bilisail.bilisail",
       "developerName": "CKopoer",
-      "subtitle": "47.3M · 专注观看体验的跨平台 BiliB…",
+      "subtitle": "31.3M · 专注观看体验的跨平台 BiliB…",
       "localizedDescription": "支持视频、影视、直播和课程播放，提供多标签浏览、弹幕、云端观看历史、本地续播，以及下载队列和离线播放。",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
       "tintColor": "#27B968",
@@ -3476,74 +3861,16 @@
           "version": "1.3.5",
           "buildVersion": "26-12-30",
           "date": "2026-12-30",
-          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **重要版本更新！！！各平台支持原生分层输出，高清晰度、HDR、杜比视界性能大幅优化，设置 → 画质与声音 → 视频输出开启，同时加入插帧、超分辨率，建议更新**\r\n\r\n**BiliSail 1.3.5+2 · 跨端续播、弹幕互动与收藏夹 ⛵**\r\n\r\n本次汇总自 1.3.5+0 以来的更新。登录后重新打开视频会优先从云端进度续播。视频、精选和上下滑观看支持弹幕互动，收藏视频时可以直接新建收藏夹，快速设置也加入了更多播放和画质选项。\r\n\r\n**🎬 播放与跨端续播**\r\n\r\n- **优先使用云端进度** 开启「记住播放进度」后，登录用户新打开视频、影视或课程时优先使用云端进度。直接进入番剧详情时，也会优先续播云端记录中仍可播放的剧集。读取进度时可先起播。云端读取失败时沿用本地进度，等实际播放推进后再恢复上报，暂停、退出或切换视频时提交最新位置。[反馈 #305](https://github.com/CKopoer/BiliSail/issues/305)\r\n- **Android 小窗与分屏全屏** 修复系统小窗和分屏内点击全屏时可能漏发方向请求的问题。播放器会铺满当前窗口，能否在多窗口内旋转仍由系统决定。\r\n\r\n**💬 弹幕与直播**\r\n\r\n- **弹幕互动** 在「设置 → 弹幕」或播放器的弹幕设置中开启「弹幕互动」，即可点按、右键或悬停",
-          "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-ios-arm64-unsigned.ipa",
-          "size": 49595076,
+          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **重要版本更新！！！各平台支持原生分层输出，高清晰度、HDR、杜比视界性能大幅优化，设置 → 画质与声音 → 视频输出开启，同时加入插帧、超分辨率，建议更新**\n\n**BiliSail 1.3.5+4 · 剪贴板播放链接、字幕偏好与播放页布局 ⛵**\n\n本次汇总自 1.3.5+2 以来的更新。复制哔哩哔哩链接后，切回哔帆即可确认打开。你可以选择何时自动显示 AI 字幕，在快速设置里预览不同宽度的播放页，也可以让精选视频的标题和互动按钮随播放控件一起隐藏。\n\n**🔗 剪贴板与快速设置**\n\n- **识别播放链接** 启动或切回应用时，哔帆会在本地识别剪贴板中的视频、直播、影视和课程链接，也支持 BV 号、AV 号和分享文案中的 b23.tv 短链。确认后才联网解析或打开，并保留链接中有效的分 P 和播放时间。\n- **剪贴板访问** 这项功能默认开启，手机系统可能提示剪贴板访问。可在「设置 → 导航与布局 → 工作区」关闭「自动识别剪贴板播放链接」。电视设备和电视模式下不会自动读取。\n- **播放页布局预览** 在「快速设置 → 播放页布局」中拖动「示例页宽」，可对比上下布局和左右分栏的效果。视频、番剧、课程和直播可分别设置标题与简介的位置，也可统一调整分栏起始宽度、右侧栏宽度和是否自动收起。确认后才保存。\n\n**🎬 字幕与播放界面**\n\n- *",
+          "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B4/BiliSail-1.3.5%2B4-ios-arm64-unsigned.ipa",
+          "size": 32853733,
           "minOSVersion": "15.0",
           "buildNumber": "26-12-30"
-        },
-        {
-          "version": "1.3.4",
-          "buildVersion": "7",
-          "date": "2026-12-27",
-          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.4+7 · 应用内更新、快速设置与可定制连播 ⛵**\n\n本次汇总自 1.3.4+2 以来的更新。桌面和 Android 直发版可在应用内下载并校验更新。快速设置可预览常用偏好，普通视频可自定义连播顺序，精选在全屏和桌面小窗中也能连续切条。\n\n**⚙️ 更新与快速设置**\n\n- **应用内更新** 在「设置 → 关于」检查更新后，可按平台、架构和安装方式下载对应的安装包。核对文件大小与 SHA-256 后，再由你确认安装或另存。Windows 和 Android 可打开系统安装流程，macOS 可打开 DMG，Linux 根据包类型交给关联程序或另存。首次升级到支持此功能的版本仍需手动安装，iOS 继续从发布页下载。\n- **更新下载源** 版本",
-          "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B7/BiliSail-1.3.4%2B7-ios-arm64-unsigned.ipa",
-          "size": 49308789,
-          "minOSVersion": "15.0",
-          "buildNumber": "7"
-        },
-        {
-          "version": "1.3.3",
-          "buildVersion": "9",
-          "date": "2026-12-19",
-          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+9 · 批量下载、楼中楼排序与多标签播放 ⛵**\r\n\r\n本次汇总自 1.3.3+7 以来的更新。批量下载时，其他分集可自动匹配可用画质和编码。iOS 支持自选下载目录，楼中楼回复可按「最新」或「最热」查看。多标签模式下，播放页现在铺满标签栏下方的空间。\r\n\r\n**📥 下载与离线播放**\r\n\r\n- **批量下载画质与编码** 批量下载投稿、分 P 或剧集时，除了当前选定画质的那一项，其余各项会自动匹配不高于所选画质的最高可用档位，同档优先使用所选编码。例如选了 4K HEVC，另一集只有 4K AV1 和 1080P HEVC 时，会下载 4K AV1。单项下载和当前分集仍按所选画质与编码下载，已有任务沿用原设置。\r\n- **iOS 自定义",
-          "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B9/BiliSail-1.3.3%2B9-ios-arm64-unsigned.ipa",
-          "size": 48960715,
-          "minOSVersion": "15.0",
-          "buildNumber": "9"
         }
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/2.webp"
-      ]
-    },
-    {
-      "name": "BookOrbit",
-      "bundleIdentifier": "site.angelstudio.bookorbit",
-      "developerName": "weststreetboy",
-      "subtitle": "2.1M · 自建书库的 iOS 壳",
-      "localizedDescription": "BookOrbit 自建书库的 iOS 壳应用：填自己 NAS 上的 BookOrbit 地址全屏使用，支持下拉刷新、手势返回与长期登录态，需自备 BookOrbit 服务。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/weststreetboy?size=256",
-      "tintColor": "#5B23BC",
-      "category": "books",
-      "versions": [
-        {
-          "version": "1.0.3",
-          "buildVersion": "26-12-30",
-          "date": "2026-12-30",
-          "localizedDescription": "未签名 IPA，可直接用 TrollStore（巨魔）安装。首次启动填写 NAS 上的 BookOrbit 地址。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/weststreetboy/bookorbit-ios-shell/releases/download/v1.0.3/BookOrbit.ipa",
-          "size": 2243185,
-          "minOSVersion": "15.0",
-          "buildNumber": "26-12-30"
-        },
-        {
-          "version": "1.0.2",
-          "date": "2026-12-30",
-          "localizedDescription": "未签名 IPA，可直接用 TrollStore（巨魔）安装。首次启动填写 NAS 上的 BookOrbit 地址。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/weststreetboy/bookorbit-ios-shell/releases/download/v1.0.2/BookOrbit.ipa",
-          "size": 2222337,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.1",
-          "date": "2026-12-30",
-          "localizedDescription": "未签名 IPA，可直接用 TrollStore（巨魔）安装。首次启动填写 NAS 上的 BookOrbit 地址。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/weststreetboy/bookorbit-ios-shell/releases/download/v1.0.1/BookOrbit.ipa",
-          "size": 2222337,
-          "minOSVersion": "15.0"
-        }
       ]
     },
     {
@@ -4009,36 +4336,6 @@
       ]
     },
     {
-      "name": "PocketCraft",
-      "bundleIdentifier": "com.pocketcraft.launcher",
-      "developerName": "sss2443",
-      "subtitle": "404K · MC 启动器实验版",
-      "localizedDescription": "从零写的 iOS Minecraft 启动器：实例库、版本解析、依赖下载与启动参数拼装都已完成；但 iOS 版 Java 运行时与图形层还没做完，现在还进不了游戏画面，先当实验版。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/sss2443?size=256",
-      "tintColor": "#CA8B25",
-      "category": "games",
-      "versions": [
-        {
-          "version": "1.0.13",
-          "date": "2026-12-30",
-          "localizedDescription": "未签名 IPA，用 SideStore / AltStore / Sideloadly 自签后安装。\n系统要求：iOS 15+，ARM64 设备。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/sss2443/PocketCraft/releases/download/v1.0.13/PocketCraft.ipa",
-          "size": 413573,
-          "minOSVersion": "15.0",
-          "buildVersion": "26-12-30",
-          "buildNumber": "26-12-30"
-        },
-        {
-          "version": "1.0.12",
-          "date": "2026-12-30",
-          "localizedDescription": "未签名 IPA，用 SideStore / AltStore / Sideloadly 自签后安装。\n系统要求：iOS 15+，ARM64 设备。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/sss2443/PocketCraft/releases/download/v1.0.12/PocketCraft.ipa",
-          "size": 413573,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
       "name": "ReelFlow",
       "bundleIdentifier": "com.reelflow.app",
       "developerName": "Darklessing",
@@ -4296,9 +4593,9 @@
         {
           "version": "1.1.0",
           "date": "2026-12-30",
+          "localizedDescription": "内置 tinyASR 引擎与中文模型，首次使用无需联网。飞牛应用中心 → 手动安装，安装时选择存储目录。",
           "downloadURL": "https://gh-proxy.com/https://github.com/zhoupeng45/ningmeng-transcribe/releases/download/v1.0.0/ningmeng-transcribe-1.1.0-unsigned.ipa",
           "size": 46018088,
-          "localizedDescription": "内置 tinyASR 引擎与中文模型，首次使用无需联网。飞牛应用中心 → 手动安装，安装时选择存储目录。",
           "minOSVersion": "15.0",
           "buildVersion": "26-12-30",
           "buildNumber": "26-12-30"
@@ -4898,28 +5195,6 @@
       ]
     },
     {
-      "name": "Mindustry",
-      "bundleIdentifier": "io.anuke.mindustry",
-      "developerName": "altRoot304",
-      "subtitle": "99.9M · 自动化塔防即时战略游戏",
-      "localizedDescription": "开源自动化塔防即时战略游戏 Mindustry 的第三方 iOS 构建（非官方发行）：支持 Java 模组（需 JIT 的模组可能闪退），包体约 100MB。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/altRoot304?size=256",
-      "tintColor": "#D1D632",
-      "category": "games",
-      "versions": [
-        {
-          "version": "8.160.9",
-          "buildVersion": "26-12-29",
-          "date": "2026-12-29",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/altRoot304/mindustry-ios/releases/download/latest-ipa/Mindustry-iOS-160.9.ipa",
-          "size": 104763287,
-          "minOSVersion": "15.0",
-          "buildNumber": "26-12-29"
-        }
-      ]
-    },
-    {
       "name": "MIOS Flasher",
       "bundleIdentifier": "com.mios.flasher",
       "developerName": "xmgzxmgz",
@@ -5192,7 +5467,7 @@
       "name": "SwiftPili",
       "bundleIdentifier": "com.swiftpili.app",
       "developerName": "haikiseven",
-      "subtitle": "58.3M · 哔哩哔哩客户端",
+      "subtitle": "58.5M · 哔哩哔哩客户端",
       "localizedDescription": "原生 SwiftUI 的哔哩哔哩第三方客户端（非官方）：液态玻璃界面、AV1 硬解、4K 播放与投屏、AI 总结、弹幕交互。需 iOS 18.0 及以上，未签名 IPA 需签名后安装。",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
       "tintColor": "#3BCEA1",
@@ -5201,9 +5476,9 @@
         {
           "version": "1.1.1",
           "date": "2026-12-29",
-          "localizedDescription": "### 功能更新\r\n\r\n1. 完善播放章节跳转体验：播放控制条时间行与竖屏全屏顶栏新增章节入口，支持横屏侧边抽屉与竖屏半屏章节列表、上一章 / 下一章跳转及 iPad 外接键盘快捷键（`Option + [` / `]`），常规视频、离线视频与番剧详情页同步补齐横向章节条，新下载视频支持离线章节（#14）。\r\n2. 首页推荐流新增顶部渐隐过渡效果（#13）。\r\n\r\n### 优化与修复\r\n\r\n1. 根据 B 站新 PCDN 下发策略改进，实验性支持改写 MCDN 节点，优化现有的 CDN 策略，并修复多连接并发容易卡在 `2/2` 的问题（拆分 `403` 与 `412 / 429` 限流判定，未验证镜像拒收与连接重置不再拉低全局并发，播放会话独立起步并在统计面板受限时给出提示）。\r\n2. 评论列表优先改用 WBI 接口加载并独立维护翻页游标，修复部分视频评论区首页为空的问题；按内容与帖子隔离 AI 评论过滤评分，减少误伤（#11）。\r\n3. 修复应用内点击官网、发布页等外部链接无响应的问题（#11）。\r\n4. 修复宽屏评论面板圆角裁切与底部留空问题（#13）。\r\n5. 修复分享面板工具按钮对比度异常，并优化从「我的」页面进入历史、收藏与设置时的转场流畅度。\r\n\r\n---\r\n\r\n### Build Info\r\n- **Version**: 1.1.1 (51)\r\n- **Commit",
-          "downloadURL": "https://gh-proxy.com/https://github.com/haikiseven/SwiftPili/releases/download/v1.1.1-rc1/SwiftPili-v1.1.1-rc1.ipa",
-          "size": 61099422,
+          "localizedDescription": "这次更新是 2027 年的第一个新版本，祝大家新年快乐。\r\n\r\n### 功能更新\r\n\r\n1. 新增「打开视频自动播放」设置（始终、仅 Wi-Fi、关闭），可在「设置 > 播放与控制」中按需调整（#15）。\r\n2. 支持自定义底部导航栏，可在「设置 > 外观与交互」中自由增删与排序（显示 3–5 个标签页，首页与我的必选）；从「我的」进入已添加到自定义底栏的页面时会自动切换到对应标签，并保持各页面滚动时底栏自动收起。\r\n3. 新增「长按倍速」档位设置与长按时的实时倍速提示，并在外观配色页支持一键恢复默认应用图标。\r\n4. 消息中心通知列表全新改版：重新整理「回复我的」「@我的」「收到的赞」「系统通知」的排版层级与图文卡片，兼顾浅色与深色模式可读性。\r\n5. 首页各频道、动态、直播与搜索列表统一补齐顶部渐隐过渡效果，并在浅色模式关闭氛围灯时还原视频、番剧详情页的浅色背景。\r\n\r\n### 优化与修复\r\n\r\n1. 重点优化高倍速（2x 及以上）播放流畅度，大幅减少高倍速下的画面掉帧。\r\n2. 全面优化评论区加载与展示：修复部分视频评论数量异常偏少或置顶评论丢失的问题，修复评论区偶尔卡在加载状态且点击刷新无效的问题，同时优化 AI 评论过滤性能与删除评论失败时的状态回滚。\r\n3. 优化章节列表、选集、AI 总结、音乐信息等弹窗的视觉风格与排布，修复音乐弹窗底部错位，并支持播放统计浮层滚动查看",
+          "downloadURL": "https://gh-proxy.com/https://github.com/haikiseven/SwiftPili/releases/download/v1.1.1-rc2/SwiftPili-v1.1.1-rc2.ipa",
+          "size": 61328513,
           "minOSVersion": "18.0",
           "buildVersion": "26-12-29",
           "buildNumber": "26-12-29"
@@ -6483,9 +6758,9 @@
         {
           "version": "0.1.8",
           "date": "2026-12-27",
-          "localizedDescription": "## Perubahan\r\n\r\n- Aset disimpan di disk untuk mencegah OOM (anti-OOM).\r\n- Preview dilepas saat render.\r\n- Aset web publik `player.html`.\r\n- Perbaikan error bundle asli.\r\n- Fungsi generik, `GLTFLoader`, dan bloom.\r\n\r\n## SHA-256\r\n\r\n- `Code2Video-0.1.8-beta.ipa`: `59f8928318468b291278e38f4feff2431a66800639856b2e3c0f85224acb3d5f`\r\n- `Code2Video-0.1.8-beta.apk`: `e4ade1c4f6fc31b71e3c14d8d994d92f225b1ffff55cd4fcb61258df74af78d6`",
+          "localizedDescription": "## Perubahan\r\n\r\n- Aset disimpan di disk untuk mencegah OOM (anti-OOM).\r\n- Preview dilepas saat render.\r\n- Aset web publik `player.html`.\r\n- Perbaikan error bundle asli.\r\n- Fungsi generik, `GLTFLoader`, dan bloom.\r\n- Eval JS selalu string.\r\n- Build 19: eval terbungkus.\r\n- Build 20: error berlabel.\r\n\r\n## SHA-256\r\n\r\n- `Code2Video-0.1.8-beta.ipa`: `1eb4eb2488731b082eabef8507bdd01dd56dd79a6ff230ec125660c3c7174885`\r\n- `Code2Video-0.1.8-beta.apk`: `d72236817935093a67c061b4b97dedf6aa853ebc1326ebe4f7d046d8cf9a4f9d`",
           "downloadURL": "https://gh-proxy.com/https://github.com/xexel-dev/code2video/releases/download/v0.1.8-beta/Code2Video-0.1.8-beta.ipa",
-          "size": 1445444,
+          "size": 1450072,
           "minOSVersion": "17.0",
           "buildVersion": "26-12-27",
           "buildNumber": "26-12-27"
@@ -6771,7 +7046,7 @@
       "name": "OpenParsec",
       "bundleIdentifier": "com.aigch.OpenParsec",
       "developerName": "hugeBlack",
-      "subtitle": "1.9M · 开源 Parsec 客户端",
+      "subtitle": "2.0M · 开源 Parsec 客户端",
       "localizedDescription": "面向 iOS 与 iPadOS 的开源 Parsec 客户端，支持鼠标、键盘与触屏操作。",
       "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/hugeBlack?size=460",
       "tintColor": "#872AC9",
@@ -6781,9 +7056,9 @@
           "version": "2.1.0",
           "buildVersion": "26-12-27",
           "date": "2026-12-27",
-          "localizedDescription": "🧪 预发布 nightly（2027-01-01）\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+          "localizedDescription": "🧪 预发布 nightly（2027-01-02）\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
           "downloadURL": "https://gh-proxy.com/https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
-          "size": 2040812,
+          "size": 2046139,
           "minOSVersion": "15.0",
           "buildNumber": "26-12-27"
         },
@@ -7296,44 +7571,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/detail.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/player.webp"
-      ]
-    },
-    {
-      "name": "Chogumi",
-      "bundleIdentifier": "io.github.touhougo.chogumi",
-      "developerName": "TouhouGO",
-      "subtitle": "44.6M · Bangumi 第三方",
-      "localizedDescription": "Bangumi（bgm.tv）第三方 iOS 客户端（非官方，需 iOS 26，预发布版）。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/TouhouGO?size=256",
-      "tintColor": "#2AAAB5",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.3.0",
-          "date": "2026-12-26",
-          "localizedDescription": "**0.3.0 重做了 Dollars 公开聊天室。** 从上一个正式版 0.2.7 升级后，你可以连续发消息、沿着引用回看对话，也能直接在聊天室里发图片和语音。\n\n**进入聊天室**　登录并启用社区功能后，在「设置 → 评分与社区」打开「显示 Dollars」，再从侧栏进入。入口默认关闭。首次进入时可选择仅使用 Bangumi 原站，或连接 Re:Dollars 获取更早的消息、引用和贴贴。组件暂时离线时仍可通过原站收发文字。\n\n### 回复与回看\n\n- 连接 Re:Dollars 后，向右滑动消息即可回复。点引用跳到原文，连续查看多层引用后，点「回到刚才」可逐层返回之前读到的位置。\n- 长按头像即可插入 @昵称。点悬浮的「@」可逐条查看未读提及，点「回到最新」可返回对话末尾。\n- 可以收藏消息，在已加载的记录里搜索文字，或按「提及我」「收藏」「媒体」筛选。引用和搜索摘要会隐藏标记为剧透的文字。\n- 长按贴贴可查看回应名单。提醒可选「全部消息」「回复与提及」或「静音」，屏蔽用户只在聊天室内生效。\n\n### 文字、图片与语音\n\n- 文字可以连续发送，离开后再回来仍能查看发送进度。上一条消息的回执不会清掉新草稿，发送结果不明时可以先核对，避免重复发言。\n- 点「+」就地选择图片或标记文字剧透。输入框为空时，点右侧麦克风录音，录完可以先试听。有文字或附件时，右侧按钮切换为发送。\n- 在",
-          "downloadURL": "https://gh-proxy.com/https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.3.0/Chogumi-0.3.0-Release-unsigned.ipa",
-          "size": 46755814,
-          "minOSVersion": "26.0",
-          "buildVersion": "26-12-26",
-          "buildNumber": "26-12-26"
-        },
-        {
-          "version": "0.2.7",
-          "date": "2026-12-23",
-          "localizedDescription": "### Dollars\n\n- 修复聊天室收到「Bangumi娘」的消息后，打开页面提示「数据解析异常」、整页消息都看不到的问题。现在这类消息会按原来的顺序显示。\n- 「Bangumi娘」的零号消息没有可访问的个人主页，头像不再响应点击和长按。其他用户仍可点头像查看主页，长按插入 @昵称。\n\n### 阅读与滚动\n\n- 改善话题里轻轻滑动时偶尔一顿的情况，尤其是回复中有动态表情时。表情播放和时间更新会减少对评论排版的影响。\n- 阅读日志时，滚动进度变化只更新进度条，减少正文重复刷新。\n\n### 安装与校验\n\n适用于 iOS 26.0 及以上版本的 iPhone。请下载附件中的未签名 IPA（构建 14），自行签名或通过侧载工具安装。\n\n**SHA-256**  \n`d096843fa580fb2a4b68e072442f908037ab5d889737a1bfc65d47beb2a3f7f6`\n\n[查看从 0.2.6 到 0.2.7 的全部改动](https://github.com/TouhouGO/Chogumi-iOS/compare/v0.2.6...v0.2.7)",
-          "downloadURL": "https://gh-proxy.com/https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.2.7/Chogumi-0.2.7-Release-unsigned.ipa",
-          "size": 46313184,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.2.6",
-          "date": "2026-12-22",
-          "localizedDescription": "### Dollars 公共聊天室\n\n- 默认隐藏。在「设置 → 评分与社区」开启「显示 Dollars」后，可从侧栏「好友动态」和「每日放送」之间进入。专注模式下暂时隐藏入口，退出后保留原来的选择。\n- 点头像直接进入对方主页。长按头像把 @昵称 加入输入框，编辑好再发送。\n- 上滑时，消息在顶部导航栏下自然淡出。键盘和表情面板弹出时，最新消息会随输入栏一起上移。上翻查看历史消息时保留阅读位置。\n- 修复轻点部分用户头像后，主页显示「未找到内容」的问题。\n- 聊天内容对所有人可见，支持表情和 BBCode。打开聊天室后自动加载新消息，确认发送成功后才清空输入框。\n\n### 草稿与短信\n\n- 发帖、发动态或回复动态时，如果读取草稿失败，退出编辑器会保留原稿。重试也会保护刚输入的内容。\n- 从个人主页发短信时，即使遇到同名用户，也不会误把其他人的未读短信标为已读。\n\n### 收藏与列表\n\n- 修复部分收藏和剧集数据加载不完整时本地记录被覆盖的问题。收藏操作中断后，会重新核对实际的收藏状态。\n- 切回看过的列表时，屏蔽和解除屏蔽会按最新设置生效。刷新中切换页面，也能保留原来的内容和加载进度。\n- 多个页面同时加载相同内容时，减少重复请求。清理旧账号缓存时保留近期同步或更新过进度的账号。\n\n### 安装与校验\n\n适用于 iOS 26.0 及以上版本的 iPhone。请下载附件中的未签名 ",
-          "downloadURL": "https://gh-proxy.com/https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.2.6/Chogumi-0.2.6-Release-unsigned.ipa",
-          "size": 46296247,
-          "minOSVersion": "26.0"
-        }
       ]
     },
     {
@@ -12007,48 +12244,6 @@
       ]
     },
     {
-      "name": "Pikapika",
-      "bundleIdentifier": "opensource.pikapika",
-      "developerName": "ComicSparks",
-      "subtitle": "21.2M · 哔咔漫画全平台客户端",
-      "localizedDescription": "pikapika 是哔咔漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、分类、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
-      "tintColor": "#2C8AC8",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.32",
-          "date": "2026-12-19",
-          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this pro",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
-          "size": 22241531,
-          "minOSVersion": "13.0",
-          "buildVersion": "26-12-19",
-          "buildNumber": "26-12-19"
-        },
-        {
-          "version": "1.8.31",
-          "date": "2026-12-15",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/pikapika/releases/download/v1.8.31/pikapika-v1.8.31-ios_nosign-flutter_3.38.4.ipa",
-          "size": 22234580,
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.8.30",
-          "date": "2026-12-07",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/pikapika/releases/download/v1.8.30/pikapika-v1.8.30-ios_nosign-flutter_3.38.4.ipa",
-          "size": 19320721,
-          "minOSVersion": "13.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/categories_screen.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/comic_list.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/download_list_screen.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/reader.webp"
-      ]
-    },
-    {
       "name": "Account Atlas",
       "bundleIdentifier": "dev.huichen.atlas",
       "developerName": "Ckxkx",
@@ -12633,7 +12828,7 @@
       "name": "小果影视",
       "bundleIdentifier": "com.yingshib.xg",
       "developerName": "Xanerix",
-      "subtitle": "53.7M · Flutter 多平台影视 · 短剧…",
+      "subtitle": "53.8M · Flutter 多平台影视 · 短剧…",
       "localizedDescription": "Flutter 编写的短剧与影视客户端，包含全部站源并可在设置里逐个开关。支持追剧、观看记录、多用户、本地下载与备份。站源可用性取决于源站与网络状况。",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Xanerix/guoapp/app-pre-release/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#3350D0",
@@ -12643,9 +12838,9 @@
           "version": "2.0.7",
           "buildVersion": "26-12-17",
           "date": "2026-12-17",
-          "localizedDescription": "🧪 预发布 app-pre-release（2026-12-31）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- 6a792c4 feat(downloads): 支持下载后并行处理文件并独立设置任务数（#355）\n- 3190df4 fix(modules): 仓库索引无效时提示检查订阅地址（#396）\n- 092ed21 feat(tv): 支持多选下载、任务管理和离线播放，修复悬停遮盖焦点色（#379）\n- a608197 fix(playback): 红果线路缺少 ETag 时按文件版本复用视频缓存（#393）\n- 6f05a83 feat(player): Windows 播放器和迷你窗口支持调节窗口不透明度（#357）\n- f37722b feat(modules): 支持订阅第三方模块仓库、镜像回退和按来源更新恢复（#364）\n- 4579cd6 feat(player): 竖屏播放支持两侧滑动调节亮度和音量，中间滑动切集（#377）\n- f5e8b2c fix(playback): 复用红果切集换线路后的已验证缓存，减少无 ETag 时的重复读取（#393）\n- ea8dbbe fix(webdav): 兼容坚果云裸 ETag，处理同步时的 409 和 412 冲突（#394）\n- 4975a50 feat(desktop): 支持用老板键恢复窗口",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20270101.6a792c4-ios-unsigned.ipa",
-          "size": 56330462,
+          "localizedDescription": "🧪 预发布 app-pre-release（2027-01-01）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- 94fd357 fix(android): 新增视频输出方式，解决 ExoPlayer 和 mpv 硬解绿边（#395）\n- fe3db47 feat(playback): 支持红果同次播放期间断网回看缓存，缺片时提示联网重试（#393）\n- 614378b feat(playback): 支持自定义视频缓存上限、动态预载下一集并精简竖屏切集提示（#393）\n- 6a792c4 feat(downloads): 支持下载后并行处理文件并独立设置任务数（#355）\n- 3190df4 fix(modules): 仓库索引无效时提示检查订阅地址（#396）\n- 092ed21 feat(tv): 支持多选下载、任务管理和离线播放，修复悬停遮盖焦点色（#379）\n- a608197 fix(playback): 红果线路缺少 ETag 时按文件版本复用视频缓存（#393）\n- 6f05a83 feat(player): Windows 播放器和迷你窗口支持调节窗口不透明度（#357）\n- f37722b feat(modules): 支持订阅第三方模块仓库、镜像回退和按来源更新恢复（#364）\n- 4579cd6 feat(player): 竖屏播放支持两侧",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20270102.94fd357-ios-unsigned.ipa",
+          "size": 56375613,
           "minOSVersion": "15.5",
           "buildNumber": "26-12-17"
         },
@@ -12975,44 +13170,6 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/images/main.webp"
-      ]
-    },
-    {
-      "name": "Jasmine",
-      "bundleIdentifier": "opensource.jasmine",
-      "developerName": "ComicSparks",
-      "subtitle": "17.3M · JM 漫画全平台客户端",
-      "localizedDescription": "Jasmine 是 JM 漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/ComicSparks/jasmine/master/images/ic.png",
-      "tintColor": "#A1B530",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.2",
-          "date": "2026-12-15",
-          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n分流都不行可以试试 手动输入分流 www.cdnhth.net  本不支持中日韩地区使用\r\n\r\nMany new features have been added; please find them in Settings. / 追加了诸多新特性，需要从设置中找到。 / 多くの新機能を追加しました。設定から見つけてください。 / 많은 신규 기능이 추가되었습니다. 설정에서 찾아주세요. / Se han añadido muchas funciones nuevas; búscalas en Ajustes. / De nombreuses nouvelles fonctionnalités ont été ajoutées ; veuillez les trouver dans les paramètres.\r\n\r\n-----\r\n\r\nThe author will not publish this software’s source code or build artif",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/jasmine/releases/download/v1.8.2/jasmine-v1.8.2-nosign.ipa",
-          "size": 18103532,
-          "minOSVersion": "13.0",
-          "buildVersion": "26-12-15",
-          "buildNumber": "26-12-15"
-        },
-        {
-          "version": "1.8.1",
-          "date": "2026-12-14",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/jasmine/releases/download/v1.8.1/jasmine-v1.8.1-nosign.ipa",
-          "size": 18102704,
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.7.27",
-          "buildVersion": "54",
-          "date": "2026-11-30",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/jasmine/releases/download/v1.7.27/jasmine-v1.7.27-nosign.ipa",
-          "size": 15453046,
-          "minOSVersion": "13.0",
-          "buildNumber": "54"
-        }
       ]
     },
     {
@@ -15992,7 +16149,7 @@
       "name": "Shirox",
       "bundleIdentifier": "com.shirox.app",
       "developerName": "xibrox",
-      "subtitle": "27.3M · Personal anime and manga…",
+      "subtitle": "27.5M · Personal anime and manga…",
       "localizedDescription": "A free, source-available library manager for iPhone, iPad and Mac. Track what you watch and read, keep it in sync with AniList and MyAnimeList, and play it from the sources you connect.",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/icon.webp",
       "tintColor": "#4536D2",
@@ -16001,9 +16158,9 @@
         {
           "version": "1.0.6",
           "date": "2026-10-08",
-          "localizedDescription": "iPad and Mac: the Library, Downloads, Upcoming, profiles, Settings and the pages of modules, manga, Simkl and Jellyfin now look like Home, with one title's artwork filling the page. Settings > General > Full-Screen Design brings the old pages back.\n\niCloud sync: in the TestFlight version, Settings > Backup & Restore can keep your progress, My Library, settings and modules the same on your devices. It is off by default. Make a backup before you turn it on. It needs an Apple signature that sideloaded copies don't have, so it isn't available there.\n\nMy Library: it opens on a list of everything, i",
+          "localizedDescription": "Novels: the reader shows the pictures in a chapter, in their place in the text, while scrolling and while turning pages. Some modules leave pictures out, and their chapters still have none.\n\nPlayer: in the new player, pressing the middle of the picture pauses and plays, even with the controls hidden. If you prefer the buttons there as in the old player, turn on Play Buttons in the Middle in Settings > Player.\n\n\n**Downloads:** Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
           "downloadURL": "https://gh-proxy.com/https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 28634192,
+          "size": 28838458,
           "minOSVersion": "15.0",
           "buildVersion": "26-10-08",
           "buildNumber": "26-10-08"
