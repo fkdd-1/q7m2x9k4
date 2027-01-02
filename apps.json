@@ -1,62 +1,71 @@
 {
   "name": "热门应用源",
   "subtitle": "按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 478 个，按更新时间倒序排列。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 484 个，按更新时间倒序排列。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.fkdd1.source",
   "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/icon.png",
   "headerURL": "https://gh-proxy.com/https://raw.githubusercontent.com/fkdd-1/q7m2x9k4/main/header.png",
   "website": "https://github.com/fkdd-1",
   "tintColor": "#6B4EFF",
   "featuredApps": [
+    "com.animecompanion.ios",
     "com.antunes.app",
     "com.apex.apexduanju",
     "com.pxx917144686.App",
-    "site.angelstudio.bookorbit",
-    "io.github.touhougo.chogumi"
+    "com.roitium.bbplayer"
   ],
   "apps": [
+    {
+      "name": "AniNext",
+      "bundleIdentifier": "com.animecompanion.ios",
+      "developerName": "goon-123",
+      "subtitle": "36.8M · 动漫漫画与小说追踪",
+      "localizedDescription": "原生 SwiftUI 媒体发现、追踪、阅读与自有来源管理工具。\n\n上游项目：https://github.com/goon-123/AniNext\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/goon-123?size=460",
+      "tintColor": "#2AC227",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.62.151",
+          "buildVersion": "01-02",
+          "date": "2027-01-02",
+          "localizedDescription": "AniNext 0.62.151: read the news in the app\n\nAniNext is an app for anime, manga and novels on iPhone and iPad, built with AI assistance.\n\nEn español: las noticias de Crunchyroll y Anime Corner se leen dentro de la app, con tamaño de letra, página sepia u oscura y videos.\nDownload and install\n\nDownload AniNext-0.62.151-build306-unsigned.ipa from Assets below. It is unsigned: sign and sideload it the way you prefer. It needs iOS or iPadOS 17 or later; the optional Safari extension needs 18 or later. This is an early community release, not an App Store or TestFlight build.\n\nUpdating? Install it ov",
+          "downloadURL": "https://gh-proxy.com/https://github.com/goon-123/AniNext/releases/download/v0.62.151/AniNext-0.62.151-build306-unsigned.ipa",
+          "size": 38539881,
+          "minOSVersion": "17.0",
+          "buildNumber": "01-02"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
     {
       "name": "Antunes",
       "bundleIdentifier": "com.antunes.app",
       "developerName": "Anyu1014",
-      "subtitle": "14.6M · 聚合网易云、QQ、酷狗、汽水…",
-      "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "subtitle": "14.6M · 聚合音乐客户端",
+      "localizedDescription": "支持多个音乐服务、自有曲库、歌单与播放管理。\n\n上游项目：https://github.com/Anyu1014/Antunes\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/Anyu1014?size=460",
       "tintColor": "#C529A6",
       "category": "entertainment",
       "versions": [
         {
           "version": "5.9",
+          "buildVersion": "01-02",
           "date": "2027-01-02",
+          "localizedDescription": "Antunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n新增\n\n1. 原生接入 Spotify 与 Apple Music（双端）：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. 歌词来源新增 Spotify 与 Apple Music（双端）。\n3. 全面多语言与通用语言切换（双端）：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. 配置导入与导出（双端）：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。\n5. Android Auto 车机增强与「车机设置」（Android）：车机端新增 7 平台快捷切换与在线 / 收藏 / 全平台搜索；设置新增「车机设置」，支持三种 AA 歌词布局、延迟微调、长间奏回切歌名与断网自动重连播放。\n优化\n\n1. 跨平台借源两轮匹配升级（双端）：引入繁简转换、歌手别名表与两轮匹配；首轮全平台严格匹配原唱，避免翻唱截胡；次轮针对 Spotify / Apple Music 启",
           "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa",
           "size": 15339526,
-          "localizedDescription": "Antunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n\n## 新增\n\n1. **原生接入 Spotify 与 Apple Music（双端）**：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. **歌词来源新增 Spotify 与 Apple Music（双端）**。\n3. **全面多语言与通用语言切换（双端）**：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. **配置导入与导出（双端）**：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。\n5. **Android Auto 车机增强与「车机设置」（Android）**：车机端新增 7 平台快捷切换与在线 / 收藏 / 全平台搜索；设置新增「车机设置」，支持三种 AA 歌词布局、延迟微调、长间奏回切歌名与断网自动重连播放。\n\n## 优化\n\n1. **跨平台借源两轮匹配升级（双端）**：引入繁简转换、歌手别名表与两轮匹配；首轮全平台严格匹配原唱，避免翻",
           "minOSVersion": "16.0",
-          "buildVersion": "01-02",
           "buildNumber": "01-02"
-        },
-        {
-          "version": "5.8",
-          "date": "2027-01-01",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa",
-          "size": 14838689,
-          "localizedDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n## 新增\n\n1. **词幕状态栏歌词（Android）**：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. **评论无限加载（双端）**：热门与最新评论均支持触底自动加载更多。\n3. **电台滑动切歌（双端）**\n4. **歌手页切换平台（双端）**：右上角可按歌手名直接替换当前页，切换五平台。\n5. **歌单批量删除（双端）**：多选操作栏新增删除按钮。\n6. **车机平台切换与汽水听歌模式（CarPlay）**：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. **歌词转为简体（双端）**：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. **音乐触感（iPhone，实验性）**：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. **Cover Flow 交互（双端）**：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. **听歌时长手动刷新与补报（双端）**：开关左侧新增手动刷新入口，并支持补报。\n11. **关于页赞助（双端）**：新增赞助入口，弹窗展示微信与支付宝二维码。（万一有人需要呢(｡ì _ í｡)）\n\n## 优化\n",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.7",
-          "date": "2026-12-30",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa",
-          "size": 14679683,
-          "localizedDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n## 新增\n\n1. **DLNA 音频投送（双端）**：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. **歌词对应时间（双端）**：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. **板块管理实时模拟预览（双端）**：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. **听歌时长上报时间展示（双端）**：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。\n5. **车机双栏播放页布局（双端）**：新增左封面控制、右侧滚动歌词的车机播放页布局，让车载场景也能兼顾封面操作与歌词浏览。\n\n## 优化\n\n1. **设置页结构整理（双端）**\n   - 「本地优先」移至「播放与音效」中「下载音质」",
-          "minOSVersion": "16.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/explore.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/radio.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "ApexDrama",
@@ -139,6 +148,32 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/3.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/4.webp"
       ]
+    },
+    {
+      "name": "BBPlayer",
+      "bundleIdentifier": "com.roitium.bbplayer",
+      "developerName": "dusttrustrs",
+      "subtitle": "28.4M · B 站音乐播放器",
+      "localizedDescription": "BBPlayer 的原生 iOS 音乐播放客户端。\n\n上游项目：https://github.com/dusttrustrs/BBPlayer-iOS\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/dusttrustrs?size=460",
+      "tintColor": "#B82894",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "01-02",
+          "date": "2027-01-02",
+          "localizedDescription": "> 🏮 新年快乐，岁启新章！愿大家新的一年顺遂常伴。  \r\n> 本次 v1.4.0 带来多项重磅新特性：新增 MV 模式（双击封面同步播放 B 站视频与弹幕）、上线全新 「元旦」水墨国风主题、重构 手势多选与可自定义多选工具栏、打磨 上滑展开/下滑收起播放器动画、新增 定时关闭「播完当前曲目后停止」 与 歌单屏蔽/组内随机，并同步上游 v2.10.2 核心优化。\r\n\r\n---\r\n✨ 重点更新内容\r\n🎬 全新 MV 模式：同步视频与弹幕播放\r\n- 一键开启同步视频：在「设置 → 播放设置 → 播放器」新增 MV 模式 开关（默认关闭，可按需开启）。开启后，在音乐或播客播放页双击歌曲封面即可切换至与当前音频进度实时同步的 B 站视频画面，并支持原生弹幕显示与清晰度切换。\r\n- 高效缓冲与流畅操控：\r\n  - 移植本地 HLS 代理与缓冲优化逻辑，大幅缩短切换视频及倍速播放时的加载等待时间。\r\n  - 全屏/播放页支持：点击画面左/右侧快退或快进 15 秒、双指捏合缩放与拖拽画面、旋转锁定按钮、长按「下一首」2x 倍速播放、长按视频画面切换原生/分栏布局，以及临时关闭歌词预览卡片。\r\n  - 沉浸模式下自动隐藏冗余封面与标题，保留干净的视频与歌词阅读区域（支持双击视频或点击右上角关闭返回）。\r\n🏮 全新「元旦」水墨国风主题\r\n- 可扩展节日主题：在外观设置中支持自由切换「关闭 / 圣诞节",
+          "downloadURL": "https://gh-proxy.com/https://github.com/dusttrustrs/BBPlayer-iOS/releases/download/v1.4.0-iOS/BBPlayer_v1.4.0_iOS15_unsigned.ipa",
+          "size": 29731660,
+          "minOSVersion": "15.0",
+          "buildNumber": "01-02"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "BookOrbit",
@@ -507,6 +542,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3.1",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/dan1165/HeyDecrypt/releases/download/v1.3.1/HeyDecrypt-1.3.1-unsigned.ipa",
+          "size": 14389117,
+          "localizedDescription": "- Fixed the version picker hanging on “Loading Versions…” for apps with many releases. (#2)\n- Restored version numbers for older versions using batched metadata lookups. (#2)\n- Sped up older-version loading with URL-bag caching, concurrent metadata requests, and cached version names. (#2)\n- Unresolved older versions now show “Loading Version…” and then “Version Unavailable” instead of “Older Version”. (#2)",
+          "minOSVersion": "16.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
           "version": "1.3.0",
           "date": "2027-01-02",
           "downloadURL": "https://gh-proxy.com/https://github.com/dan1165/HeyDecrypt/releases/download/v1.3.0/HeyDecrypt-1.3.0-unsigned.ipa",
@@ -523,14 +568,6 @@
           "size": 14174664,
           "localizedDescription": "- Added live download size, speed, ETA and progress for App Store and TestFlight jobs.\n- Added app sizes in App Store search, Top Free, Top Paid, Top Grossing, Purchased and TestFlight lists.\n- Fixed older version names in the version picker.\n- Fixed TestFlight unavailable apps and cleaned up download errors.\n- Fixed purchase history parsing when Apple returns empty values.\n- Added redacted diagnostics, shareable logs and better failure details.\n- Added readable Markdown release notes.\n- Made release notes show only the current version changes.\n- Removed the unversioned IPA from release downlo",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.1.0",
-          "date": "2027-01-01",
-          "downloadURL": "https://gh-proxy.com/https://github.com/dan1165/HeyDecrypt/releases/download/v1.1.0/HeyDecrypt-1.1.0-unsigned.ipa",
-          "size": 14112763,
-          "localizedDescription": "> **Beta:** HeyDecrypt is still in beta and will receive frequent updates. Features and behavior may change between releases.\n\n**Supported iOS:** 16.0 – 27.3 RC (the range supported by the hotd0g exploit). Newer iOS versions are not supported.\n\n**Tested on:** iPhone Air running iOS 27.2.1.\n\n## HeyDecrypt 1.1.0\n\nCommit: `38d2b687419d874efb986da5f1ab18acb5215b73`\n\nChanges since `v1.0.0`:\n\n- Auto-publish a release when a new version reaches main (38d2b68)\n- Add TestFlight, charts, regions, older versions, caching and UI polish (ebdf499)\n\n**Full Changelog**: https://github.com/dan1165/HeyDecrypt/c",
-          "minOSVersion": "16.0"
         }
       ]
     },
@@ -545,27 +582,27 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.8.4",
+          "version": "1.8.5",
           "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/jasmine/releases/download/v1.8.5/jasmine-v1.8.5-nosign.ipa",
+          "size": 34208552,
           "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n分流都不行可以试试 手动输入分流 www.cdnhth.net  本不支持中日韩地区使用\r\n\r\n禁止商用大模型参考仓库\r\nManga Light Colorizer，sharky172/manga-light-colorizer，CC BY-NC-SA 4.0\r\nNLLB-200 distilled 600M，Xenova/nllb-200-distilled-600M，CC-BY-NC-4.0\r\nl\r\n\r\nMany new features have been added; please find them in Settings. / 追加了诸多新特性，需要从设置中找到。 / 多くの新機能を追加しました。設定から見つけてください。 / 많은 신규 기능이 추가되었습니다. 설정에서 찾아주세요. / Se han añadido muchas funciones nuevas; búscalas en Ajustes. / De nombreuses nouvelles f",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/jasmine/releases/download/v1.8.4/jasmine-v1.8.4-nosign.ipa",
-          "size": 34212627,
           "minOSVersion": "13.0",
           "buildVersion": "01-02",
           "buildNumber": "01-02"
+        },
+        {
+          "version": "1.8.4",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/jasmine/releases/download/v1.8.4/jasmine-v1.8.4-nosign.ipa",
+          "size": 34212627,
+          "minOSVersion": "13.0"
         },
         {
           "version": "1.8.3",
           "date": "2027-01-02",
           "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/jasmine/releases/download/v1.8.3/jasmine-v1.8.3-nosign.ipa",
           "size": 34209061,
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.8.2",
-          "date": "2026-12-15",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/jasmine/releases/download/v1.8.2/jasmine-v1.8.2-nosign.ipa",
-          "size": 18103532,
           "minOSVersion": "13.0"
         }
       ]
@@ -1363,45 +1400,27 @@
       "name": "Swiftlili",
       "bundleIdentifier": "life.vae.Swiftlili",
       "developerName": "un1dea",
-      "subtitle": "10.6M · 哔哩哔哩第三方客户端",
-      "localizedDescription": "非官方开源哔哩哔哩原生客户端，液态玻璃风格，支持 iPhone / iPad。第三方项目，与哔哩哔哩官方无关。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/icon.webp",
+      "subtitle": "10.6M · 非官方 B 站客户端",
+      "localizedDescription": "原生 SwiftUI/UIKit 视频及弹幕客户端，支持 iPhone 和 iPad。\n\n上游项目：https://github.com/un1dea/Swiftlili\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/un1dea?size=460",
       "tintColor": "#A3C529",
       "category": "entertainment",
       "versions": [
         {
           "version": "2.3.0",
+          "buildVersion": "01-02",
           "date": "2027-01-02",
+          "localizedDescription": "非官方第三方哔哩哔哩原生客户端，支持 macOS、iPhone、iPad、Apple TV。\r\n新功能\r\n\r\nmacOS\r\n\r\n- 进出全屏时，弹幕跟着画面一起放大、缩回，不再中断重排\r\n- 在画面上用触控板双指张开进入全屏，捏合退出，带触感反馈\r\n- 右键菜单加上图标\r\n\r\niOS、tvOS\r\n\r\n- 有新版本时在首页提醒，点开可以看更新内容，只提醒和本平台有关的更新\r\n\r\nmacOS、iOS\r\n\r\n- 播放时开关弹幕、更换清晰度，会自动记为默认设置；选 HDR 或杜比视界时记为“最佳画质”\r\n- 标签切换器拖动时有了惯性和液态效果，更跟手\r\n\r\nmacOS、iOS、tvOS\r\n\r\n- 新增开关，可以关闭视频快结束时的“接下来播放”提示，默认开启\r\n优化\r\n\r\n- 弹幕很多的视频播放更流畅（macOS、iOS、tvOS）\r\n- 窗口播放、弹幕很多时，显卡占用明显降低（macOS）\r\nBUG 修复\r\n\r\n- 切换分 P 或分集时，旧视频会继续播放一会儿才切换（macOS、iOS）\r\n- 简洁弹幕模式下，弹幕很多时会落后于画面（macOS）\r\n- 从小窗回到直播间时会重新加载（macOS）\r\n- 进出调度中心时，侧栏图标会闪烁（macOS）\r\n- 倍速播放时，弹幕会反复重排（tvOS）\r\n下载\r\n\r\n| 文件 | 平台 | 说明 |\r\n| --- | --- | --- |\r\n| S",
           "downloadURL": "https://gh-proxy.com/https://github.com/un1dea/Swiftlili/releases/download/v2.3.0/Swiftlili-2.3.0-iOS.ipa",
           "size": 11080844,
-          "localizedDescription": "非官方第三方哔哩哔哩原生客户端，支持 macOS、iPhone、iPad、Apple TV。\r\n\r\n## 新功能\r\n\r\n**macOS**\r\n\r\n- 进出全屏时，弹幕跟着画面一起放大、缩回，不再中断重排\r\n- 在画面上用触控板双指张开进入全屏，捏合退出，带触感反馈\r\n- 右键菜单加上图标\r\n\r\n**iOS、tvOS**\r\n\r\n- 有新版本时在首页提醒，点开可以看更新内容，只提醒和本平台有关的更新\r\n\r\n**macOS、iOS**\r\n\r\n- 播放时开关弹幕、更换清晰度，会自动记为默认设置；选 HDR 或杜比视界时记为“最佳画质”\r\n- 标签切换器拖动时有了惯性和液态效果，更跟手\r\n\r\n**macOS、iOS、tvOS**\r\n\r\n- 新增开关，可以关闭视频快结束时的“接下来播放”提示，默认开启\r\n\r\n## 优化\r\n\r\n- 弹幕很多的视频播放更流畅（macOS、iOS、tvOS）\r\n- 窗口播放、弹幕很多时，显卡占用明显降低（macOS）\r\n\r\n## BUG 修复\r\n\r\n- 切换分 P 或分集时，旧视频会继续播放一会儿才切换（macOS、iOS）\r\n- 简洁弹幕模式下，弹幕很多时会落后于画面（macOS）\r\n- 从小窗回到直播间时会重新加载（macOS）\r\n- 进出调度中心时，侧栏图标会闪烁（macOS）\r\n- 倍速播放时，弹幕会反复重排（tvOS）\r\n\r\n## 下载\r\n\r\n| 文件 |",
           "minOSVersion": "16.0",
-          "buildVersion": "01-02",
           "buildNumber": "01-02"
-        },
-        {
-          "version": "2.2.5",
-          "date": "2027-01-01",
-          "downloadURL": "https://gh-proxy.com/https://github.com/un1dea/Swiftlili/releases/download/v2.2.5/Swiftlili-2.2.5-iOS.ipa",
-          "size": 10991395,
-          "localizedDescription": "非官方第三方哔哩哔哩原生客户端，支持 macOS、iPhone、iPad、Apple TV。\r\n\r\n## BUG 修复\r\n\r\n- 尝试修复部分 Mac 接外接 HDR 显示器时，HDR 视频无法播放\r\n- 首选线路中断或数据不完整时视频无法播放，现在会自动换到其他线路（macOS、iOS、tvOS）\r\n\r\n## 下载\r\n\r\n| 文件 | 平台 | 说明 |\r\n| --- | --- | --- |\r\n| Swiftlili-2.2.5-macOS.dmg | macOS 12+（Apple Silicon / Intel） | ad-hoc 签名，未经公证，首次启动见下方提示 |\r\n| Swiftlili-2.2.5-iOS.ipa | iOS / iPadOS 16+ | 未签名，需要用 AltStore、SideStore、Sideloadly 等工具以你自己的 Apple ID 重签后安装 |\r\n| Swiftlili-2.2.5-tvOS.ipa | tvOS 17+ | 未签名，用 Sideloadly 等工具重签后安装，或用 Xcode 从源码运行 |\r\n\r\n所有安装包均不含任何开发者证书。`SHA256SUMS.txt` 为校验值：\r\n\r\n```\r\na3a0b697613508a04026776591b3d80492c490977a2a0fab79324261aae5",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.2.4",
-          "date": "2026-12-31",
-          "downloadURL": "https://gh-proxy.com/https://github.com/un1dea/Swiftlili/releases/download/v2.2.4/Swiftlili-2.2.4-iOS.ipa",
-          "size": 10975570,
-          "localizedDescription": "非官方第三方哔哩哔哩原生客户端，支持 macOS、iPhone、iPad、Apple TV。\r\n\r\n## BUG 修复\r\n\r\n- Mac 全屏时画面偶尔卡住、弹幕消失，要快进两下才能恢复\r\n- Mac 进入全屏时画面跳一下\r\n- 尝试修复部分 Mac 接外接 HDR 显示器时，清晰度里没有 HDR / 杜比视界选项\r\n\r\n## 下载\r\n\r\n| 文件 | 平台 | 说明 |\r\n| --- | --- | --- |\r\n| Swiftlili-2.2.4-macOS.dmg | macOS 12+（Apple Silicon / Intel） | ad-hoc 签名，未经公证，首次启动见下方提示 |\r\n| Swiftlili-2.2.4-iOS.ipa | iOS / iPadOS 16+ | 未签名，需要用 AltStore、SideStore、Sideloadly 等工具以你自己的 Apple ID 重签后安装 |\r\n| Swiftlili-2.2.4-tvOS.ipa | tvOS 17+ | 未签名，用 Sideloadly 等工具重签后安装，或用 Xcode 从源码运行 |\r\n\r\n所有安装包均不含任何开发者证书。`SHA256SUMS.txt` 为校验值：\r\n\r\n```\r\n8333402bb38e3b154fb208bb144faf2f793b8702ae994f0f3a3d",
-          "minOSVersion": "16.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-1.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-2.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-3.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-4.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "TreeNB 树应用",
@@ -1906,44 +1925,28 @@
     {
       "name": "EmuPC",
       "bundleIdentifier": "io.github.emupc.EmuPC",
-      "developerName": "EmuPC",
-      "subtitle": "180.6M · Play the Windows games y…",
-      "localizedDescription": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller, touch controls, or keyboard and mouse; JIT is required.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
+      "developerName": "yabdelsa2862-lab",
+      "subtitle": "180.6M · PC 游戏模拟器",
+      "localizedDescription": "基于 Madeira 的独立 Windows 游戏模拟环境，仅用于自己有权使用的游戏。\n\n上游项目：https://github.com/yabdelsa2862-lab/EmuPC\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/yabdelsa2862-lab?size=460",
       "tintColor": "#2D66C2",
       "category": "games",
       "versions": [
         {
           "version": "2.1.5",
+          "buildVersion": "01-01",
           "date": "2027-01-01",
+          "localizedDescription": "🧪 预发布 2.1.5（2026-12-31）\n\nEmuPC 2.1.5 beta\n\nFixes for games that crashed or drew only part of the picture. We haven't been able to try these fixes in the games themselves, so please tell us in each issue whether yours works now.\nFixes\n- Teardown: solid objects should appear; only the sky, water and cables did before. Controllers still don't work in it (#42).\n- Factorio: the ground shouldn't be black any more (#75).\n- Dying Light: fixes the crash after the logo. Turning on Newer OpenGL also gets it running, as one player found in 2.1.4 (#73).\n- Project Zomboid: fixes a cause of the crash after t",
           "downloadURL": "https://gh-proxy.com/https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.5/EmuPC-2.1.5.ipa",
           "size": 189395620,
-          "localizedDescription": "## EmuPC 2.1.5 beta\n\nFixes for games that crashed or drew only part of the picture. **We haven't been able to try these fixes in the games themselves**, so please tell us in each issue whether yours works now.\n\n### Fixes\n- **Teardown**: solid objects should appear; only the sky, water and cables did before. Controllers still don't work in it (#42).\n- **Factorio**: the ground shouldn't be black any more (#75).\n- **Dying Light**: fixes the crash after the logo. Turning on Newer OpenGL also gets it running, as one player found in 2.1.4 (#73).\n- **Project Zomboid**: fixes a cause of the crash afte",
           "minOSVersion": "17.0",
-          "buildVersion": "01-01",
           "buildNumber": "01-01"
-        },
-        {
-          "version": "2.1.4",
-          "date": "2026-12-30",
-          "downloadURL": "https://gh-proxy.com/https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.4/EmuPC-2.1.4.ipa",
-          "size": 189383118,
-          "localizedDescription": "## EmuPC 2.1.4\n\nFixes for games that closed, froze or wouldn't download, and a first try at newer OpenGL games.\n\n### Fixes\n- **EmuPC closing about a second after you press Play** when the status bar changes. Confirmed fixed in Persona 3 Reload (#69).\n- **Balatro**: the blue screen is gone, confirmed by the person who reported it (#31).\n- **BioShock Remastered, Civilization VI and other 2K games** that stopped with \"required shared content install metadata\" should now download (#64).\n- **Hades II** should no longer get stuck behind an error window at the first boon. EmuPC now adds the line that",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.1.3",
-          "date": "2026-12-22",
-          "downloadURL": "https://gh-proxy.com/https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.3/EmuPC-2.1.3.ipa",
-          "size": 184254322,
-          "localizedDescription": "## EmuPC 2.1.3\n\nSteam chat comes to EmuPC, plus fixes for games that wouldn't start after switching phones and for controllers in Persona 3 Reload.\n\n### New: Steam chat\n- **Message your Steam friends from EmuPC.** Tap the new friends button at the top of the Library, or a friend in Steam Friends. You get your past messages, typing dots, unread counts, Steam avatars and the name of the game each friend is playing.\n- **Notifications**: a banner inside EmuPC, or an iOS notification, when a message arrives while EmuPC is running. iOS pauses EmuPC a little while after you leave it, so messages sent",
-          "minOSVersion": "17.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/home-phone-r.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/game-card-phone-r.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "FitFace",
@@ -2563,6 +2566,42 @@
           "size": 14065473
         }
       ]
+    },
+    {
+      "name": "Solen",
+      "bundleIdentifier": "com.solen.browser",
+      "developerName": "barismd",
+      "subtitle": "77.9M · Chromium 浏览器",
+      "localizedDescription": "面向 iPhone/iPad 的 Chromium 浏览器，含 Blink/V8 和扩展界面。\n\n上游项目：https://github.com/barismd/solen\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/barismd?size=460",
+      "tintColor": "#9F2ECB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.6.1",
+          "buildVersion": "01-01",
+          "date": "2027-01-01",
+          "localizedDescription": "Fixes the crash at the start of 0.6.\n\n- Solen opens again on phones in English and in every other language it has no texts for. 0.6 closed at once on all of them.\n- Add to Home Screen: icons made by Solen as an app of its own opened LiveContainer, which said that the app was not found. Remove such an icon (Settings > General > VPN & Device Management) and add it again.\n- Fast Mode: Solen as an app of its own asked SideStore and BariStore to send the certificate to LiveContainer instead of to Solen.\n\nInstall it over 0.6, your tabs and settings stay.\n\nNeeds iOS or iPadOS 27.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/barismd/solen/releases/download/v0.6.1/Solen.ipa",
+          "size": 81692332,
+          "minOSVersion": "27.0",
+          "buildNumber": "01-01"
+        },
+        {
+          "version": "0.6",
+          "buildVersion": "8195.43",
+          "date": "2027-01-01",
+          "localizedDescription": "The first public version of Solen: the real Chromium (Blink and V8) on iPhone and iPad.\n\n- Needs iOS or iPadOS 27.\n- Installs with BariStore, SideStore, AltStore and other tools that sign apps, or runs inside LiveContainer: Install\n- Turn on Fast Mode after the first start; without it websites with much JavaScript are slow.\n\nWhat it can do and what is missing is in the README.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/barismd/solen/releases/download/v0.6/Solen.ipa",
+          "size": 81687753,
+          "minOSVersion": "26.0",
+          "buildNumber": "8195.43"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "Tether",
@@ -4225,6 +4264,32 @@
       ]
     },
     {
+      "name": "Cartouche",
+      "bundleIdentifier": "io.github.clabeuhtegrite.cartouche",
+      "developerName": "cartouche-app",
+      "subtitle": "31.1M · 自有 Switch 游戏启动器",
+      "localizedDescription": "基于 LiveContainer/SideStore 的自有游戏启动、签名及同步工具，不包含游戏数据。\n\n上游项目：https://github.com/cartouche-app/Cartouche\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/cartouche-app?size=460",
+      "tintColor": "#CAC22F",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.26.0",
+          "buildVersion": "26-12-30",
+          "date": "2026-12-30",
+          "localizedDescription": "🧪 预发布 0.26.0（2026-12-30）\n\nCartouche 0.26.0 gives the games that start in its place a Home button, keeps a sign-in going when Apple's server cannot answer for a moment, and no longer keeps a game waiting for a NAS or a Mac that stopped answering.\n\n- Home button: the games that start in Cartouche's place, such as Mario Kart World, have one too: it pauses the game, and takes you back to Cartouche without closing the app yourself. Going back closes the game, so save first. A controller's Home button, or both its sticks held in for a second, do the same. Not tried on a real iPhone yet.\n- Signing in",
+          "downloadURL": "https://gh-proxy.com/https://github.com/cartouche-app/Cartouche/releases/download/v0.26.0/Cartouche-0.26.0-SideStore.ipa",
+          "size": 32630328,
+          "minOSVersion": "15.0",
+          "buildNumber": "26-12-30"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "developerName": "Rone89",
@@ -4460,6 +4525,32 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jerkgram/images/bot.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jerkgram/images/photo.webp"
       ]
+    },
+    {
+      "name": "LemoNX",
+      "bundleIdentifier": "com.ltchipotle.LemoNX",
+      "developerName": "ltchipotle",
+      "subtitle": "133.5M · Nintendo Switch 模拟器",
+      "localizedDescription": "面向 iPhone / iPad 的 Switch 模拟器。IPA 直连作者 Codeberg 版本化发行，需使用有权使用的游戏及固件。\n\n上游：https://codeberg.org/ltchipotle/LemoNX.Binaries",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/laincat?size=512",
+      "tintColor": "#6731B9",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2026.12.30",
+          "buildVersion": "26-12-30",
+          "date": "2026-12-30",
+          "localizedDescription": "A big update since 316:\n\n- Home, a new library with your recent games up front. New installs start with it. Updating? LemoNX asks you once.\n- Redesigned screens for Settings, games, saves and in-game menus, on iPhone, iPad and Mac.\n- Leave a game for your library and come back to it.\n- A new launch screen in three styles.\n- On-screen controls with 16 looks, over the game or beside it.\n- Choose your online server, for all games or one by one, with friends, lobbies and news.\n- Switch 2 controllers over Bluetooth, and Split View on iPad.\n- Smoother frame generation, shorter pauses, and safer save",
+          "downloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.30-465/LemoNX-2026.12.30-465.ipa",
+          "size": 139978228,
+          "minOSVersion": "17.0",
+          "buildNumber": "26-12-30"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "MiniWatts",
@@ -7650,6 +7741,32 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/detail.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/player.webp"
       ]
+    },
+    {
+      "name": "BuildBox",
+      "bundleIdentifier": "com.mikevillarroel.buildbox",
+      "developerName": "MikeBuilds",
+      "subtitle": "28.6M · 本机 IPA 构建及签名工具",
+      "localizedDescription": "作者提供的编译、签名、管理 IPA 工具。安装包固定到经核验的上游 Git 提交，不使用 mutable main 下载直链。",
+      "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
+      "tintColor": "#A1BD32",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "buildVersion": "26-12-26",
+          "date": "2026-12-26",
+          "localizedDescription": "BuildBox 2.3.0 — new notifications bell (announcements, app updates, certificate & profile expiry warnings), grouped glass panels in Catalog, Signed and Sign, category chips inside the app margins, a description under every setting, Featured carousel centering + Compact auto-scroll fixes, and hare/tortoise/snail speed icons. Requires iOS 18+.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/73b40c53ac4405ccf2cf235952de5e2c63bd41b8/releases/BuildBox-2.3.0.ipa",
+          "size": 29946650,
+          "minOSVersion": "18.0",
+          "buildNumber": "26-12-26"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "Coop",
@@ -12298,44 +12415,6 @@
       ]
     },
     {
-      "name": "BuildBox",
-      "bundleIdentifier": "com.mikevillarroel.buildbox",
-      "developerName": "mikevillarroel",
-      "subtitle": "27.1M · 手机编译签名装应用",
-      "localizedDescription": "在 iPhone 上写 Swift 代码、借自己的 GitHub 云端编译成未签名 IPA，再导入自己的证书在本机签名安装，支持注入 dylib；签名用自有证书，应用本身不卖证书。未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/mikevillarroel?size=256",
-      "tintColor": "#A1BD32",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "2.2.0",
-          "buildVersion": "26-12-18",
-          "date": "2026-12-18",
-          "localizedDescription": "# BuildBox 2.2.0\n\nThe biggest BuildBox update yet — a rebuilt Sign page, Backup & Restore, smarter signing warnings, versions everywhere, and a full visual refresh.\n\n## ✍️ Sign page, rebuilt\n- Hero **Signing Identity** card showing the active certificate combo at a glance\n- Fixed-size **Import IPA** card with app icon, name, bundle ID, version, size and signed/unsigned state\n- **Change Icon** button next to the imported IPA, plus long-press on the icon\n- Redesigned **Signature** button with a clean rounded shape, pinned just above the bottom bar\n\n## 🪪 Signing Identity & certificates\n- One **Si",
-          "downloadURL": "https://gh-proxy.com/https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
-          "size": 28376493,
-          "minOSVersion": "18.0",
-          "buildNumber": "26-12-18"
-        },
-        {
-          "version": "2.1.9",
-          "date": "2026-11-28",
-          "localizedDescription": "Maintenance update.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
-          "size": 27614211,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.1.8",
-          "date": "2026-11-17",
-          "localizedDescription": "# BuildBox 2.1.8 — What's New (release notes)\n\n**Headline: Sign with Apple ID is here — plus a whole new look.**\n\n- **Sign with Apple ID** — no certificate files needed. Sign in with your Apple ID right in the Sign tab and BuildBox takes care of the rest: sign your IPAs and install them, all on your iPhone. Developer accounts and free Apple IDs both work.\n- **Free Apple IDs install too** — apps signed with a free Apple ID install right from the same page, with the built-in Pair & LocalDev. No computer needed.\n- **Remove Glass theme** — new in Settings → Appearance, on by default: every glass s",
-          "downloadURL": "https://gh-proxy.com/https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.8/BuildBox-2.1.8.ipa",
-          "size": 25079319,
-          "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
       "name": "Dusklight",
       "bundleIdentifier": "dev.twilitrealm.dusk",
       "developerName": "Twilit Realm",
@@ -14368,9 +14447,9 @@
       "name": "Shazarr",
       "bundleIdentifier": "com.shazarr.app",
       "developerName": "cstaelen",
-      "subtitle": "1.5M · 开源听歌识曲",
-      "localizedDescription": "开源听歌识曲应用（Shazam 替代），跨平台，iOS 为未签名 IPA，需签名后安装。",
-      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/cstaelen?size=256",
+      "subtitle": "1.5M · 歌曲识别与媒体库工具",
+      "localizedDescription": "非官方歌曲识别客户端，可连接自有媒体库和音乐管理服务。\n\n上游项目：https://github.com/cstaelen/shazarr\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/cstaelen?size=460",
       "tintColor": "#D25232",
       "category": "entertainment",
       "versions": [
@@ -14378,7 +14457,7 @@
           "version": "0.3.10",
           "buildVersion": "26-12-02",
           "date": "2026-12-02",
-          "localizedDescription": "## 📦 0.3.10\r\n\r\n### 🚀 Fixed\r\n\r\n- Fix second recording failure #403\r\n\r\n\r\n**Full Changelog**: https://github.com/cstaelen/shazarr/compare/v0.3.9...v0.3.10",
+          "localizedDescription": "📦 0.3.10\r\n🚀 Fixed\r\n\r\n- Fix second recording failure #403\r\n\r\n\r\nFull Changelog: https://github.com/cstaelen/shazarr/compare/v0.3.9...v0.3.10",
           "downloadURL": "https://gh-proxy.com/https://github.com/cstaelen/shazarr/releases/download/v0.3.10/shazarr-unsigned.ipa",
           "size": 1529091,
           "minOSVersion": "16.0",
@@ -14386,21 +14465,19 @@
         },
         {
           "version": "0.3.9",
+          "buildVersion": "309",
           "date": "2026-11-25",
-          "localizedDescription": "## 📦 0.3.9\r\n\r\n### 🚀 Added\r\n\r\n- Already requested tag on history items #394\r\n- Already requested filter on history panel #394\r\n- Parameter toggle to show/hide already requested item in history panel #394\r\n\r\n\r\n**Full Changelog**: https://github.com/cstaelen/shazarr/compare/v0.3.8...v0.3.9",
+          "localizedDescription": "📦 0.3.9\r\n🚀 Added\r\n\r\n- Already requested tag on history items #394\r\n- Already requested filter on history panel #394\r\n- Parameter toggle to show/hide already requested item in history panel #394\r\n\r\n\r\nFull Changelog: https://github.com/cstaelen/shazarr/compare/v0.3.8...v0.3.9",
           "downloadURL": "https://gh-proxy.com/https://github.com/cstaelen/shazarr/releases/download/v0.3.9/shazarr-unsigned.ipa",
           "size": 1571523,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.3.8",
-          "date": "2026-11-21",
-          "localizedDescription": "## 📦 0.3.8\r\n\r\n### 🚀 Added\r\n\r\n- API unsigned iOS package available to download #384\r\n\r\n### 🐛 Fixed\r\n\r\n- Fix Tidarr errors handler #386\r\n- Fix iOS build #385\r\n\r\n\r\n**Full Changelog**: https://github.com/cstaelen/shazarr/compare/v0.3.7...v0.3.8",
-          "downloadURL": "https://gh-proxy.com/https://github.com/cstaelen/shazarr/releases/download/v0.3.8/shazarr-unsigned.ipa",
-          "size": 1570529,
-          "minOSVersion": "16.0"
+          "minOSVersion": "15.0",
+          "buildNumber": "309"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "奇瑞车控",
@@ -14468,6 +14545,32 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/images/source.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/images/reader.webp"
       ]
+    },
+    {
+      "name": "Halopane",
+      "bundleIdentifier": "io.github.koksalberkay.halopane",
+      "developerName": "KoksalBerkay",
+      "subtitle": "20.8M · VITURE XR 多屏浏览",
+      "localizedDescription": "用于 VITURE XR 眼镜的多屏浏览与空间媒体工具。\n\n上游项目：https://github.com/KoksalBerkay/Halopane\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/KoksalBerkay?size=460",
+      "tintColor": "#BE6B27",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.2",
+          "buildVersion": "26-12-01",
+          "date": "2026-12-01",
+          "localizedDescription": "- Fixed Halopane getting stuck on Waiting for head tracking when external display updates stall. Verified on iPhone 17.\n- Instagram now opens as the desktop site by default so videos open at the correct width. Saved site preferences still apply.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/KoksalBerkay/Halopane/releases/download/v0.2.2/Halopane.ipa",
+          "size": 21796044,
+          "minOSVersion": "16.0",
+          "buildNumber": "26-12-01"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "iTorrent",
@@ -16198,29 +16301,27 @@
       "name": "Shirox",
       "bundleIdentifier": "com.shirox.app",
       "developerName": "xibrox",
-      "subtitle": "27.5M · Personal anime and manga…",
-      "localizedDescription": "A free, source-available library manager for iPhone, iPad and Mac. Track what you watch and read, keep it in sync with AniList and MyAnimeList, and play it from the sources you connect.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/icon.webp",
+      "subtitle": "27.5M · 动漫与阅读追踪",
+      "localizedDescription": "以用户自有来源为基础的动漫和漫画库、追踪与播放。\n\n上游项目：https://github.com/xibrox/Shirox\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://gh-proxy.com/https://avatars.githubusercontent.com/xibrox?size=460",
       "tintColor": "#4536D2",
-      "category": "entertainment",
+      "category": "books",
       "versions": [
         {
           "version": "1.0.6",
+          "buildVersion": "26-10-08",
           "date": "2026-10-08",
-          "localizedDescription": "Novels: the reader shows the pictures in a chapter, in their place in the text, while scrolling and while turning pages. Some modules leave pictures out, and their chapters still have none.\n\nPlayer: in the new player, pressing the middle of the picture pauses and plays, even with the controls hidden. If you prefer the buttons there as in the old player, turn on Play Buttons in the Middle in Settings > Player.\n\n\n**Downloads:** Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
+          "localizedDescription": "Novels: the reader shows the pictures in a chapter, in their place in the text, while scrolling and while turning pages. Some modules leave pictures out, and their chapters still have none.\n\nPlayer: in the new player, pressing the middle of the picture pauses and plays, even with the controls hidden. If you prefer the buttons there as in the old player, turn on Play Buttons in the Middle in Settings > Player.\n\nDownloads: Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
           "downloadURL": "https://gh-proxy.com/https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
           "size": 28838458,
           "minOSVersion": "15.0",
-          "buildVersion": "26-10-08",
           "buildNumber": "26-10-08"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/library.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/player.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "AirCard-iOS",
