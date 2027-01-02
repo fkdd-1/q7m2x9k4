@@ -1473,14 +1473,32 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "4.0.0",
-          "buildVersion": "01-02",
+          "version": "4.0.1",
           "date": "2027-01-02",
-          "localizedDescription": "TwinDesk 4: Fully native on C++\r\nMeet Twindesk 4 🚀\r\n\r\n---\r\n\r\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v40-native.jpg\" alt=\"Meet TwinDesk 4\" width=\"100%\"></p>\r\n\r\nThe fastest remote and local screen sharing, with the lowest latency. The fastest KVM. The fastest phone mirroring, with key mapping. The fastest way to send files. And the phone link with the most features, all in one free, open-source app for Windows, Mac, Linux, Android and iPhone.\r\n\r\n| | TwinDesk 4 | |\r\n|---|---|---|\r\n| 🖥 Screen sharing and remote desktop | 16 ms screen t",
+          "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v4.0.1/TwinDesk.ipa",
+          "size": 10359764,
+          "localizedDescription": "## TwinDesk 4: Fully native on C++\n\n# [ Meet Twindesk 4 🚀](https://www.twindesk.org/changelog/)\n\n---\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v40-native.jpg\" alt=\"Meet TwinDesk 4\" width=\"100%\"></p>\n\n**The fastest remote and local screen sharing, with the lowest latency. The fastest KVM. The fastest phone mirroring, with key mapping. The fastest way to send files.** And the phone link with the most features, all in one free, open-source app for Windows, Mac, Linux, Android and iPhone.\n\n| | TwinDesk 4 | |\n|---|---|---|\n| 🖥 **Screen sh",
+          "minOSVersion": "16.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
+          "version": "4.0.0",
+          "date": "2027-01-02",
           "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v4.0.0/TwinDesk.ipa",
           "size": 10359761,
+          "localizedDescription": "## TwinDesk 4: Fully native on C++\r\n\r\n# [ Meet Twindesk 4 🚀](https://www.twindesk.org/changelog/)\r\n\r\n---\r\n\r\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v40-native.jpg\" alt=\"Meet TwinDesk 4\" width=\"100%\"></p>\r\n\r\n**The fastest remote and local screen sharing, with the lowest latency. The fastest KVM. The fastest phone mirroring, with key mapping. The fastest way to send files.** And the phone link with the most features, all in one free, open-source app for Windows, Mac, Linux, Android and iPhone.\r\n\r\n| | TwinDesk 4 | |\r\n|---|---|---|\r\n| 🖥",
           "minOSVersion": "16.0",
-          "buildNumber": "01-02"
+          "buildVersion": "243",
+          "buildNumber": "243"
+        },
+        {
+          "version": "3.6.5",
+          "date": "2026-12-29",
+          "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa",
+          "size": 7656922,
+          "localizedDescription": "## 3.6.5: faster and lighter\r\n\r\n**[⬇️ Download TwinDesk from twindesk.org](https://twindesk.org/download/)**, or pick a file below.\r\n\r\n- **Opens faster:** the window is there at once, with TwinDesk's logo in it, and the app's own files load from one pack. From the tray it opens about a fifth faster than 3.6.4.\r\n- **Snappier:** a page opens on the press, a page's own menu jumps at once, and Connect and Disconnect show a loading ring straight away.\r\n- **Less memory on the computer:** about 8 to 14 MB less with the window open. The file engine (19 MB) no longer runs for computers nearby that aren",
+          "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
