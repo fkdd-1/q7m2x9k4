@@ -382,6 +382,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.8.3",
+          "date": "2027-01-02",
+          "downloadURL": "https://gh-proxy.com/https://github.com/MCDFsteve/Enji/releases/download/v0.8.3/Enji-0.8.3-ios.ipa",
+          "size": 18139468,
+          "localizedDescription": "## 本次更新\n\n- **主窗口位置与尺寸记忆**：关闭、最小化或退到后台托盘后重新打开应用，主窗口自动恢复上次的位置、宽高与最大化状态（覆盖 Windows、macOS 与 Linux 三套桌面界面），并在屏幕工作区变化时自动夹紧至可见范围内，不再固定重置回左上角。\n- **歌词页滚轮滑动去模糊修复**：修复 `0.8.0`–`0.8.2` 在歌词页滚动浏览时非当前行歌词无法去除景深模糊的回归问题，并优化 Windows 10/11 传统离散鼠标滚轮（含关闭系统平滑滚动动画场景）下的手动浏览态识别与停滚自动回位体验。\n\n## What's new\n\n- **Main Window Position & Size Memory**: Reopening the app after quitting, minimizing, or closing to the background tray now restores the main window's previous position, dimensions, and maximized state across Windows, macOS, and all three Linux desktop UIs, automatically clamping to the monitor work area instead of re",
+          "minOSVersion": "16.0",
+          "buildVersion": "01-02",
+          "buildNumber": "01-02"
+        },
+        {
           "version": "0.8.2",
           "date": "2027-01-02",
           "downloadURL": "https://gh-proxy.com/https://github.com/MCDFsteve/Enji/releases/download/v0.8.2/Enji-0.8.2-ios.ipa",
@@ -397,14 +407,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/MCDFsteve/Enji/releases/download/v0.8.1/Enji-0.8.1-ios.ipa",
           "size": 17343589,
           "localizedDescription": "## 本次更新\n\n- **全端在线更新与双节点镜像加速**：新增应用内检查与下载更新（支持启动静默检查开关、侧栏更新角标及带进度/取消/后台下载的更新弹窗）；接入国内（CN）→ 日本（JP）→ GitHub 多源自动回退、Ed25519 清单验签、SHA-256 完整性校验与断点续传；Windows（zip / msi）、macOS（dmg）、Linux（AppImage / tar.xz / deb）支持端内下载后一键重启更新，Android 支持端内下载并唤起安装器，iOS 支持下载 IPA 至「文件」或调用系统分享。\n- **本地歌单与本地喜欢**：新增「本地喜欢」与自建本地歌单，未登录或离线状态下也可在「我的」页面创建和管理本地歌单、收藏歌曲，并修复未登录态新建歌单按钮控件 ID 重复的问题。\n- **本地音乐扫描与曲库稳定性增强**：优化 Android 全盘与桌面主目录扫描过滤规则，避免误跳过用户音乐子目录并覆盖常见聊天软件下载目录；升级文件指纹为头/中/尾分段哈希并支持内容格式嗅探，消除同专辑大图封面导致的曲目碰撞与扩展名不符问题；串行化封面解码并限制单张内嵌封面大小，降低移动端扫描内存峰值。\n- **界面提示修复**：修复复制 AI 提示词等操作后，关闭或最小化主窗口再从托盘重新打开时短暂 Toast 提示持续残留的问题。\n\n## What's new\n\n- **I",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.8.0",
-          "date": "2026-12-29",
-          "downloadURL": "https://gh-proxy.com/https://github.com/MCDFsteve/Enji/releases/download/v0.8.0/Enji-0.8.0-ios.ipa",
-          "size": 17081518,
-          "localizedDescription": "## 本次更新\n\n- **高解析音质与全景声支持**：新增高清臻音、超清母带、沉浸环绕声及臻音全景声（AV3A，按需加载解码规范数据）支持，并按实际返回档位准确显示采样率。\n- **在线歌曲持久缓存**：支持将已完整播放的在线歌曲按实际音质档位持久缓存至本地，后台自动按 LRU 策略清理空间，重播更流畅省流。\n- **Apple TV 与 Android TV 电视端全面重构**：重构 10-foot 客厅卡片密度、过扫描安全边距与横向货架浏览；新增底部悬浮 MiniPlayer、遥控器全局播放/暂停、Android TV 模态悬浮侧边栏与 D-pad 进度条拖拽、可滚动点击跳转歌词/队列切换、曲目行显式操作菜单以及「手机扫码点歌」局域网二维码弹窗；接入 tvOS 系统媒体中心与全宽设置导航行。\n- **Linux 多桌面发行包与体验增强**：Linux 发行版细分为 `linux-gtk(gnome)`、`linux-qt(kde)` 与 `linux-md3e(niri)` 并新增 x64 / arm64 AppImage；补齐 Qt / GPUI 桌面歌词悬浮窗与内置网页能力，修复 GTK 菜单栏融合显示。\n- **播放与日常交互优化**：全屏播放与歌词页面播放时自动阻止系统熄屏；支持长按喜欢直接加入歌单、评论复制、私人漫游单曲循环，并统一设置页标题边距。\n- **听歌记录与",
           "minOSVersion": "16.0"
         }
       ]
@@ -1212,29 +1214,29 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.9.11",
+          "version": "3.9.12",
           "date": "2027-01-02",
-          "localizedDescription": "Samae 3.9.11\n\nFixes **Icon Themes** on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n## 3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted.\n\n- **No Assets.car attempt on non-Terminus iOS.** The Icon Themes apply path already selected Terminus real icons only when Terminus was a",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
-          "size": 22918640,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.12/Samae_3.9.12.ipa",
+          "size": 22920167,
+          "localizedDescription": "**Full Changelog**: https://github.com/Mikasa-san/Samae/compare/3.9.11...3.9.12",
           "minOSVersion": "26.0",
           "buildVersion": "01-02",
           "buildNumber": "01-02"
         },
         {
-          "version": "3.9.10",
+          "version": "3.9.11",
           "date": "2027-01-02",
-          "localizedDescription": "Samae 3.9.10\n\nThis release adds the safe Stop Terminus action for issue #80, ports the resident-free parts of JinSB 2.6.0 and selected Terminus Beta 12 fixes, and records elixss as a contributor. The previous published release was 3.9.9.\n\n## 3.9.10\n\nA safety and upstream-sync release: a safe **Stop Terminus** action for issue #80, the resident-free parts of **JinSB 2.6.0**, selected **Cyanide-terminus Beta 12** engine and tweak fixes, and GitHub contributor credit for elixss.\n\n### Stop Terminus (issue #80)\n\n- **Immediate safe stop.** **Settings → Access** now shows **Stop Terminus** while a Te",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.10/Samae_3.9.10.ipa",
-          "size": 22915202,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+          "size": 22918640,
+          "localizedDescription": "Samae 3.9.11\n\nFixes **Icon Themes** on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n## 3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted.\n\n- **No Assets.car attempt on non-Terminus iOS.** The Icon Themes apply path already selected Terminus real icons only when Terminus was a",
           "minOSVersion": "26.0"
         },
         {
-          "version": "3.9.9",
+          "version": "3.9.10",
           "date": "2027-01-02",
-          "localizedDescription": "Samae 3.9.9\n\nThis release collects the changelogs from 3.9.4 through 3.9.9; the previous published release was 3.9.3.\n\n## 3.9.9\n\nA speed release for Cylinder and Terminus. The effect picker, Tools layout and safety rules are unchanged.\n\n- **Cylinder records a page faster.** The recorder now uses 512 sampling steps and a 0.5-point fit tolerance (previously 1024 steps and 0.3 points). In the Simulator benchmark of all 71 effects on a 393×760 page with 24 icons, recording all effects took **1.296 s instead of 0.666 s** and averaged **617.3 keyframes instead of 720.5**. Only recording was timed; S",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
-          "size": 22845097,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.10/Samae_3.9.10.ipa",
+          "size": 22915202,
+          "localizedDescription": "Samae 3.9.10\n\nThis release adds the safe Stop Terminus action for issue #80, ports the resident-free parts of JinSB 2.6.0 and selected Terminus Beta 12 fixes, and records elixss as a contributor. The previous published release was 3.9.9.\n\n## 3.9.10\n\nA safety and upstream-sync release: a safe **Stop Terminus** action for issue #80, the resident-free parts of **JinSB 2.6.0**, selected **Cyanide-terminus Beta 12** engine and tweak fixes, and GitHub contributor credit for elixss.\n\n### Stop Terminus (issue #80)\n\n- **Immediate safe stop.** **Settings → Access** now shows **Stop Terminus** while a Te",
           "minOSVersion": "26.0"
         }
       ]
@@ -1541,32 +1543,12 @@
         {
           "version": "1.3.12",
           "date": "2027-01-02",
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.12/ParcelHelper.ipa",
-          "size": 6703767,
-          "localizedDescription": "# ParcelHelper v1.3.12\n\n### 修复\n\n- 修复拼多多送货进村包裹在中转仓验收、分拣时提前显示取件码并提醒取件的问题。升级后会按已有物流轨迹纠正误判，取消相关待取提醒。\n- 跨平台合并物流时，旧的到站记录不再覆盖更新的中转轨迹。包裹重新运输或更换驿站后，不再沿用上一站的取件码。\n\n### 调整\n\n- 统一首页、物流详情、通知和小组件的状态判断，按物流进度区分待发货、已揽收、运输中和派送中。\n\n## 安装说明\n- `ParcelHelper.ipa` 是未签名 IPA，需要自行签名后安装。\n- 第三方签名可能影响系统通知、实时活动和快捷指令。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/fkdd-1/ParcelHelper/releases/download/v1.3.12-pre.4/ParcelHelper.ipa",
+          "size": 6703794,
+          "localizedDescription": "# ParcelHelper v1.3.12-pre.4\n\n## 预发布说明\n- 本次为 **Actions 手动预发布**，**不会**替代 [最新正式版](https://github.com/fkdd-1/ParcelHelper/releases/latest)。\n- 嵌入 App Group: `app.meerkat3848.sunstone3531`（工程默认值、仓库配置或本次手动覆盖）。\n- 构建引用: `main` · 提交 `55dcb2f`\n\n## 安装说明\n- `ParcelHelper.ipa` 为未签名 IPA，须自行签名后安装。\n- 签名时主 App 与小组件扩展须具有同一个与构建配置一致且实际获授权的 App Group。",
           "minOSVersion": "17.0",
           "buildVersion": "01-02",
           "buildNumber": "01-02"
-        },
-        {
-          "version": "1.3.11",
-          "date": "2027-01-01",
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.11/ParcelHelper.ipa",
-          "size": 6683667,
-          "localizedDescription": "# ParcelHelper v1.3.11\n\n### 修复\n\n- 京东订单列表与物流详情显示不一致时，优先识别明确的取消状态，防止旧分页数据重新导入已取消订单。再次同步时会纠正能唯一匹配的误导入包裹，保留拆单和多账号共享包裹。\n- 修复抖音商城点击「重新登录」后还没输入账号就自动返回的问题。重新登录时清理当前账号的旧会话，验证新登录凭证后再完成授权，不影响其他账号。\n\n## 安装说明\n- `ParcelHelper.ipa` 是未签名 IPA，需要自行签名后安装。\n- 第三方签名可能影响系统通知、实时活动和快捷指令。",
-          "minOSVersion": "17.0",
-          "buildVersion": "01-01",
-          "buildNumber": "01-01"
-        },
-        {
-          "version": "1.3.10",
-          "date": "2026-12-31",
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.10/ParcelHelper.ipa",
-          "size": 6667436,
-          "localizedDescription": "# ParcelHelper v1.3.10\n\n### 新增\n\n- 京东快递收件与京东购物订单分开同步。顺丰速运支持独立登录、收件列表和运单详情查询，并通过顺丰官网查询单件与批量物流轨迹。已获得对应接口授权的账号还可单独配置原生轨迹查询。\n\n### 修复\n\n- 抖音商城开启独立授权并成功查询后，可在网页会话丢失时从本机钥匙串恢复有效登录信息。即使首页提示登录，也会先验证同一账号的有效商城会话。关闭授权、重新登录或解绑时清除对应会话。\n- 自动同步和详情刷新不再占用手动查件历史。承运商轨迹可与菜鸟、拼多多的待取件信息合并，旧轨迹不会被当作新进度。\n- 改进取消订单和缺少时间、物流依据的历史记录筛选。部分分页失败、验证和限流不再统一按完整成功展示。\n\n### 调整\n\n- 京东快递和顺丰根据已有活跃运单覆盖情况继续翻页。后台使用轻量收件列表，不加载顺丰网页。相同查询共享在途请求，顺丰批量和单件查询短时复用同账号的结果。\n- 移除不可用的免费公开物流接口和设置开关。手动、自动和后台查件统一按承运商和来源平台查询，缺少轨迹时使用已授权的菜鸟账号补查，保留已配置的快递鸟和快递100作为备用。已保存的历史包裹不受影响。\n\n## 安装说明\n- `ParcelHelper.ipa` 是未签名 IPA，需要自行签名后安装。\n- 第三方签名可能影响系统通知、实时活动和快捷指令。",
-          "minOSVersion": "17.0",
-          "buildVersion": "26-12-31",
-          "buildNumber": "26-12-31"
         }
       ]
     },
